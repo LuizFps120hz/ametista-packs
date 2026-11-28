@@ -1,11 +1,11 @@
 name = "abuh"
-version = "1.6.7"
+version = "1.7.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "edfbe143c0f55a84ae6581eab6fbda91c0b44307e1c6bcaa7cec9e754ea17617"
+hash = "72ad66c989934b8c2adc009d0b1d392e452f7fb9de11acaa2be638988cff2868"
 
 [versions]
 forge = "47.4.28"
