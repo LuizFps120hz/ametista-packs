@@ -14,18 +14,6 @@
       "packUrl": "https://raw.githubusercontent.com/LuizFps120hz/ametista-packs/56ab0f0f201c85fb40ae74916e8f53606c4f125d/packs/abuh/pack.toml"
     },
     {
-      "id": "boss-teste",
-      "name": "Boss Teste",
-      "description": "Pack abuh completo + o boss Demon Reaper e a Arena do Ceifador, para testar.",
-      "version": "0.6.8",
-      "minecraft": "1.20.1",
-      "loader": {
-        "kind": "forge",
-        "version": "47.4.28"
-      },
-      "packUrl": "https://raw.githubusercontent.com/LuizFps120hz/ametista-packs/b7adcb68520fb76f2e3c27971582a779121d8c6e/packs/boss-teste/pack.toml"
-    },
-    {
       "id": "wynnfps",
       "name": "wynnfps",
       "description": "",
