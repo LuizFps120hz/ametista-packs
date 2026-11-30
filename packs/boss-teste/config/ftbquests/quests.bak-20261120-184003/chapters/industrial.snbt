@@ -1,0 +1,1511 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "industrial"
+	group: "7CB65E0817012991"
+	icon: "industrialforegoing:machine_frame_supreme"
+	id: "64704FEDC5681277"
+	order_index: 3
+	quest_links: [{
+		id: "04FECBF8C8FE8830"
+		linked_quest: "471EFB23B852DB61"
+		shape: "rsquare"
+		x: -3.0d
+		y: 0.0d
+	}]
+	quests: [
+		{
+			dependencies: ["471EFB23B852DB61"]
+			description: [
+				"Látex vira borracha, borracha vira plástico, e o plástico é o material base de quase toda máquina do Industrial Foregoing."
+				"Coloque o extrator de fluido em árvores de borracha e deixe a unidade trabalhar, porque o plástico sai em lote."
+			]
+			id: "584A67CF474A48EE"
+			rewards: [
+				{
+					count: 16
+					id: "20333299331CBBFF"
+					item: "industrialforegoing:plastic"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7528B8AB4413DFA3"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "6B9A79F4AEB0042A"
+					item: "industrialforegoing:latex_processing_unit"
+					type: "item"
+				}
+				{
+					id: "3044F859EBC374BA"
+					item: "industrialforegoing:fluid_extractor"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "485E83C95244DA0C"
+					item: "industrialforegoing:plastic"
+					type: "item"
+				}
+			]
+			title: "Látex e Plástico"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["584A67CF474A48EE"]
+			description: [
+				"A moldura Pity é a primeira moldura de máquina, e sem ela nada do mod anda sozinho."
+				"Faça uma só para testar a máquina antes de gastar material em tier mais alto."
+			]
+			id: "422DF1E84235E4C2"
+			rewards: [
+				{
+					id: "72D08F72F84DAD61"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 32
+					id: "2FD111149C9BE865"
+					item: "minecraft:coal"
+					type: "item"
+				}
+			]
+			subtitle: "&7Molduras e Energia"
+			tasks: [{
+				id: "616CEFE0442441E4"
+				item: "industrialforegoing:machine_frame_pity"
+				type: "item"
+			}]
+			title: "Moldura Pity"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["422DF1E84235E4C2"]
+			description: [
+				"O gerador lamentável queima combustível e é a primeira fonte de energia do mod, então a primeira máquina depende dele."
+				"Alimente com carvão no começo e troque por algo melhor quando a base crescer."
+			]
+			id: "26A98FA7512319EB"
+			rewards: [
+				{
+					id: "55A7FB572A199E8C"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 16
+					id: "0840B4969CB0C4AE"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "04CD225873BDA6C9"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "71043F87860DF127"
+				item: "industrialforegoing:pitiful_generator"
+				type: "item"
+			}]
+			title: "Gerador Lamentável"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["26A98FA7512319EB"]
+			description: [
+				"A moldura simples é o tier 2 e aguenta máquinas mais pesadas que a Pity."
+				"Monte duas ou três de uma vez, porque cada máquina nova pede uma moldura."
+			]
+			id: "133F5369F5DC2BD5"
+			rewards: [
+				{
+					id: "6BB2FF4E0430E2DA"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 32
+					id: "557A785C3CE08022"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "129FFD4E8CBF2AD7"
+				item: "industrialforegoing:machine_frame_simple"
+				type: "item"
+			}]
+			title: "Moldura Simples"
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["133F5369F5DC2BD5"]
+			description: [
+				"O bioreator transforma plantas em biocombustível, e o gerador de biocombustível transforma isso em energia."
+				"Use plantas que você já tem por perto e não deixe o bioreator vazio."
+			]
+			id: "6D0C4FC1F76330E2"
+			rewards: [
+				{
+					id: "2398E214F1094346"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 16
+					id: "11ACA98581724182"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "51C8C9429E332F75"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5FBCAB7390CDB47C"
+					item: "industrialforegoing:bioreactor"
+					type: "item"
+				}
+				{
+					id: "01746BB3B99E0720"
+					item: "industrialforegoing:biofuel_generator"
+					type: "item"
+				}
+			]
+			title: "Bioreator e Biocombustível"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6D0C4FC1F76330E2"]
+			description: [
+				"A moldura avançada é tier 3 e sustenta máquinas que exigem mais processamento."
+				"Use engrenagens de ferro e ouro nela, porque é aí que a base começa a ficar de verdade."
+			]
+			id: "7011D500BE7D81E0"
+			rewards: [
+				{
+					id: "17C9185B98722D64"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 8
+					id: "5E976A2288F5C189"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "51E9E8B2197918A5"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4C4715CAA0183AB7"
+				item: "industrialforegoing:machine_frame_advanced"
+				type: "item"
+			}]
+			title: "Moldura Avançada"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7011D500BE7D81E0"]
+			description: [
+				"Engrenagens de ferro, ouro e diamante são componente das máquinas de tier alto e aparecem em quase toda moldura."
+				"Faça em lote, porque a moldura suprema consome muitas e você vai querer ter estoque antes."
+			]
+			id: "1B89C733C90AB364"
+			rewards: [
+				{
+					id: "2B74BC51F140BA6E"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 4
+					id: "56AE4F7E497A0A5D"
+					item: "industrialforegoing:diamond_gear"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "41898F7CCA5B9AB0"
+					item: "industrialforegoing:iron_gear"
+					type: "item"
+				}
+				{
+					id: "16ECF6FBFAA7CEFC"
+					item: "industrialforegoing:gold_gear"
+					type: "item"
+				}
+				{
+					id: "6B36FBF7A173DE98"
+					item: "industrialforegoing:diamond_gear"
+					type: "item"
+				}
+			]
+			title: "Engrenagens"
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1B89C733C90AB364"]
+			description: [
+				"A moldura suprema é o tier 4 do mod e carrega as máquinas mais pesadas da base."
+				"Antes de montar, confira se tem engrenagens de diamante sobrando, porque ela pede bastante."
+			]
+			id: "183246DC537B8906"
+			rewards: [
+				{
+					id: "3EBE08B65750975C"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					count: 16
+					id: "3B14FD12444EF83F"
+					item: "minecraft:mycelium"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "330B216BB8227E0E"
+				item: "industrialforegoing:machine_frame_supreme"
+				type: "item"
+			}]
+			title: "Moldura Suprema"
+			x: 14.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["183246DC537B8906"]
+			description: [
+				"Cada gerador micelial queima um tipo de coisa e entrega energia de um jeito diferente, então vale ter mais de um."
+				"Monte um por vez e observe o que ele aceita antes de montar o próximo."
+			]
+			id: "26A87CA273DE5278"
+			rewards: [
+				{
+					id: "146249A08BBE8F1A"
+					type: "xp"
+					xp: 275
+				}
+				{
+					count: 32
+					id: "2C088D36BFE396F2"
+					item: "minecraft:wheat_seeds"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "153CD6103720D9EE"
+					item: "industrialforegoing:mycelial_furnace"
+					type: "item"
+				}
+				{
+					id: "1DD3FEDE495C99C3"
+					item: "industrialforegoing:mycelial_slimey"
+					type: "item"
+				}
+				{
+					id: "0186249C9A26D640"
+					item: "industrialforegoing:mycelial_culinary"
+					type: "item"
+				}
+			]
+			title: "Geradores Miceliais"
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["584A67CF474A48EE"]
+			description: [
+				"Plantador e colhedor juntos formam uma fazenda 100% automática, e isso libera você para o resto da base."
+				"Coloque os dois lado a lado e confira se a semente não acaba no meio."
+			]
+			id: "4B4848D582AA5FBF"
+			rewards: [
+				{
+					id: "1565E474309E54FD"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 32
+					id: "44EE5510EE1928CA"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			subtitle: "&7Agricultura"
+			tasks: [
+				{
+					id: "569F40DE1797B1AE"
+					item: "industrialforegoing:plant_sower"
+					type: "item"
+				}
+				{
+					id: "1062059175C3CB66"
+					item: "industrialforegoing:plant_gatherer"
+					type: "item"
+				}
+			]
+			title: "Plantador e Colhedor"
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4B4848D582AA5FBF"]
+			description: [
+				"Fertilizante acelera o crescimento e transforma uma fazenda lenta numa fazenda rápida."
+				"Faça em lote, porque 32 unidades somem rápido quando você liga todas as máquinas de planta."
+			]
+			id: "4E642573601FF44F"
+			rewards: [
+				{
+					id: "1A9A357D960162B1"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 16
+					id: "4314149EB060CE79"
+					item: "minecraft:glass"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "11B61ACD413F9C4A"
+					item: "industrialforegoing:plant_fertilizer"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "27FC3FD21A0A0F59"
+					item: "industrialforegoing:fertilizer"
+					type: "item"
+				}
+			]
+			title: "Fertilizante"
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4E642573601FF44F"]
+			description: [
+				"A cama hidropônica cresce plantas sem terra, então você planta em qualquer lugar da base."
+				"Monte as quatro camas perto da energia e teste uma planta antes de encher todas."
+			]
+			id: "77D9F262C4C2FF0E"
+			rewards: [
+				{
+					id: "15CC3D87EE40B388"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 32
+					id: "666675A3D711F2A0"
+					item: "minecraft:wheat"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "581BAC5BAA81FBC3"
+				item: "industrialforegoing:hydroponic_bed"
+				type: "item"
+			}]
+			title: "Cama Hidropônica"
+			x: 6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["77D9F262C4C2FF0E"]
+			description: [
+				"Alimentador, rancheiro e separador de filhotes cuidam dos animais sem você precisar tocar em nenhum."
+				"Coloque o separador de filhotes antes do rancheiro para não perder crias na fila."
+			]
+			id: "496EBB6CEC1B675F"
+			rewards: [
+				{
+					id: "37522CF874699343"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 2
+					id: "291BBE3DBA01F59D"
+					item: "industrialforegoing:hydroponic_bed"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "717355C3E84C6464"
+					item: "industrialforegoing:animal_feeder"
+					type: "item"
+				}
+				{
+					id: "4526C2F753F0AA30"
+					item: "industrialforegoing:animal_rancher"
+					type: "item"
+				}
+				{
+					id: "3E54CFB417D7FE1B"
+					item: "industrialforegoing:animal_baby_separator"
+					type: "item"
+				}
+			]
+			title: "Rancheiro"
+			x: 8.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["496EBB6CEC1B675F"]
+			description: [
+				"Hidroponia simulada colhe sem plantar de verdade, e o processador de simulação faz o trabalho pesado."
+				"Use a cama simulada para as culturas que você mais quer e poupe espaço na base."
+			]
+			id: "40C3107BBBEA1ED6"
+			rewards: [
+				{
+					id: "26A025FEE5DC9D79"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 32
+					id: "1AEE225FE3E0164C"
+					item: "minecraft:cobblestone"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4F5202A0A5726E5D"
+					item: "industrialforegoing:simulated_hydroponic_bed"
+					type: "item"
+				}
+				{
+					id: "6C9517DE7D7AB90B"
+					item: "industrialforegoing:hydroponic_simulation_processor"
+					type: "item"
+				}
+			]
+			title: "Hidroponia Simulada"
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["40C3107BBBEA1ED6"]
+			description: [
+				"Esgoto e composto transformam esterco de animais em fertilizante, e isso fecha o ciclo da fazenda."
+				"Ligue o compostor ao esgoto que sai dos animais para não desperdiçar nada."
+			]
+			id: "04142C8EBED0AA52"
+			rewards: [
+				{
+					id: "741187F279AEE8FA"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 8
+					id: "3662DDCD28ECD8DA"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7BB42FBA53A9431F"
+					item: "industrialforegoing:sewer"
+					type: "item"
+				}
+				{
+					id: "5BEEDACA4CA1A135"
+					item: "industrialforegoing:sewage_composter"
+					type: "item"
+				}
+			]
+			title: "Esgoto e Composto"
+			x: 12.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["04142C8EBED0AA52"]
+			description: [
+				"O pescador marinho pesca sozinho, e é um jeito fácil de conseguir peixe sem ficar na beira da água."
+				"Coloque-o perto de uma água grande e deixe rodando enquanto trabalha em outra coisa."
+			]
+			id: "6BFBDBB04C76E261"
+			rewards: [
+				{
+					id: "33DFC3B5AF875CF3"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 4
+					id: "512FF39918164AFA"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4C34FC0DAC7591D4"
+				item: "industrialforegoing:marine_fisher"
+				type: "item"
+			}]
+			title: "Pescador Marinho"
+			x: 14.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7011D500BE7D81E0"]
+			description: [
+				"A prisão de mobs captura um mob dentro de um item, e isso é o começo de todo o sistema de mobs do mod."
+				"Use primeiro em mobs fracos, porque é mais fácil testar a captura sem risco."
+			]
+			id: "378AAD6623B53645"
+			rewards: [
+				{
+					id: "610FF3BF7C580038"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "2FF3C25B7016FFE3"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			subtitle: "&7Mobs"
+			tasks: [{
+				id: "1AF61903ED465724"
+				item: "industrialforegoing:mob_imprisonment_tool"
+				type: "item"
+			}]
+			title: "Prisão de Mobs"
+			x: 12.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["378AAD6623B53645"]
+			description: [
+				"O triturador de mobs mata e coleta XP líquido, e o XP é o combustível de quase todo encantamento do mod."
+				"Deixe o triturador com energia e confira o tanque de XP de vez em quando."
+			]
+			id: "71EAC790D40C79B9"
+			rewards: [
+				{
+					id: "746B3FAB12DEC0BF"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 2
+					id: "27D676667AD5F2F0"
+					item: "industrialforegoing:essence_bucket"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "175205E3C69B312E"
+				item: "industrialforegoing:mob_crusher"
+				type: "item"
+			}]
+			title: "Triturador de Mobs"
+			x: 14.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["71EAC790D40C79B9"]
+			description: [
+				"O duplicador clona o mob preso usando essência, e cada clone vira mais um mob para abate ou para a fábrica."
+				"Guarde a essência em lote, porque cada cópia consome uma parte."
+			]
+			id: "18EB970AC4381638"
+			rewards: [
+				{
+					id: "7D89318D9EAD5567"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 16
+					id: "1F116AE2BDF855F0"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5B422B5DCE6FBDD5"
+				item: "industrialforegoing:mob_duplicator"
+				type: "item"
+			}]
+			title: "Duplicador de Mobs"
+			x: 16.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["18EB970AC4381638"]
+			description: [
+				"A fábrica de abate transforma mobs em carne e slime rosa, e esse slime é o material das máquinas de tier 3."
+				"Monte a fábrica perto do triturador para aproveitar o que cai e não perder nada."
+			]
+			id: "6ACFBD84DB8C351A"
+			rewards: [
+				{
+					id: "39E977FA85BBA085"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 16
+					id: "03A9F281E7CCD1E2"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "14483CA22A10C373"
+				item: "industrialforegoing:mob_slaughter_factory"
+				type: "item"
+			}]
+			title: "Fábrica de Abate"
+			x: 18.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6ACFBD84DB8C351A"]
+			description: [
+				"Slime rosa é o material das máquinas de tier 3, e você vai pedir muito dele quando a base crescer."
+				"Faça o lingote de slime rosa em lote e guarde o excesso para uma fábrica futura."
+			]
+			id: "5B805E886D7DE13C"
+			rewards: [
+				{
+					id: "3D9DADD9D491B2AB"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 16
+					id: "4EC763BD0D89A4A8"
+					item: "minecraft:ice"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "45937339BB8D0D82"
+					item: "industrialforegoing:pink_slime_ingot"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "498A991912AA63E8"
+					item: "industrialforegoing:pink_slime"
+					type: "item"
+				}
+			]
+			title: "Slime Rosa"
+			x: 20.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5B805E886D7DE13C"]
+			description: [
+				"A câmara de estase congela mobs no lugar, e isso deixa você mexer com eles sem perder o controle."
+				"Use para segurar mobs perigosos enquanto monta a base em volta."
+			]
+			id: "36E48FDFE4392D44"
+			rewards: [
+				{
+					id: "53BD50BF5AE4CAFB"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 32
+					id: "544B890D567DEED6"
+					item: "minecraft:soul_sand"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "49FB35562AB3A0F2"
+					item: "minecraft:wither_skeleton_skull"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0B6DC0FA31F2D037"
+				item: "industrialforegoing:stasis_chamber"
+				type: "item"
+			}]
+			title: "Câmara de Estase"
+			x: 22.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"36E48FDFE4392D44"
+				"18E5B2E5DE463A3D"
+			]
+			description: [
+				"O construtor de wither monta Withers sozinho, então cuidado: um wither é uma ameaça de verdade."
+				"Ligue-o só quando a base estiver pronta para a luta e deixe um caminho de fuga livre."
+			]
+			id: "1B6C6BDC14DCD4AF"
+			rewards: [
+				{
+					id: "7C3E6420C8E2FCBA"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 4
+					id: "7427F5F7F1049CD5"
+					item: "industrialforegoing:latex_bucket"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2650DB96791C44E1"
+				item: "industrialforegoing:wither_builder"
+				type: "item"
+			}]
+			title: "Construtor de Wither"
+			x: 24.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["133F5369F5DC2BD5"]
+			description: [
+				"A câmara de dissolução faz receitas com fluidos e é essencial para os tiers altos do mod."
+				"Encha os tanques com o fluido certo antes de rodar uma receita, porque ela não começa sem eles."
+			]
+			id: "6B8B11BD1A4C789A"
+			rewards: [
+				{
+					id: "069597B55DC2C462"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "003C826D310132A9"
+					item: "industrialforegoing:laser_lens0"
+					type: "item"
+				}
+			]
+			subtitle: "&7Recursos"
+			tasks: [{
+				id: "6E949ADC5537EF3E"
+				item: "industrialforegoing:dissolution_chamber"
+				type: "item"
+			}]
+			title: "Câmara de Dissolução"
+			x: 8.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6B8B11BD1A4C789A"]
+			description: [
+				"A base de laser é a perfuratriz que minera minério do nada, e é o caminho para tirar minério sem escavar."
+				"Coloque a base no centro e faça as perfuratrizes ao redor, todas apontando para ela."
+			]
+			id: "51FBB69E69E0CBAB"
+			rewards: [
+				{
+					id: "2BD5FEE92EBA5E34"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 8
+					id: "7491B7E579AA3BD4"
+					item: "industrialforegoing:laser_lens0"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0A0872038F85213E"
+				item: "industrialforegoing:ore_laser_base"
+				type: "item"
+			}]
+			title: "Base de Laser"
+			x: 10.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["51FBB69E69E0CBAB"]
+			description: [
+				"As perfuratrizes ao redor da base são as que realmente trazem o minério, e cada uma depende da base."
+				"Coloque todas apontando para a base e confira o alinhamento antes de ligar."
+			]
+			id: "39C210DD687D94FD"
+			rewards: [
+				{
+					id: "30ECEA76514CEBC8"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 4
+					id: "7D8CC2AB9033262B"
+					item: "industrialforegoing:laser_lens1"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "329C2CEF881DCFB5"
+				item: "industrialforegoing:laser_drill"
+				type: "item"
+			}]
+			title: "Perfuratrizes"
+			x: 12.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["39C210DD687D94FD"]
+			description: [
+				"O laser de fluidos extrai fluidos do subsolo, como óleo, e abre a linha de receitas de tiers altos."
+				"Teste numa área pequena antes de espalhar, porque o alcance é grande."
+			]
+			id: "09B013A21500E923"
+			rewards: [
+				{
+					id: "1D3EE7337E1C658D"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 64
+					id: "2AD470B77237233F"
+					item: "minecraft:cobblestone"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3A59588BEE9BD11C"
+				item: "industrialforegoing:fluid_laser_base"
+				type: "item"
+			}]
+			title: "Laser de Fluidos"
+			x: 14.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["09B013A21500E923"]
+			description: [
+				"A fábrica de pedra gera pedra, cascalho e areia em quantidade quase infinita, e segura a base enquanto o resto cresce."
+				"Use a pedra para construir e a areia para o que precisa de vidro, sem gastar tempo minerando."
+			]
+			id: "6BBE5C6CD2B2E8AF"
+			rewards: [
+				{
+					id: "1A8DDB1A02687869"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 2
+					id: "03F13D8571D84BCE"
+					item: "industrialforegoing:raw_ore_meat_bucket"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "63C673220CE3761D"
+				item: "industrialforegoing:material_stonework_factory"
+				type: "item"
+			}]
+			title: "Fábrica de Pedra"
+			x: 16.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6BBE5C6CD2B2E8AF"]
+			description: [
+				"A linha de lavagem é a linha de minério carnoso e triplica os minérios, o que muda o ritmo da mineração."
+				"Monte a fábrica de lavagem junto da de fermentação e da peneira para a linha rodar sem parar."
+			]
+			id: "0326E6C30B55F7DC"
+			rewards: [
+				{
+					id: "76E0B2BBB7EAC781"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 16
+					id: "517722E0FCEF6BC2"
+					item: "minecraft:iron_ore"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "164D075F615F503E"
+					item: "industrialforegoing:washing_factory"
+					type: "item"
+				}
+				{
+					id: "33CE3FFC0E451950"
+					item: "industrialforegoing:fermentation_station"
+					type: "item"
+				}
+				{
+					id: "275FB9FC2A27C4B9"
+					item: "industrialforegoing:fluid_sieving_machine"
+					type: "item"
+				}
+			]
+			title: "Fábrica de Lavagem"
+			x: 18.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["0326E6C30B55F7DC"]
+			description: [
+				"O forno engenhoso funde e ainda gera XP líquido, então cada minério vira duas coisas úteis."
+				"Mantenha combustível no forno para não parar a linha no meio."
+			]
+			id: "3D8CF3065A89A023"
+			rewards: [
+				{
+					id: "7896E31AD3947F14"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 32
+					id: "0EFAB825DDE0BE73"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2E4EDBA23ED48476"
+				item: "industrialforegoing:resourceful_furnace"
+				type: "item"
+			}]
+			title: "Forno Engenhoso"
+			x: 20.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6B8B11BD1A4C789A"]
+			description: [
+				"O extrator de encantamentos retira encantamentos dos itens, e é assim que você reaproveita um encantamento bom."
+				"Passe um item de cada vez para não perder a receita certa."
+			]
+			id: "6C4F41D30351A92F"
+			rewards: [
+				{
+					id: "395E5F89F53F9F02"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "377486FB619FF2A1"
+					item: "minecraft:book"
+					type: "item"
+				}
+			]
+			subtitle: "&7Encantamento e Armazenamento"
+			tasks: [{
+				id: "4A761E531D249566"
+				item: "industrialforegoing:enchantment_extractor"
+				type: "item"
+			}]
+			title: "Extrator de Encantamentos"
+			x: 10.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6C4F41D30351A92F"]
+			description: [
+				"O aplicador encanta com XP líquido, e a fábrica de encantamento faz isso em volume."
+				"Teste com um item barato antes de encantar a peça que você quer guardar."
+			]
+			id: "5810E4CB812F1AC6"
+			rewards: [
+				{
+					id: "447509ECC1519DF1"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 4
+					id: "5CBAC95FBA641FC7"
+					item: "minecraft:chest"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4A38C673037AD861"
+					item: "industrialforegoing:enchantment_applicator"
+					type: "item"
+				}
+				{
+					id: "2BD532DFA3AB1330"
+					item: "industrialforegoing:enchantment_factory"
+					type: "item"
+				}
+				{
+					id: "5DF80C277A1AA95D"
+					item: "industrialforegoing:enchantment_sorter"
+					type: "item"
+				}
+			]
+			title: "Aplicador e Fábrica"
+			x: 12.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5810E4CB812F1AC6"]
+			description: [
+				"A unidade de buraco negro guarda MUITO de um só item, o que resolve o problema de espaço da base."
+				"Use para estoque que você não mexe toda hora, porque ela é ótima para acumular."
+			]
+			id: "3752798BAF7938F1"
+			rewards: [
+				{
+					id: "51929ED8D1359C43"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 4
+					id: "048E306A06026C84"
+					item: "minecraft:bucket"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1D48258DD00DD785"
+				item: "industrialforegoing:simple_black_hole_unit"
+				type: "item"
+			}]
+			title: "Unidade de Buraco Negro"
+			x: 14.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3752798BAF7938F1"]
+			description: [
+				"O tanque de buraco negro faz o mesmo para fluidos, e é a contrapartida da unidade para líquidos."
+				"Ligue ao cabo de fluido e confira o que entra antes de deixar encher."
+			]
+			id: "6A5092F84705B42A"
+			rewards: [
+				{
+					id: "1F13BD8010FE134D"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 8
+					id: "4E1D4FC93A86AA5B"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5374F9D872EAF48C"
+				item: "industrialforegoing:simple_black_hole_tank"
+				type: "item"
+			}]
+			title: "Tanque de Buraco Negro"
+			x: 16.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6A5092F84705B42A"]
+			description: [
+				"Os buracos negros avançados são o tier 3 e guardam bem mais do que os simples."
+				"Troque os simples pelos avançados aos poucos, sem esvaziar o estoque inteiro."
+			]
+			id: "7F2772879244EB33"
+			rewards: [
+				{
+					id: "7DB8C54147B765E1"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 2
+					id: "3787E989556AAC35"
+					item: "industrialforegoing:diamond_gear"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "560B1D328CEB1402"
+					item: "industrialforegoing:advanced_black_hole_unit"
+					type: "item"
+				}
+				{
+					id: "0FED44F365D4665A"
+					item: "industrialforegoing:advanced_black_hole_tank"
+					type: "item"
+				}
+			]
+			title: "Buracos Negros Avançados"
+			x: 18.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7F2772879244EB33"]
+			description: [
+				"O controlador de buraco negro acessa várias unidades de uma vez, e junta o estoque inteiro num lugar."
+				"Coloque o controlador no centro das unidades para não perder tempo indo de uma a outra."
+			]
+			id: "6AC128844462670A"
+			rewards: [
+				{
+					id: "51AEECF263C53679"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 2
+					id: "242CC5718885C284"
+					item: "industrialforegoing:machine_frame_supreme"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6CE12A16C91DC983"
+				item: "industrialforegoing:black_hole_controller"
+				type: "item"
+			}]
+			title: "Controlador de Buraco Negro"
+			x: 20.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"6AC128844462670A"
+				"183246DC537B8906"
+			]
+			description: [
+				"O buraco negro supremo é o tier 4, o maior armazenamento do mod para itens e fluidos."
+				"Antes de encher, confira o que você realmente precisa guardar, porque ele aceita muito."
+			]
+			id: "3C1B12F1FC0A2C31"
+			rewards: [
+				{
+					id: "79AE4EAB0FBC6121"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 8
+					id: "158A8A71499EFC09"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "13BBDDACC91811A7"
+					item: "industrialforegoing:supreme_black_hole_unit"
+					type: "item"
+				}
+				{
+					id: "12EA5F5DD31A62D7"
+					item: "industrialforegoing:supreme_black_hole_tank"
+					type: "item"
+				}
+			]
+			title: "Buraco Negro Supremo"
+			x: 22.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["183246DC537B8906"]
+			description: [
+				"O carregador infinity carrega as ferramentas infinity, e sem ele elas ficam paradas no inventário."
+				"Ligue na energia e carregue uma ferramenta por vez, para ver quanto cada uma consome."
+			]
+			id: "3DC240C1D206CF5E"
+			rewards: [
+				{
+					id: "330A22BEDF7750D9"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "539164E66849581B"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			subtitle: "&7Infinity"
+			tasks: [{
+				id: "72387A0864102301"
+				item: "industrialforegoing:infinity_charger"
+				type: "item"
+			}]
+			title: "Carregador Infinity"
+			x: 16.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3DC240C1D206CF5E"]
+			description: [
+				"A broca infinity minera áreas enormes e sobe de tier conforme a energia aumenta."
+				"Teste numa área pequena antes de rodar a broca numa área grande, porque ela come energia."
+			]
+			id: "32B670F5CD762D9E"
+			rewards: [
+				{
+					id: "60B77E3CEDF5BAB1"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 16
+					id: "214B310181DAFA66"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "09170AD9F07B77C7"
+				item: "industrialforegoing:infinity_drill"
+				type: "item"
+			}]
+			title: "Broca Infinity"
+			x: 18.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["32B670F5CD762D9E"]
+			description: [
+				"A serra infinity derruba árvores inteiras de uma vez e poupa bastante tempo de madeira."
+				"Use numa floresta pequena para ver o alcance antes de partir para o resto."
+			]
+			id: "254C535F11B8332E"
+			rewards: [
+				{
+					id: "589BB0B8C0D83C51"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 16
+					id: "00C154AEB41CAE07"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "485D24A602C66D12"
+				item: "industrialforegoing:infinity_saw"
+				type: "item"
+			}]
+			title: "Serra Infinity"
+			x: 20.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["254C535F11B8332E"]
+			description: [
+				"O martelo infinity fica mais forte com o uso e é uma arma que cresce junto com você."
+				"Use em mobs de médio porte para ver o ganho antes de partir para os grandes."
+			]
+			id: "7345AB522C4D21A8"
+			rewards: [
+				{
+					id: "7B6A091B3C563AF1"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 16
+					id: "34F19CD6B53B4806"
+					item: "minecraft:prismarine_shard"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0C3F619361B8F0B6"
+				item: "industrialforegoing:infinity_hammer"
+				type: "item"
+			}]
+			title: "Martelo Infinity"
+			x: 22.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7345AB522C4D21A8"]
+			description: [
+				"O tridente infinity é energizado e combina com a energia que você já tem na base."
+				"Mantenha a carga cheia antes de sair, porque sem ela ele perde o ganho."
+			]
+			id: "12DEFAF8B7D73371"
+			rewards: [
+				{
+					id: "3407B44A4A141F90"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 16
+					id: "4300404DBDAC1E86"
+					item: "minecraft:leather"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "601E27C64F24BC65"
+				item: "industrialforegoing:infinity_trident"
+				type: "item"
+			}]
+			title: "Tridente Infinity"
+			x: 24.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["12DEFAF8B7D73371"]
+			description: [
+				"A mochila infinity tem espaço absurdo e é o jeito de carregar a base inteira no inventário."
+				"Organize por tipo de item logo no começo, porque com tanto espaço fica fácil se perder."
+			]
+			id: "309C2231E34B48A7"
+			rewards: [
+				{
+					id: "5CC8F74F17D5939D"
+					type: "xp"
+					xp: 225
+				}
+				{
+					id: "235CBCD0B7491896"
+					item: "industrialforegoing:black_hole_controller"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3D4AB88F52E625E5"
+				item: "industrialforegoing:infinity_backpack"
+				type: "item"
+			}]
+			title: "Mochila Infinity"
+			x: 26.5d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"26A87CA273DE5278"
+				"6BFBDBB04C76E261"
+				"1B6C6BDC14DCD4AF"
+				"3D8CF3065A89A023"
+				"3C1B12F1FC0A2C31"
+				"309C2231E34B48A7"
+			]
+			description: [
+				"Agora você tem o conjunto Infinity completo, do martelo ao lançador, e a nuke é a última peça desse caminho."
+				"Confira a energia de cada ferramenta antes de começar, porque o endgame consome bastante."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "65A8F7A161CF4ACB"
+			rewards: [
+				{
+					id: "1E1CF62F3C35A9D4"
+					type: "xp_levels"
+					xp_levels: 80
+				}
+				{
+					id: "7D5886B340C6D032"
+					table_id: 3046477364921041209L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 2.5d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					id: "7B373DDF56F8ECDB"
+					item: "industrialforegoing:infinity_drill"
+					type: "item"
+				}
+				{
+					id: "626CCF92BF1D795F"
+					item: "industrialforegoing:infinity_saw"
+					type: "item"
+				}
+				{
+					id: "16ABE9AB49B62D3A"
+					item: "industrialforegoing:infinity_hammer"
+					type: "item"
+				}
+				{
+					id: "0A5D4EF4ABC9836C"
+					item: "industrialforegoing:infinity_trident"
+					type: "item"
+				}
+				{
+					id: "0E137EA803A6181C"
+					item: "industrialforegoing:infinity_backpack"
+					type: "item"
+				}
+				{
+					id: "3A279866A295C845"
+					item: "industrialforegoing:infinity_launcher"
+					type: "item"
+				}
+				{
+					id: "7EE0BC1405264901"
+					item: "industrialforegoing:infinity_nuke"
+					type: "item"
+				}
+			]
+			title: "&c&lPoder Infinito"
+			x: 29.5d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Plástico, fazendas automáticas e ferramentas Infinity."]
+	title: "&cIndustrial Foregoing"
+}

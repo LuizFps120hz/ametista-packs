@@ -1,0 +1,1906 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "astral"
+	group: "6F1E073C46BCCFFD"
+	icon: "astral_dimension:astral_eye"
+	id: "39221EA068E7BFB6"
+	order_index: 1
+	quest_links: [{
+		id: "2A09E1AF162DC638"
+		linked_quest: "18B97EA127514771"
+		shape: "rsquare"
+		x: -3.0d
+		y: 0.0d
+	}]
+	quests: [
+		{
+			dependencies: ["18B97EA127514771"]
+			description: [
+				"A Astral Dimension adiciona uma dimensão nova, cheia de biomas, estruturas e chefes, e o Olho Astral é a chave pra começar."
+				"Dica: use o JEI em cada item que você não reconhece antes de sair procurando às cegas."
+			]
+			id: "3B2BBABAD1D73F99"
+			rewards: [
+				{
+					id: "21189EB0868ABF4F"
+					type: "xp"
+					xp: 300
+				}
+				{
+					count: 16
+					id: "6561D5CDDA2B9172"
+					item: "astral_dimension:astral_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "72C20E2D15490F9F"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "579CD486BB487EFF"
+				item: "astral_dimension:astral_eye"
+				type: "item"
+			}]
+			title: "O Olho Astral"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3B2BBABAD1D73F99"]
+			description: [
+				"O portal de ametista é a porta de entrada da dimensão, e ele pede material de ametista que você provavelmente já tem."
+				"Dica: leve ferramentas de reserva e comida, porque a primeira viagem costuma ser longa."
+			]
+			id: "1E984446C88AD2D8"
+			rewards: [
+				{
+					id: "6A6DC892A80B8923"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "5E9E6EF7B582C4CD"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "10F329E1EDEC637E"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+			]
+			subtitle: "&7Chegada"
+			tasks: [{
+				id: "0DF20EB47AB00053"
+				item: "astral_dimension:amethyst_portal"
+				type: "item"
+			}]
+			title: "Portal de Ametista"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1E984446C88AD2D8"]
+			description: [
+				"Atravessar o portal é o marco de entrada na dimensão, e a partir daqui tudo fica diferente."
+				"Dica: marque o caminho de volta antes de andar muito, pra não se perder."
+			]
+			icon: "astral_dimension:astral_eye"
+			id: "1F1BE072B2CFD256"
+			rewards: [
+				{
+					id: "3555CAF681C63E1B"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 16
+					id: "1AECE74788629F63"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "177BF2CC91D227CA"
+					item: "minecraft:torch"
+					type: "item"
+				}
+			]
+			tasks: [{
+				dimension: "astral_dimension:astral_dimension"
+				icon: "astral_dimension:astral_eye"
+				id: "716D0B99A6818DD8"
+				type: "dimension"
+			}]
+			title: "A Dimensão Astral"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1F1BE072B2CFD256"]
+			description: [
+				"A pedra astral e o mármore são os blocos básicos da dimensão, e você vai usar eles em quase toda construção."
+				"Dica: junte os dois de uma vez, porque é mais fácil de construir quando você tem material de sobra."
+			]
+			id: "4337D7A581C049A7"
+			rewards: [
+				{
+					id: "0287A4A14837DAF4"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 32
+					id: "5A08F065F322BC97"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "33047EBA19A9BBD8"
+					item: "minecraft:torch"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "6791A851A8A80116"
+					item: "astral_dimension:astral_stone"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "73E92EAF98C8EB01"
+					item: "astral_dimension:astral_marble"
+					type: "item"
+				}
+			]
+			title: "Pedra Astral"
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4337D7A581C049A7"]
+			description: [
+				"O solo lunar e a pedra da lua são o terreno de outra parte da dimensão, e servem pra cultivar algumas plantas."
+				"Dica: use o JEI pra ver o que sai desses blocos antes de gastar."
+			]
+			id: "038AAF16E82F1F20"
+			rewards: [
+				{
+					id: "65AF739F4B576F0F"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 32
+					id: "39599C2792F3483F"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "2E49DF6F758F5947"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "436A1E1A7A061E80"
+					item: "astral_dimension:lunar_soil"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "0F737D5C64D507E2"
+					item: "astral_dimension:moonstone"
+					type: "item"
+				}
+			]
+			title: "Solo Lunar"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["038AAF16E82F1F20"]
+			description: [
+				"A maçã, o biscoito e a fruta do dragão são comidas típicas da dimensão e recuperam bem a fome."
+				"Dica: leve sempre uma dessas na mochila, porque a fome costuma chegar na hora errada."
+			]
+			id: "05A60C82294DE458"
+			rewards: [
+				{
+					id: "5CC6035B27AB08A0"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 16
+					id: "18DB4C6D93109601"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "62180455F8984408"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5DF1614A646658C2"
+					item: "astral_dimension:astral_apple"
+					type: "item"
+				}
+				{
+					id: "0023A61F9AEDD765"
+					item: "astral_dimension:astral_cookie"
+					type: "item"
+				}
+				{
+					id: "4F4EC31421679081"
+					item: "astral_dimension:dragon_fruit"
+					type: "item"
+				}
+			]
+			title: "Culinária Astral"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["05A60C82294DE458"]
+			description: [
+				"O diário guarda registros de quem já esteve aqui antes, e isso ajuda a entender o que vem pela frente."
+				"Dica: leia o diário logo cedo, porque ele dá pistas de onde ir."
+			]
+			id: "742E79B1BD5790FA"
+			rewards: [
+				{
+					id: "7AE020BCF6394B8E"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 16
+					id: "367AF27B2C0D2F27"
+					item: "minecraft:paper"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6FD8E953A7A5AED5"
+					item: "minecraft:book"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4611BA1F22D44829"
+				item: "astral_dimension:diary"
+				type: "item"
+			}]
+			title: "Diário"
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["742E79B1BD5790FA"]
+			description: [
+				"O transmissor astral é um dispositivo misterioso que pede materiais da própria dimensão."
+				"Dica: anote o que ele pede no JEI antes de sair pra buscar, pra não voltar duas vezes."
+			]
+			id: "247F2DDEA749991E"
+			rewards: [
+				{
+					id: "61357FE8988C60A6"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 16
+					id: "1CFD354E704E0CF5"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "767571F73C5F9513"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "73485F43A6EDEFB8"
+				item: "astral_dimension:astral_transmitter"
+				type: "item"
+			}]
+			title: "Transmissor Astral"
+			x: 14.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1F1BE072B2CFD256"]
+			description: [
+				"A astranita é o metal principal da dimensão, e as ferramentas e armaduras astrais saem dela."
+				"Dica: junte os lingotes em lote, porque o próximo passo pede bastante."
+			]
+			id: "6FEAD56D604FE180"
+			rewards: [
+				{
+					count: 8
+					id: "7FA7FEBB4025925F"
+					item: "astral_dimension:astranite_ingot"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "38C7C8C7306379DB"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "156C8D2B7CDB45F6"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+			]
+			subtitle: "&7Minérios e Metais"
+			tasks: [
+				{
+					count: 16L
+					id: "6005B86EB6A411A3"
+					item: "astral_dimension:raw_astranite"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "661D0253832D1BFA"
+					item: "astral_dimension:astranite_ingot"
+					type: "item"
+				}
+			]
+			title: "Astranita"
+			x: 6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6FEAD56D604FE180"]
+			description: [
+				"As ferramentas de astranita são o primeiro equipamento forte da dimensão."
+				"Dica: use a picareta pra minerar o resto, que ela é a que mais vai te ajudar."
+			]
+			id: "01FFDC3A2495A518"
+			rewards: [
+				{
+					id: "656AE3AD9F4AE38C"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 16
+					id: "4973F323955B4DB8"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3BA84EDE6F5EF2CF"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "62E941571AF9FF51"
+					item: {
+						Count: 1
+						id: "astral_dimension:astranite_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5104B1161712F074"
+					item: {
+						Count: 1
+						id: "astral_dimension:astranite_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5A35ADAB265F46B0"
+					item: {
+						Count: 1
+						id: "astral_dimension:astranite_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Ferramentas de Astranita"
+			x: 8.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["01FFDC3A2495A518"]
+			description: [
+				"A armadura de astranita completa é a primeira proteção séria pra quem explora a dimensão."
+				"Dica: monte o conjunto inteiro antes de entrar nos biomas mais perigosos."
+			]
+			id: "4123116F122078C7"
+			rewards: [
+				{
+					id: "598EFEBB484EF5BC"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 8
+					id: "365B4066D8CC1DA1"
+					item: "astral_dimension:astranite_ingot"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3EBB865DFCB4B516"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4EA72F7820AB1876"
+					item: {
+						Count: 1
+						id: "astral_dimension:astranite_armor_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "144526C9FCE2D6C7"
+					item: {
+						Count: 1
+						id: "astral_dimension:astranite_armor_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "76BA2D7394A3DD04"
+					item: {
+						Count: 1
+						id: "astral_dimension:astranite_armor_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5129A824550FB50D"
+					item: {
+						Count: 1
+						id: "astral_dimension:astranite_armor_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armadura de Astranita"
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4123116F122078C7"]
+			description: [
+				"O lúcido é um metal brilhante que serve de base pro upgrade das ferramentas e armaduras."
+				"Dica: a rocha lúcida dá mais lingotes que você imagina, então pode minerar sem medo."
+			]
+			id: "29B5B5FE27075765"
+			rewards: [
+				{
+					id: "0107619FC0373487"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 16
+					id: "63A4D0F6D75758EC"
+					item: "astral_dimension:moonstone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5171248F45F12408"
+					item: "astral_dimension:lunar_soil"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1CBCCC79D802BBB2"
+					item: "astral_dimension:lucid_rock"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2002496865BB1C89"
+					item: "astral_dimension:lucid_ingot"
+					type: "item"
+				}
+			]
+			title: "Lúcido"
+			x: 12.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["29B5B5FE27075765"]
+			description: [
+				"As ferramentas lúcidas são o upgrade natural das de astranita, e o molde de upgrade liga as duas coisas."
+				"Dica: faça o molde antes de fazer a ferramenta, pra não precisar de material duas vezes."
+			]
+			id: "11494A938AA139C0"
+			rewards: [
+				{
+					id: "1F3D6E4ACE7F2592"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 16
+					id: "57A100DDEE41AF6F"
+					item: "astral_dimension:astranite_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7CFE41D395CC1E0E"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "17C214BAC108F571"
+					item: {
+						Count: 1
+						id: "astral_dimension:lucid_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7A11EE1244EDE77D"
+					item: {
+						Count: 1
+						id: "astral_dimension:lucid_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "56640D9C8E3E8D7C"
+					item: "astral_dimension:lucid_upgrade_smithing_template"
+					type: "item"
+				}
+			]
+			title: "Ferramentas Lúcidas"
+			x: 14.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["11494A938AA139C0"]
+			description: [
+				"A armadura lúcida é o conjunto que fecha a fase de equipamento intermediária da dimensão."
+				"Dica: monte as peças uma de cada vez, guardando o lúcido restante pras próximas."
+			]
+			id: "270443DE472CA512"
+			rewards: [
+				{
+					id: "3A1D540AFF494380"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					count: 8
+					id: "75F00C06EDEFD622"
+					item: "astral_dimension:lucid_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5FDE696299236F04"
+					item: "minecraft:iron_block"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "788E16686B522AF9"
+					item: {
+						Count: 1
+						id: "astral_dimension:lucid_armor_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "21DCF037EE8A0B9C"
+					item: {
+						Count: 1
+						id: "astral_dimension:lucid_armor_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "66E8F76A58D6B9FD"
+					item: {
+						Count: 1
+						id: "astral_dimension:lucid_armor_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1885A986D2EA13A2"
+					item: {
+						Count: 1
+						id: "astral_dimension:lucid_armor_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armadura Lúcida"
+			x: 16.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["270443DE472CA512"]
+			description: [
+				"A pirita parece ouro, mas é material que sustenta vários itens de troca da dimensão."
+				"Dica: não use a pirita em receita antes de checar o JEI, porque ela tem usos próprios."
+			]
+			id: "28347F628D5EE8D9"
+			rewards: [
+				{
+					id: "544B1B531DDC682C"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 16
+					id: "17D78D7A14254C95"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4607BF00859EB998"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "69686DDCD40434CD"
+					item: "astral_dimension:pyrite"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "71C9D3AC18204882"
+					item: "astral_dimension:pyrite_coin"
+					type: "item"
+				}
+			]
+			title: "Pirita"
+			x: 18.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4337D7A581C049A7"]
+			description: [
+				"O quartzo rosa e a rosa são o que dá cor ao bioma rosado, e servem pra construção bonita."
+				"Dica: colha as rosas com calma, porque elas nascem em pequenos grupos."
+			]
+			id: "4A1ECE3565B945EA"
+			rewards: [
+				{
+					id: "1C1CB5771578AC0E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "36FA28E716506A15"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "05AB0D1735A88355"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+			]
+			subtitle: "&7Biomas"
+			tasks: [
+				{
+					count: 16L
+					id: "69E0EDA12ED4D385"
+					item: "astral_dimension:rose_quartz"
+					type: "item"
+				}
+				{
+					id: "601728F5AC96003E"
+					item: "astral_dimension:rose"
+					type: "item"
+				}
+			]
+			title: "Quartzo Rosa"
+			x: 8.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4A1ECE3565B945EA"]
+			description: [
+				"O bioma ardente tem fogo por todo lado, e você vai precisar de resistência ao fogo pra ficar nele."
+				"Dica: leve poção de resistência ao fogo antes de entrar, senão a exploração fica curta."
+			]
+			id: "428E1F786CBC00A5"
+			rewards: [
+				{
+					id: "24A9138E143DC57C"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 8
+					id: "280FF2B61E00A736"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "420CFBEE6A8F02CD"
+					item: "minecraft:magma_cream"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "2741434E6F467879"
+					item: "astral_dimension:fiery_mushroom"
+					type: "item"
+				}
+				{
+					id: "0EB5CBDE268F20D4"
+					item: "astral_dimension:magma_feather"
+					type: "item"
+				}
+			]
+			title: "Bioma Ardente"
+			x: 10.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["428E1F786CBC00A5"]
+			description: [
+				"O bioma solar traz plantas que dão luz e a membrana usada em itens de energia da dimensão."
+				"Dica: leve comida, porque o bioma é longo e a volta costuma demorar mais do que parece."
+			]
+			id: "25CE5CA9B0CE12E4"
+			rewards: [
+				{
+					id: "6A68D28E17EAFBC6"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 16
+					id: "05525F23EB1F448D"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "69E98BF34F85437A"
+					item: "minecraft:gold_nugget"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "18095656E8D3E227"
+					item: "astral_dimension:solar_pulp"
+					type: "item"
+				}
+				{
+					id: "192512D6E0603387"
+					item: "astral_dimension:solar_membrane"
+					type: "item"
+				}
+			]
+			title: "Bioma Solar"
+			x: 12.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["25CE5CA9B0CE12E4"]
+			description: [
+				"O bioma elétrico é onde tudo dá choque, e as sementes e lágrimas daqui são usadas em máquinas."
+				"Dica: explore com algo que isole, senão o choque pega a cada passo."
+			]
+			id: "79F2F311BBA896DC"
+			rewards: [
+				{
+					id: "32F9B4A8ABA0BAC5"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 32
+					id: "59A2C31D7F4FBBF7"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "2E8F9700E7C7299B"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "434D07B63C597DB7"
+					item: {
+						Count: 1
+						id: "astral_dimension:electric_seeds"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4BD376A7206CA32F"
+					item: "astral_dimension:electric_tear"
+					type: "item"
+				}
+			]
+			title: "Bioma Elétrico"
+			x: 14.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["79F2F311BBA896DC"]
+			description: [
+				"As terras hostis são um bioma gelado e difícil, e o couro e os feijões daqui são materiais de sobrevivência."
+				"Dica: monte um abrigo rápido com o que tiver antes de explorar a fundo."
+			]
+			id: "76F50AFB7C964EF2"
+			rewards: [
+				{
+					id: "71ADC04570B048AD"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 16
+					id: "6D25406B5CC2E29B"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "27628CB4CF887EB5"
+					item: "minecraft:cooked_porkchop"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "4DE45B3F8C2238CF"
+					item: "astral_dimension:harsh_leather"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "606C8E73B1A1F97F"
+					item: "astral_dimension:harsh_beans"
+					type: "item"
+				}
+			]
+			title: "Terras Hostis"
+			x: 16.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["76F50AFB7C964EF2"]
+			description: [
+				"O ectoplasma é o resíduo fantasmagórico que sobra de quem vive nas sombras da dimensão."
+				"Dica: junte o ectoplasma de uma vez, porque ele aparece em pouca quantidade."
+			]
+			id: "59CA74A0DD396DFA"
+			rewards: [
+				{
+					id: "245D277F021716C8"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 16
+					id: "16AEA775615C2A33"
+					item: "minecraft:soul_sand"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "158217D96551BC09"
+					item: "minecraft:ghast_tear"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "5016B3593D341137"
+					item: "astral_dimension:ectoplasm"
+					type: "item"
+				}
+				{
+					id: "3D6BC6043CDB9D07"
+					item: "astral_dimension:astral_ectoplasm"
+					type: "item"
+				}
+			]
+			title: "Ectoplasma"
+			x: 18.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["59CA74A0DD396DFA"]
+			description: [
+				"A geleia fantasma vem das águas da dimensão, e a pérola nanta é rara e cara."
+				"Dica: leve equipamento de respiração se for mergulhar, porque a água é profunda."
+			]
+			id: "41D1A23BE3A4C825"
+			rewards: [
+				{
+					id: "7B68ADD5890D3470"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 16
+					id: "372111975697B040"
+					item: "minecraft:prismarine_shard"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5EC5E344449D5925"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "7301B7E5BB41556F"
+					item: "astral_dimension:ghost_jelly"
+					type: "item"
+				}
+				{
+					id: "6D621A30BB80E619"
+					item: "astral_dimension:nanta_pearl"
+					type: "item"
+				}
+			]
+			title: "Geleia Fantasma"
+			x: 20.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6FEAD56D604FE180"]
+			description: [
+				"Os fragmentos do vazio são o primeiro contato com a parte mais perigosa da dimensão."
+				"Dica: junte os fragmentos com calma, porque eles são a base do cristal e da presa."
+			]
+			id: "5A35D87A7D13461C"
+			rewards: [
+				{
+					id: "315AE3439AE048C1"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "15F6A032C03FE992"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7A0DF5CE9233BDBB"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+			]
+			subtitle: "&7Vazio"
+			tasks: [
+				{
+					count: 8L
+					id: "2918E7E02B3546DE"
+					item: "astral_dimension:void_shards"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "520474774DFD91A8"
+					item: "astral_dimension:void_gem"
+					type: "item"
+				}
+			]
+			title: "Minério do Vazio"
+			x: 8.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5A35D87A7D13461C"]
+			description: [
+				"O cristal do vazio é energia do vazio cristalizada, e ele é o que liga a parte de magia."
+				"Dica: use o cristal logo depois de fazer, porque ele pode ser instável se guardado por muito tempo."
+			]
+			id: "479A13FA2FAC8AB3"
+			rewards: [
+				{
+					id: "1921D3433F165AA6"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 8
+					id: "17F559E51A7FEAE7"
+					item: "astral_dimension:void_shards"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "722CFD7EA1EC20AB"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "5EB124FAEB7C2169"
+				item: "astral_dimension:void_crystal"
+				type: "item"
+			}]
+			title: "Cristal do Vazio"
+			x: 10.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["479A13FA2FAC8AB3"]
+			description: [
+				"A presa do vazio vem de criaturas do vazio, e é um material que você só consegue lá."
+				"Dica: lute perto de um bloco de cobertura, pra não ser pego de surpresa."
+			]
+			id: "2BDD4DE7DCE52F4D"
+			rewards: [
+				{
+					id: "104866F0F8785F18"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 4
+					id: "0A3EA82C63740C76"
+					item: "astral_dimension:void_gem"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "0039519FBD6E8220"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1C614D633EEF4194"
+				item: "astral_dimension:void_fang"
+				type: "item"
+			}]
+			title: "Presa do Vazio"
+			x: 12.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2BDD4DE7DCE52F4D"]
+			description: [
+				"A velka é o recurso que você purifica pra liberar a energia pura, e o purificador faz esse passo."
+				"Dica: purifique em lote, porque a velka pura é a que você mais vai usar."
+			]
+			id: "2670574EAC439C0E"
+			rewards: [
+				{
+					id: "0CA8FD2B5433034F"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 2
+					id: "4C8B7E4EC16B024F"
+					item: "astral_dimension:void_crystal"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "53F2FD8E1F364F46"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "31509452C8678AE0"
+					item: "astral_dimension:velka"
+					type: "item"
+				}
+				{
+					id: "7B7FE8BDA7C97C54"
+					item: "astral_dimension:pure_velka"
+					type: "item"
+				}
+				{
+					id: "6A31FF2C5EBFFA05"
+					item: "astral_dimension:velka_purifier"
+					type: "item"
+				}
+			]
+			title: "Velka"
+			x: 14.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2670574EAC439C0E"]
+			description: [
+				"O postrum é um material raro e é o que sustenta as escamas e o orbe da dimensão."
+				"Dica: não gaste o postrum antes de ter o que você precisa, porque ele é difícil de achar."
+			]
+			id: "62418EAE82A42E19"
+			rewards: [
+				{
+					id: "56F8A03E0A37ADB0"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 2
+					id: "678441BFB8BA096A"
+					item: "astral_dimension:void_fang"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4728063D67BF2547"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "004D2D646BF3FDE2"
+					item: "astral_dimension:postrum"
+					type: "item"
+				}
+				{
+					id: "794A0D44B379004E"
+					item: "astral_dimension:postrum_scales"
+					type: "item"
+				}
+				{
+					id: "4C0DD382B89BC185"
+					item: "astral_dimension:postrum_orb"
+					type: "item"
+				}
+			]
+			title: "Postrum"
+			x: 16.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["62418EAE82A42E19"]
+			description: [
+				"O vazio puro é a essência do vazio, e o devorador é o que você encontra junto dele."
+				"Dica: leve armadura boa e poção de cura, porque esse passo é mais perigoso."
+			]
+			id: "035B0420B56CFCC5"
+			rewards: [
+				{
+					id: "6C6B4281DE098AB9"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					count: 2
+					id: "5D231AFDB0F0C7D2"
+					item: "astral_dimension:void_gem"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6852997FE0AF663E"
+					item: "astral_dimension:pure_void"
+					type: "item"
+				}
+				{
+					id: "689238CAAA6DC9BA"
+					item: {
+						Count: 1
+						id: "astral_dimension:void_eater"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Vazio Puro"
+			x: 18.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["29B5B5FE27075765"]
+			description: [
+				"O Jailor é o primeiro chefe grande da dimensão, e derrotá-lo é um marco da progressão."
+				"Dica: lute com equipamento de astranita completo e poção de cura."
+			]
+			id: "57924B6EF4D7FD19"
+			rewards: [
+				{
+					id: "5A8DBA9372ED5BCC"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "2CA04ECF4891A14E"
+					item: "astral_dimension:astranite_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7A830B0C9613C37A"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "&7Chefes Astrais"
+			tasks: [{
+				entity: "astral_dimension:jailor"
+				id: "4582A50952ACFD1E"
+				type: "kill"
+				value: 1L
+			}]
+			title: "O Carcereiro"
+			x: 14.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["57924B6EF4D7FD19"]
+			description: [
+				"Pyrathis é o senhor do fogo astral e aparece nos biomas quentes da dimensão."
+				"Dica: use resistência ao fogo antes de começar a luta."
+			]
+			icon: "astral_dimension:pyrathis_heart"
+			id: "232BB8C3153DDDF3"
+			rewards: [
+				{
+					id: "537012C3D0F8FDE8"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 16
+					id: "6C5DFE8196265E8B"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "3FCB34925E61FCA1"
+					item: "astral_dimension:astral_stone"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				entity: "astral_dimension:pyrathis"
+				icon: "astral_dimension:pyrathis_heart"
+				id: "1D0C572188595818"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Pyrathis"
+			x: 16.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["232BB8C3153DDDF3"]
+			description: [
+				"Firestorm é a tempestade de fogo, e a luta pede mobilidade pra não ser atingido."
+				"Dica: fique em movimento e não parado no meio da arena."
+			]
+			icon: "astral_dimension:firestorm_egg"
+			id: "37A4929838E40E88"
+			rewards: [
+				{
+					id: "2F68DD53AE949E73"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 16
+					id: "583C0939482E2592"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5FEC30930FC91D9D"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				entity: "astral_dimension:firestorm"
+				icon: "astral_dimension:firestorm_egg"
+				id: "31B95B41F2DE9745"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Firestorm"
+			x: 18.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["37A4929838E40E88"]
+			description: [
+				"Helioos é um dos guardiões mais fortes da dimensão e cobra caro por qualquer descuido."
+				"Entre com a armadura mais forte que tiver, comida sobrando e um totem de reserva."
+			]
+			id: "78B050BBD1B6799A"
+			rewards: [
+				{
+					id: "3894AD26D0015539"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 4
+					id: "0BB3D9283278D551"
+					item: "astral_dimension:lucid_ingot"
+					type: "item"
+				}
+				{
+					id: "7B46DFF91B5E4A2E"
+					item: "astral_dimension:void_gem"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				entity: "astral_dimension:helioos"
+				id: "211D6F9D80E4A6E5"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Helioos"
+			x: 20.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["78B050BBD1B6799A"]
+			description: [
+				"O verme do vazio é colossal e aparece de surpresa, então fique atento ao chão."
+				"Dica: lute em área aberta, pra ter espaço de fuga."
+			]
+			icon: "astral_dimension:worm_eye"
+			id: "571944D4D29C77C4"
+			rewards: [
+				{
+					id: "51B86CBC90E818D0"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 4
+					id: "656001B77135E8FA"
+					item: "astral_dimension:void_crystal"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "17B6104E97578211"
+					item: "astral_dimension:postrum"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				entity: "astral_dimension:void_worm"
+				icon: "astral_dimension:worm_eye"
+				id: "502A87C015A2226B"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Verme do Vazio"
+			x: 22.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["571944D4D29C77C4"]
+			description: [
+				"O Anjo é um chefe celestial e aparece quando você já tem equipamento bom."
+				"Dica: leve poção de cura e equipamento completo antes de encarar."
+			]
+			icon: "astral_dimension:angel_debris"
+			id: "57775235CD3E7C3B"
+			rewards: [
+				{
+					id: "3D960F79654B8B95"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 4
+					id: "380DE94ADEBA1CAB"
+					item: "astral_dimension:lucid_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4FC485332CC45E34"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				entity: "astral_dimension:angel_boss"
+				icon: "astral_dimension:angel_debris"
+				id: "2A6F2B837EF476BF"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&dO Anjo"
+			x: 24.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["57775235CD3E7C3B"]
+			description: [
+				"O Titã do Vazio é o chefe mais poderoso da dimensão, e derrotá-lo mostra que você dominou o lugar."
+				"Dica: monte equipamento completo antes de tentar, porque é uma luta longa."
+			]
+			icon: "astral_dimension:void_trophy"
+			id: "1F87FD2C6DCEB433"
+			rewards: [
+				{
+					id: "3B9EB59A033C908C"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+				{
+					count: 2
+					id: "29210E235BDAEB96"
+					item: "astral_dimension:void_gem"
+					type: "item"
+				}
+				{
+					id: "61C17B8F4F7D7DAA"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "astral_dimension:void_titan"
+				icon: "astral_dimension:void_trophy"
+				id: "3FDFA6DDB0237824"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&5Titã do Vazio"
+			x: 26.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5A35D87A7D13461C"]
+			description: [
+				"O altar astral é o lugar onde o poder da dimensão se concentra, e é o primeiro passo das relíquias."
+				"Dica: deixe o altar perto de onde você mora, pra não ter que voltar à dimensão toda hora."
+			]
+			id: "19F7FB7437D73A2F"
+			rewards: [
+				{
+					id: "11B84AF8D647055D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 32
+					id: "543C079161AF1F0C"
+					item: "astral_dimension:astral_stone"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7DB82E6C03F31E43"
+					item: "astral_dimension:astral_marble"
+					type: "item"
+				}
+			]
+			subtitle: "&7Altares e Relíquias"
+			tasks: [{
+				id: "50CE25E6DBFB46FA"
+				item: "astral_dimension:astral_altar"
+				type: "item"
+			}]
+			title: "Altar Astral"
+			x: 10.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["19F7FB7437D73A2F"]
+			description: [
+				"O amuleto astral é uma relíquia da dimensão e é o que você usa pra carregar o poder dela."
+				"Dica: use o amuleto no equipamento de combate, que ele ajuda bastante."
+			]
+			id: "77AEB741576D5E97"
+			rewards: [
+				{
+					id: "7DA514F310C42406"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 16
+					id: "1E91353F42FD775C"
+					item: "astral_dimension:astral_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3573E06F35A2BD02"
+					item: "astral_dimension:astranite_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7E0BD0C7FD1022B8"
+				item: {
+					Count: 1
+					id: "astral_dimension:astral_amulet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Amuleto Astral"
+			x: 12.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["77AEB741576D5E97"]
+			description: [
+				"A espada astral é uma lâmina forte, e é a arma que você vai usar em quase todos os chefes."
+				"Dica: use ela com o escudo, pra ter mais chance de bloquear o golpe."
+			]
+			id: "2CCE29D3D41AE647"
+			rewards: [
+				{
+					id: "64DD692293C847E7"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 8
+					id: "18B198FA9679CE91"
+					item: "astral_dimension:lucid_ingot"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3F89FDD0E01F681A"
+					item: "astral_dimension:astranite_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "412C5F2A4F153551"
+				item: {
+					Count: 1
+					id: "astral_dimension:astral_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Espada Astral"
+			x: 14.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2CCE29D3D41AE647"]
+			description: [
+				"Os cajados de levitação e de gelo dão mobilidade e controle na luta, e você vai precisar dos dois."
+				"Dica: use o de levitação pra alcançar lugares altos sem depender de escada."
+			]
+			id: "30C00AEF6B583A8A"
+			rewards: [
+				{
+					id: "28F9BA18A33ECD5A"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 4
+					id: "366EF0268C25C337"
+					item: "astral_dimension:void_crystal"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3E16633958E6BB00"
+					item: "astral_dimension:void_gem"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7B6BF79B422E2A4B"
+					item: {
+						Count: 1
+						id: "astral_dimension:staff_of_levitation"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "68DA8F95DBCF0318"
+					item: {
+						Count: 1
+						id: "astral_dimension:ice_wand"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Cajados"
+			x: 16.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["30C00AEF6B583A8A"]
+			description: [
+				"O altar supremo é o mais poderoso da dimensão, e ele pede tudo que você juntou até aqui."
+				"Dica: monte o altar com calma, porque ele consome bastante material de uma vez."
+			]
+			id: "133645A62C3015DE"
+			rewards: [
+				{
+					id: "43931EE9E182B74A"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 4
+					id: "1D53617119A4815D"
+					item: "astral_dimension:void_crystal"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "01A22489BE1710DE"
+					item: "astral_dimension:astral_marble"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4472AFDED59ECFD4"
+				item: "astral_dimension:supreme_altar"
+				type: "item"
+			}]
+			title: "Altar Supremo"
+			x: 18.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["133645A62C3015DE"]
+			description: [
+				"O troféu astral é a prova de que você dominou a dimensão."
+				"Dica: guarde ele com carinho, porque ele também é usado no objetivo final."
+			]
+			id: "567B8E02ABFFA25E"
+			rewards: [
+				{
+					id: "40DF1C51F8999EB7"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 2
+					id: "36C49FCE818243CB"
+					item: "astral_dimension:void_gem"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7C8585F675E8935E"
+					item: "astral_dimension:lucid_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "44B5553E7606F627"
+				item: "astral_dimension:astral_trophy"
+				type: "item"
+			}]
+			title: "Troféu Astral"
+			x: 20.5d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"247F2DDEA749991E"
+				"28347F628D5EE8D9"
+				"41D1A23BE3A4C825"
+				"035B0420B56CFCC5"
+				"1F87FD2C6DCEB433"
+				"567B8E02ABFFA25E"
+			]
+			description: [
+				"Senhor astral: você percorreu a dimensão inteira, dos biomas aos chefes mais fortes."
+				"Escolha abaixo a recompensa que mais vai facilitar a sua próxima aventura."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "6FAC698869BF9B7D"
+			rewards: [
+				{
+					id: "47F3BF01400204C0"
+					type: "xp_levels"
+					xp_levels: 80
+				}
+				{
+					id: "2D100EE0866DE516"
+					table_id: 8146053645802651467L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 2.5d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					id: "540373DE747086AE"
+					item: "astral_dimension:astral_trophy"
+					type: "item"
+				}
+				{
+					id: "008FCF19EA8FB8E6"
+					item: "astral_dimension:void_trophy"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "3B3EF3FE72F66636"
+					item: "astral_dimension:lucid_ingot"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "5DC396C094A325A5"
+					item: "astral_dimension:astranite_ingot"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1D7A3BD828208829"
+					item: "astral_dimension:void_gem"
+					type: "item"
+				}
+				{
+					id: "07EC6164D4169715"
+					item: {
+						Count: 1
+						id: "astral_dimension:astral_amulet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "24A46A9470EA4838"
+					item: {
+						Count: 1
+						id: "astral_dimension:lucid_armor_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&5&lSenhor Astral"
+			x: 29.5d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Uma dimensão inteira de biomas, masmorras e chefes."]
+	title: "&5Astral Dimension"
+}

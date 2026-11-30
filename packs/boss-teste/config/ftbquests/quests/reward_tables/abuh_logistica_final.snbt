@@ -1,0 +1,13 @@
+{
+	id: "2E2B36717890235D"
+	loot_size: 1
+	order_index: 20
+	rewards: [
+		{ item: "sophisticatedstorage:stack_upgrade_tier_5" }
+		{ item: "pipez:ultimate_upgrade" }
+		{ item: "fluxnetworks:herculean_flux_storage" }
+		{ item: "compactmachines:machine_giant" }
+		{ item: "ironfurnaces:netherite_furnace" }
+	]
+	title: "Escolha uma recompensa"
+}

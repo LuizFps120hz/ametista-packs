@@ -1,0 +1,705 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "olhos_do_end"
+	group: "486134B48CA6D75C"
+	icon: "endrem:ancient_portal_frame"
+	id: "32017BEB2470388B"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["77861F5969BB729B"]
+			description: [
+				"Com o &5End Remastered&r, o portal da fortaleza não aceita mais Olhos do Ender comuns. Ele usa uma &dMoldura de Portal Antigo&r, e cada moldura só aceita um tipo especial de olho."
+				"Existem &e16 olhos diferentes&r e você precisa de &e12 tipos distintos&r para abrir o portal. O Olho do Ender comum ainda serve para achar a fortaleza e para algumas receitas."
+				"Este capítulo mostra onde achar cada um. Complete 12 deles para liberar o portal."
+			]
+			icon: "endrem:ancient_portal_frame"
+			id: "3E939AA908D4BBB9"
+			rewards: [
+				{
+					id: "4C332BCF1EF2CA18"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 4
+					id: "3E8AB00A879E42E0"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "&7End Remastered"
+			tasks: [{
+				id: "2917D107C3DC1F48"
+				type: "checkmark"
+			}]
+			title: "Os Olhos do End"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3E939AA908D4BBB9"]
+			description: [
+				"Fica nos baús das &epirâmides do deserto&r. Às vezes aparece também em baús de &emasmorras&r (as salas com gerador de monstros)."
+				"Cuidado com a placa de pressão no centro da pirâmide: ela ativa uma armadilha de TNT."
+			]
+			id: "28D471ED3C901A2F"
+			rewards: [
+				{
+					id: "641DF2E235E5491E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "593C138BE45231EA"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+			]
+			subtitle: "&7Baú: Pirâmide do Deserto"
+			tasks: [{
+				id: "20B658173130A74E"
+				item: {
+					Count: 1
+					id: "endrem:old_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Olho Velho"
+			x: -4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3E939AA908D4BBB9"]
+			description: [
+				"Fica nos baús dos &etemplos da selva&r."
+				"Desarme os fios de armadilha antes de pegar o baú, ou leve flechas na cara."
+			]
+			id: "3548B7EBFBA63FF0"
+			rewards: [
+				{
+					id: "366C0C08593EADC5"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "5E1E6D8F25E28521"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			subtitle: "&7Baú: Templo da Selva"
+			tasks: [{
+				id: "5350E425FDD562B8"
+				item: {
+					Count: 1
+					id: "endrem:rogue_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Olho Ladino"
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3E939AA908D4BBB9"]
+			description: [
+				"Fica no baú do porão secreto dos &eiglus&r. O alçapão fica embaixo do tapete."
+				"Nem todo iglu tem porão, então procure em mais de um."
+			]
+			id: "531028C8D9D4B4F2"
+			rewards: [
+				{
+					id: "5D1E6E88335EC2ED"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "17355839EDF02C28"
+					item: "minecraft:blue_ice"
+					type: "item"
+				}
+			]
+			subtitle: "&7Baú: Iglu"
+			tasks: [{
+				id: "201A772CA5D2B02E"
+				item: {
+					Count: 1
+					id: "endrem:cold_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Olho Frio"
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3E939AA908D4BBB9"]
+			description: [
+				"Fica nos baús das &eminas abandonadas&r (os carrinhos com baú) e em baús de &emasmorras&r."
+				"Leve tochas e uma tesoura: as minas são cheias de teias e aranhas das cavernas."
+			]
+			id: "555CBEC275B2D10A"
+			rewards: [
+				{
+					id: "747B357A87CEE3B4"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 32
+					id: "46FDEC9F330A5379"
+					item: "minecraft:torch"
+					type: "item"
+				}
+			]
+			subtitle: "&7Baú: Mina Abandonada"
+			tasks: [{
+				id: "43EC8F19E441CF50"
+				item: {
+					Count: 1
+					id: "endrem:lost_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Olho Perdido"
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3E939AA908D4BBB9"]
+			description: [
+				"Fica no &etesouro enterrado&r e nos baús de tesouro dos &enaufrágios&r."
+				"Os mapas do tesouro aparecem nos naufrágios e nas ruínas oceânicas."
+			]
+			id: "43504B5105CE4E3E"
+			rewards: [
+				{
+					id: "7FA4AE38F61FDB9A"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2058B635E0721F29"
+					item: "minecraft:heart_of_the_sea"
+					type: "item"
+				}
+			]
+			subtitle: "&7Baú: Tesouro Enterrado / Naufrágio"
+			tasks: [{
+				id: "110FF5252019EF71"
+				item: {
+					Count: 1
+					id: "endrem:black_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Olho Negro"
+			x: -4.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3E939AA908D4BBB9"]
+			description: [
+				"Fica no baú do topo dos &epostos de saqueadores&r."
+				"Matar o capitão te dá o efeito Mau Presságio. Não entre numa vila com ele se não quiser uma invasão."
+			]
+			id: "11C975FAC37063B7"
+			rewards: [
+				{
+					id: "77961D3007EAE858"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 32
+					id: "4360C468D841EF95"
+					item: "minecraft:arrow"
+					type: "item"
+				}
+			]
+			subtitle: "&7Baú: Posto de Saqueadores"
+			tasks: [{
+				id: "1F794B7E8431F37F"
+				item: {
+					Count: 1
+					id: "endrem:corrupted_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Olho Corrompido"
+			x: -1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3E939AA908D4BBB9"]
+			description: [
+				"Fica nos baús das &emansões da floresta&r e também pode cair dos &eevocadores&r."
+				"A mansão é enorme e cheia de illagers. Use o Explorer's Compass para achar."
+			]
+			id: "71D0EAB8821E1D58"
+			rewards: [
+				{
+					id: "5AC96767C90D3A21"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "567F638A3EEBDEC2"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+			]
+			subtitle: "&7Mansão da Floresta / Evocador"
+			tasks: [{
+				id: "1716F9F28B19B5B5"
+				item: {
+					Count: 1
+					id: "endrem:magical_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Olho Mágico"
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3E939AA908D4BBB9"]
+			description: [
+				"Fica nos baús das &efortalezas do Nether&r."
+				"Leve resistência ao fogo: blazes e esqueletos wither guardam os corredores."
+			]
+			id: "4ECABCAA5EE07FEC"
+			rewards: [
+				{
+					id: "5ADA401AF141DBF0"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 8
+					id: "5284301BC46E07F0"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+			]
+			subtitle: "&7Baú: Fortaleza do Nether"
+			tasks: [{
+				id: "2217F32337EC7522"
+				item: {
+					Count: 1
+					id: "endrem:nether_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Olho do Nether"
+			x: 4.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3E939AA908D4BBB9"]
+			description: [
+				"Fica no baú de tesouro dos &ebastiões&r, no Nether."
+				"Use uma peça de armadura de ouro para os piglins não atacarem, mas os brutos atacam mesmo assim."
+			]
+			id: "291540B7843CA3B2"
+			rewards: [
+				{
+					id: "061FAA29F0D9B066"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 2
+					id: "394CADFFF9F55D80"
+					item: "minecraft:gold_block"
+					type: "item"
+				}
+			]
+			subtitle: "&7Baú: Bastião"
+			tasks: [{
+				id: "1E798CD30953AF18"
+				item: {
+					Count: 1
+					id: "endrem:cursed_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Olho Amaldiçoado"
+			x: -4.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["3E939AA908D4BBB9"]
+			description: [
+				"Cai do &eGuardião Ancião&r, que fica dentro dos monumentos oceânicos."
+				"Leve poções de respiração aquática e leite para tirar a Fadiga de Mineração."
+			]
+			id: "6C194EEA670E5C8A"
+			rewards: [
+				{
+					id: "39025F4ABD15AC25"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 16
+					id: "4CD1F97557F5D876"
+					item: "minecraft:prismarine_shard"
+					type: "item"
+				}
+			]
+			subtitle: "&7Drop: Guardião Ancião"
+			tasks: [{
+				id: "1A69C54857DA3F17"
+				item: {
+					Count: 1
+					id: "endrem:guardian_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Olho do Guardião"
+			x: -1.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["3E939AA908D4BBB9"]
+			description: [
+				"Cai do &eWither&r. Invoque o chefe com 3 crânios de esqueleto wither e 4 areias das almas."
+				"Lute longe da base, de preferência no subsolo ou no Nether, porque as explosões destroem tudo."
+			]
+			id: "7FFF8AE9B63B197F"
+			rewards: [
+				{
+					id: "025AD79C14A7C15D"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "7A544D3BCAAF84C4"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+			]
+			subtitle: "&7Drop: Wither"
+			tasks: [{
+				id: "62FBADFE8B52746B"
+				item: {
+					Count: 1
+					id: "endrem:wither_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Olho do Wither"
+			x: 1.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["3E939AA908D4BBB9"]
+			description: [
+				"Os &eclérigos&r (aldeões com o suporte de poções) podem vender este olho por esmeraldas."
+				"Se o seu clérigo não oferece, quebre e recoloque o suporte de poções antes de fazer a primeira troca com ele."
+			]
+			id: "34577F8E6BE76404"
+			rewards: [
+				{
+					id: "6B9944DFF35AA538"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 16
+					id: "61AC0B2E232A8D13"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			subtitle: "&7Troca: Clérigo"
+			tasks: [{
+				id: "28DB6DC6EDA327AD"
+				item: {
+					Count: 1
+					id: "endrem:evil_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Olho Maligno"
+			x: 4.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["3E939AA908D4BBB9"]
+			description: [
+				"Ao usar uma &emesa de encantamento&r, existe uma pequena chance de ganhar este olho."
+				"Encante bastante: livros e ferramentas baratas também contam."
+			]
+			id: "661E50BDDE351FF6"
+			rewards: [
+				{
+					id: "4D1A2CA17279A775"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 32
+					id: "1477DCA4CE2031E9"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+			]
+			subtitle: "&7Chance ao encantar"
+			tasks: [{
+				id: "2635C4618D411F7F"
+				item: {
+					Count: 1
+					id: "endrem:cryptic_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Olho Críptico"
+			x: -3.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["3E939AA908D4BBB9"]
+			description: [
+				"É fabricado com os quatro tipos de &ecoral&r, dois &esacos de tinta brilhante&r, dois &econduítes&r e um Olho do Ender."
+				"Os conduítes exigem corações do mar, então guarde os tesouros enterrados."
+			]
+			id: "5E2316EA7285C84C"
+			rewards: [
+				{
+					id: "7520DF7D17332B05"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 4
+					id: "67AF9B9046B8449B"
+					item: "minecraft:nautilus_shell"
+					type: "item"
+				}
+			]
+			subtitle: "&7Receita"
+			tasks: [{
+				id: "551C4E4CB5ECA029"
+				item: {
+					Count: 1
+					id: "endrem:exotic_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Olho Exótico"
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["3E939AA908D4BBB9"]
+			description: [
+				"Cai das &ebruxas&r. Elas aparecem nas cabanas do pântano e em qualquer lugar escuro."
+				"Mate rápido, porque elas bebem poções de cura."
+			]
+			id: "50EA56E38EE41D39"
+			rewards: [{
+				id: "42442FA9A0B3D00F"
+				type: "xp"
+				xp: 75
+			}]
+			subtitle: "&7Drop: Bruxa"
+			tasks: [{
+				id: "2049779B7B4EF6B0"
+				item: "endrem:witch_pupil"
+				type: "item"
+			}]
+			title: "Pupila de Bruxa"
+			x: 3.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["50EA56E38EE41D39"]
+			description: ["Junte a pupila de bruxa com um Olho do Ender na bancada."]
+			id: "37407DD0BB8925BD"
+			rewards: [
+				{
+					id: "2C5D0DC610C46B1D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "3BBBFF0A4D0D0B0D"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+			]
+			subtitle: "&7Receita"
+			tasks: [{
+				id: "1CF1B4872FA2F19D"
+				item: {
+					Count: 1
+					id: "endrem:witch_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Olho da Bruxa"
+			x: 3.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["3E939AA908D4BBB9"]
+			description: [
+				"Cai dos &ecavalos esqueletos&r, que aparecem com raios durante tempestades."
+				"Os cavaleiros esqueletos vêm em grupo de quatro, então vá preparado."
+			]
+			id: "69F648A624CC9EA1"
+			rewards: [{
+				id: "152D1DB6D928C4B3"
+				type: "xp"
+				xp: 75
+			}]
+			subtitle: "&7Drop: Cavalo Esqueleto"
+			tasks: [{
+				id: "02D40569EFE38A0A"
+				item: "endrem:undead_soul"
+				type: "item"
+			}]
+			title: "Alma Morta-Viva"
+			x: -3.0d
+			y: 14.0d
+		}
+		{
+			description: ["Monte com a alma morta-viva, uma membrana de phantom, um osso, carne podre e uma lágrima de ghast."]
+			id: "1BE95B7EFD39C3AA"
+			rewards: [
+				{
+					id: "506FBBD514B20871"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 4
+					id: "2FFEF2637012537F"
+					item: "minecraft:phantom_membrane"
+					type: "item"
+				}
+			]
+			subtitle: "&7Receita"
+			tasks: [{
+				id: "64B910AA53E77589"
+				item: {
+					Count: 1
+					id: "endrem:undead_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Olho Morto-Vivo"
+			x: 0.0d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"3548B7EBFBA63FF0"
+				"555CBEC275B2D10A"
+				"71D0EAB8821E1D58"
+				"4ECABCAA5EE07FEC"
+				"6C194EEA670E5C8A"
+				"7FFF8AE9B63B197F"
+				"661E50BDDE351FF6"
+				"37407DD0BB8925BD"
+				"1BE95B7EFD39C3AA"
+			]
+			description: [
+				"Com &e12 tipos diferentes&r de olho, vá até a fortaleza e coloque um em cada &dMoldura de Portal Antigo&r."
+				"Esta quest libera quando você completar 12 das quests de olho deste capítulo."
+			]
+			icon: "endrem:ancient_portal_frame"
+			id: "399257C775E4EE1B"
+			min_required_dependencies: 12
+			rewards: [
+				{
+					id: "5C35497A929845DC"
+					type: "xp"
+					xp: 500
+				}
+				{
+					count: 4
+					id: "7057B1F32BEC1490"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5B25A448B8C20017"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "&712 olhos diferentes"
+			tasks: [{
+				id: "49B08B4DB5280484"
+				type: "checkmark"
+			}]
+			title: "O Portal Antigo"
+			x: 7.5d
+			y: 7.5d
+		}
+	]
+	title: "&5Olhos do End"
+}

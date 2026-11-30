@@ -1,0 +1,1041 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cataclysm"
+	group: "486134B48CA6D75C"
+	icon: "cataclysm:ignitium_ingot"
+	id: "1B43247ADAE7E6DC"
+	images: [{
+		height: 19.5d
+		image: "abuhquests:textures/quests/cataclysm.png"
+		order: -100
+		rotation: 0.0d
+		width: 34.0d
+		x: 11.5d
+		y: -1.0d
+	}]
+	order_index: 0
+	quest_links: [{
+		id: "1A8FCBA502878AAA"
+		linked_quest: "16FE7DCADBE828D3"
+		shape: "rsquare"
+		x: -3.0d
+		y: 0.0d
+	}]
+	quests: [
+		{
+			dependencies: ["16FE7DCADBE828D3"]
+			description: [
+				"Cada chefe do &4Cataclysm&r vive numa estrutura própria. Use o &dExplorer's Compass&r para achá-las."
+				"Os &4olhos&r que eles largam apontam para a próxima estrutura."
+				"Se morrer, a &4Boss Respawner&r permite tentar de novo."
+			]
+			id: "74A9B07624C987CD"
+			rewards: [{
+				count: 4
+				id: "17F98C243F831722"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "4661BCB41F2BE391"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "0794292B29789240"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			title: "Preparação"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["74A9B07624C987CD"]
+			description: ["Esqueletos do deserto guardam a pirâmide."]
+			id: "19B30F19D8A1E121"
+			rewards: [{
+				id: "352302EEA2046619"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "cataclysm:koboleton"
+				id: "35424A4C85985412"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Kobolds"
+			x: 2.5d
+			y: -6.75d
+		}
+		{
+			dependencies: ["19B30F19D8A1E121"]
+			description: ["Um gladiador kobold."]
+			icon: "cataclysm:kobolediator_skull"
+			id: "3C7920931B2AE3FA"
+			rewards: [{
+				id: "2EACC883B356F63C"
+				type: "xp"
+				xp: 125
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "cataclysm:kobolediator"
+				icon: "cataclysm:kobolediator_skull"
+				id: "75570E4B5B985506"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Kobolediator"
+			x: 4.0d
+			y: -6.75d
+		}
+		{
+			dependencies: ["3C7920931B2AE3FA"]
+			description: ["A serpente da pirâmide."]
+			id: "498F5924F872B829"
+			rewards: [{
+				id: "3D53B301D2F5D1BD"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "cataclysm:wadjet"
+				id: "568A34C599B1A465"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Wadjet"
+			x: 5.5d
+			y: -6.75d
+		}
+		{
+			dependencies: ["498F5924F872B829"]
+			description: ["O faraó da &eCursed Pyramid&r."]
+			icon: "cataclysm:desert_eye"
+			id: "616044A6D74EFE2C"
+			rewards: [{
+				id: "021B7707E4FDE355"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				entity: "cataclysm:ancient_remnant"
+				icon: "cataclysm:desert_eye"
+				id: "7709DD9B147B8153"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&eAncient Remnant"
+			x: 7.0d
+			y: -6.75d
+		}
+		{
+			dependencies: ["616044A6D74EFE2C"]
+			description: ["O espólio do Remnant."]
+			id: "37FE9798CD0DC01F"
+			rewards: [{
+				id: "2D398755042951FB"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "7E6E9501DD2075BC"
+					item: "cataclysm:ancient_metal_ingot"
+					type: "item"
+				}
+				{
+					id: "3794947BAFF2D73F"
+					item: "cataclysm:remnant_skull"
+					type: "item"
+				}
+			]
+			title: "Metal Antigo"
+			x: 8.5d
+			y: -6.75d
+		}
+		{
+			dependencies: ["37FE9798CD0DC01F"]
+			description: ["Colar e tempestade engarrafada."]
+			id: "3272D2693D3735CD"
+			rewards: [{
+				id: "7F0D25E9D5A023A3"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					id: "0D057F5BD701E1D0"
+					item: "cataclysm:necklace_of_the_desert"
+					type: "item"
+				}
+				{
+					id: "768FCB209E823FEC"
+					item: "cataclysm:sandstorm_in_a_bottle"
+					type: "item"
+				}
+			]
+			title: "Relíquias do Deserto"
+			x: 10.0d
+			y: -6.75d
+		}
+		{
+			dependencies: [
+				"74A9B07624C987CD"
+				"49AA5E586DFFC394"
+			]
+			description: ["Guerreiros flamejantes."]
+			id: "70594C9CFA47B518"
+			rewards: [{
+				id: "550488610AC8BA01"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "cataclysm:ignited_revenant"
+				id: "49FE55C4BA8BB433"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Revenants"
+			x: 2.5d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: ["70594C9CFA47B518"]
+			description: ["Na &cSoul Black Smith&r do Nether."]
+			icon: "cataclysm:monstrous_eye"
+			id: "3BD2B5B1EF452E19"
+			rewards: [{
+				id: "4D71918474D4DA49"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				entity: "cataclysm:netherite_monstrosity"
+				icon: "cataclysm:monstrous_eye"
+				id: "7FBBBC54848C30BD"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&cNetherite Monstrosity"
+			x: 4.0d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: ["3BD2B5B1EF452E19"]
+			description: ["Os despojos da Monstrosity."]
+			id: "166E5CFAD4B51CE0"
+			rewards: [{
+				id: "045F1EB6A8D0CF78"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					id: "19A01242E9CC8316"
+					item: {
+						Count: 1
+						id: "cataclysm:monstrous_helm"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "38D5978ECAEA4D87"
+					item: "cataclysm:monstrous_horn"
+					type: "item"
+				}
+			]
+			title: "Elmo Monstruoso"
+			x: 5.5d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: ["166E5CFAD4B51CE0"]
+			description: ["Guardas da forja infernal."]
+			id: "750ACE7ACCFC82F6"
+			rewards: [{
+				id: "34354328D4E73E2F"
+				type: "xp"
+				xp: 175
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "cataclysm:ignited_berserker"
+				id: "0C94102869BDCD28"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Berserkers"
+			x: 7.0d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: ["750ACE7ACCFC82F6"]
+			description: ["O cavaleiro de fogo."]
+			icon: "cataclysm:flame_eye"
+			id: "087C51290A82D487"
+			rewards: [{
+				id: "4DA4D3E28F250D35"
+				type: "xp_levels"
+				xp_levels: 25
+			}]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				entity: "cataclysm:ignis"
+				icon: "cataclysm:flame_eye"
+				id: "7B0304ADB747CE97"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&cIgnis"
+			x: 8.5d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: ["087C51290A82D487"]
+			description: ["O metal do Ignis."]
+			id: "79033A51F4E7B595"
+			rewards: [{
+				id: "466078AA532FA872"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "64559D90692ED4B3"
+					item: "cataclysm:ignitium_ingot"
+					type: "item"
+				}
+				{
+					id: "7C1A64B09AAE406E"
+					item: "cataclysm:ignitium_upgrade_smithing_template"
+					type: "item"
+				}
+			]
+			title: "Ignitium"
+			x: 10.0d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: ["79033A51F4E7B595"]
+			description: ["Armadura de fogo."]
+			id: "5089CC713550A93F"
+			rewards: [{
+				id: "2BE5C86D5F12B5DA"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [
+				{
+					id: "29159DA7A26CAD58"
+					item: "cataclysm:ignitium_helmet"
+					type: "item"
+				}
+				{
+					id: "59CFCB2923E18F5D"
+					item: "cataclysm:ignitium_chestplate"
+					type: "item"
+				}
+				{
+					id: "3B57E282B5D2A7C0"
+					item: "cataclysm:ignitium_leggings"
+					type: "item"
+				}
+				{
+					id: "5B30A5EAB1D9103B"
+					item: "cataclysm:ignitium_boots"
+					type: "item"
+				}
+			]
+			title: "Armadura de Ignitium"
+			x: 11.5d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: ["5089CC713550A93F"]
+			description: ["Escudo e espada do Ignis."]
+			id: "18CAF5E36D49F4E3"
+			rewards: [{
+				id: "5F342D79A1C5CDCC"
+				type: "xp"
+				xp: 275
+			}]
+			tasks: [
+				{
+					id: "09192D596626D28F"
+					item: "cataclysm:bulwark_of_the_flame"
+					type: "item"
+				}
+				{
+					id: "1B7FF3C2D71ACB82"
+					item: "cataclysm:the_incinerator"
+					type: "item"
+				}
+			]
+			title: "Baluarte da Chama"
+			x: 13.0d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: [
+				"3BD2B5B1EF452E19"
+				"09321221C1122A0E"
+			]
+			description: ["Guardião da cidadela."]
+			id: "3E2865AEAA3DFB30"
+			rewards: [{
+				id: "7FD1156D7231D663"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "cataclysm:ender_golem"
+				id: "3576E6CE6F91CC04"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Ender Golem"
+			x: 6.0d
+			y: -1.35d
+		}
+		{
+			dependencies: ["3E2865AEAA3DFB30"]
+			description: ["Na &5Ruined Citadel&r do Fim."]
+			icon: "cataclysm:void_eye"
+			id: "03D68180E86980AA"
+			rewards: [{
+				id: "7E69B71237716D8F"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				entity: "cataclysm:ender_guardian"
+				icon: "cataclysm:void_eye"
+				id: "0FCC774565EE5C6B"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&5Ender Guardian"
+			x: 7.5d
+			y: -1.35d
+		}
+		{
+			dependencies: ["03D68180E86980AA"]
+			description: ["Arma do Ender Guardian."]
+			id: "6A7B4F2411189F3A"
+			rewards: [{
+				id: "09B19C6694E139DC"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "3A3F08AB26289073"
+				item: "cataclysm:gauntlet_of_guard"
+				type: "item"
+			}]
+			title: "Manopla da Guarda"
+			x: 9.0d
+			y: -1.35d
+		}
+		{
+			dependencies: ["6A7B4F2411189F3A"]
+			description: ["Energia do vazio concentrada."]
+			id: "39001E79F0797533"
+			rewards: [{
+				id: "1062047292328254"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [{
+				id: "63247A407445EFAD"
+				item: "cataclysm:void_core"
+				type: "item"
+			}]
+			title: "Núcleo do Vazio"
+			x: 10.5d
+			y: -1.35d
+		}
+		{
+			dependencies: ["39001E79F0797533"]
+			description: ["Armas do vazio."]
+			id: "17D62ACF6C4FC15E"
+			rewards: [{
+				id: "0D67E5BA3BF07808"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "61BB585536C7005F"
+					item: "cataclysm:void_forge"
+					type: "item"
+				}
+				{
+					id: "0A4096AD1D752611"
+					item: "cataclysm:void_assault_shoulder_weapon"
+					type: "item"
+				}
+			]
+			title: "Forja do Vazio"
+			x: 12.0d
+			y: -1.35d
+		}
+		{
+			dependencies: ["17D62ACF6C4FC15E"]
+			description: ["Um metal raro do Fim."]
+			id: "4B81A81E22C9CEDE"
+			rewards: [{
+				id: "61E850D139CBA670"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [{
+				count: 4L
+				id: "0D847D0123B58084"
+				item: "cataclysm:enderite_ingot"
+				type: "item"
+			}]
+			title: "Enderite"
+			x: 13.5d
+			y: -1.35d
+		}
+		{
+			dependencies: [
+				"087C51290A82D487"
+				"18E5B2E5DE463A3D"
+			]
+			description: ["Uma máquina de guerra Wither."]
+			icon: "cataclysm:mech_eye"
+			id: "4536D5D5D3BF9BE2"
+			rewards: [{
+				id: "5B592DA9DD4CA06B"
+				type: "xp_levels"
+				xp_levels: 25
+			}]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				entity: "cataclysm:the_harbinger"
+				icon: "cataclysm:mech_eye"
+				id: "1ECEE25E52A182C3"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&8The Harbinger"
+			x: 10.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["4536D5D5D3BF9BE2"]
+			description: ["O metal do Harbinger."]
+			id: "4E1A4D3FE34A266E"
+			rewards: [{
+				id: "44F7405D633EA5AC"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				count: 8L
+				id: "5C1244A48E570F23"
+				item: "cataclysm:witherite_ingot"
+				type: "item"
+			}]
+			title: "Witherite"
+			x: 12.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["4E1A4D3FE34A266E"]
+			description: ["Arma tecnológica."]
+			id: "748790745FB3C31B"
+			rewards: [{
+				id: "302BBAD8B0329C08"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					id: "2296B6D18F5C9474"
+					item: {
+						Count: 1
+						id: "cataclysm:laser_gatling"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "24F637F4C7D7A506"
+					item: "cataclysm:lava_power_cell"
+					type: "item"
+				}
+			]
+			title: "Gatling Laser"
+			x: 13.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["748790745FB3C31B"]
+			description: ["Combine armas e armaduras."]
+			id: "2BE2C16A6F69F4F2"
+			rewards: [{
+				id: "3E8319DFEE18B0E1"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [{
+				id: "0ECBD58C859E6E03"
+				item: "cataclysm:mechanical_fusion_anvil"
+				type: "item"
+			}]
+			title: "Bigorna de Fusão"
+			x: 15.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["2BE2C16A6F69F4F2"]
+			description: ["Um troféu sinistro."]
+			id: "6ACF941E33D8673E"
+			rewards: [{
+				id: "2811CDB9D813C396"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "6DB2E4EE83C0D79C"
+				item: "cataclysm:netherite_effigy"
+				type: "item"
+			}]
+			title: "Efígie de Netherite"
+			x: 16.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["616044A6D74EFE2C"]
+			description: ["Os habitantes da &1Sunken City&r."]
+			id: "74A757ED944F208B"
+			rewards: [{
+				id: "57837431200FA738"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "cataclysm:deepling"
+				id: "117199F241E9C8E3"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Deeplings"
+			x: 9.0d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: ["74A757ED944F208B"]
+			description: ["Um golem de coral."]
+			id: "7AB33679E8F992FD"
+			rewards: [{
+				id: "676482B327FE16DF"
+				type: "xp"
+				xp: 125
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "cataclysm:coralssus"
+				id: "54E89BD67602DA6B"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Coralssus"
+			x: 10.5d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: ["7AB33679E8F992FD"]
+			description: ["O monstro do fundo. Respiração aquática é obrigatória."]
+			icon: "cataclysm:abyss_eye"
+			id: "65395D14D670A02E"
+			rewards: [{
+				id: "4E89249D34BCCB12"
+				type: "xp_levels"
+				xp_levels: 25
+			}]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				entity: "cataclysm:the_leviathan"
+				icon: "cataclysm:abyss_eye"
+				id: "55B7E05BCCD16009"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&1The Leviathan"
+			x: 12.0d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: ["65395D14D670A02E"]
+			description: ["Despojos do Leviathan."]
+			id: "15EB004D270E9343"
+			rewards: [{
+				id: "3C3B5A75DFE7F7D5"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					id: "3B5AE9DF8D13FA6D"
+					item: "cataclysm:tidal_claws"
+					type: "item"
+				}
+				{
+					id: "52D438FF424342B0"
+					item: "cataclysm:abyssal_egg"
+					type: "item"
+				}
+			]
+			title: "Garras da Maré"
+			x: 13.5d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: ["15EB004D270E9343"]
+			description: ["Lanças de coral cristalizado."]
+			id: "558DE9C161DBB57B"
+			rewards: [{
+				id: "470D232F02814268"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "334D4CE0118C9735"
+					item: {
+						Count: 1
+						id: "cataclysm:coral_spear"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "30114550D79C6A01"
+					item: {
+						Count: 1
+						id: "cataclysm:coral_bardiche"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armas de Coral"
+			x: 15.0d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: ["558DE9C161DBB57B"]
+			description: ["Um item ritual."]
+			id: "01B0A6506714BAAA"
+			rewards: [{
+				id: "1A177FAEA83D0AB6"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [{
+				id: "01A00FE68EAAFD6B"
+				item: "cataclysm:abyssal_sacrifice"
+				type: "item"
+			}]
+			title: "Sacrifício Abissal"
+			x: 16.5d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: ["65395D14D670A02E"]
+			description: ["Mortos-vivos nórdicos."]
+			id: "296971BAA23921D7"
+			rewards: [{
+				id: "19CBB22580DFB8F3"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "cataclysm:draugr"
+				id: "5EA35DD5E268AB3B"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Draugrs"
+			x: 14.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["296971BAA23921D7"]
+			description: ["A elite morta-viva."]
+			icon: "cataclysm:draugr_head"
+			id: "3BB2353DEED19F10"
+			rewards: [{
+				id: "77FC90DD34DE7C06"
+				type: "xp"
+				xp: 125
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "cataclysm:royal_draugr"
+				icon: "cataclysm:draugr_head"
+				id: "2A84D0C520250848"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Draugr Real"
+			x: 15.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["3BB2353DEED19F10"]
+			description: ["O guerreiro amaldiçoado."]
+			icon: "cataclysm:cursed_eye"
+			id: "4DCA0ED080A8AD77"
+			rewards: [{
+				id: "39F482AA89F6BD5F"
+				type: "xp_levels"
+				xp_levels: 25
+			}]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				entity: "cataclysm:maledictus"
+				icon: "cataclysm:cursed_eye"
+				id: "6F8D71FD4E69282A"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&3Maledictus"
+			x: 17.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["4DCA0ED080A8AD77"]
+			description: ["Armadura amaldiçoada."]
+			id: "5219925353665B8D"
+			rewards: [{
+				id: "108653F0AE61C960"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					id: "2C1091663050746C"
+					item: "cataclysm:cursium_helmet"
+					type: "item"
+				}
+				{
+					id: "5607CEC2F1EFD2D5"
+					item: "cataclysm:cursium_chestplate"
+					type: "item"
+				}
+				{
+					id: "1C854BCF290DFE74"
+					item: "cataclysm:cursium_leggings"
+					type: "item"
+				}
+				{
+					id: "37DCF0A4E880ACC3"
+					item: "cataclysm:cursium_boots"
+					type: "item"
+				}
+			]
+			title: "Armadura de Cursium"
+			x: 18.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["5219925353665B8D"]
+			description: ["Criaturas marinhas de Scylla."]
+			id: "509BD8C205F2BACD"
+			rewards: [{
+				id: "78F5923DEF4C2015"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					entity: "cataclysm:hippocamtus"
+					id: "6B6A72C7548975CF"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "cataclysm:clawdian"
+					id: "197038641F48B895"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Guardas da Tempestade"
+			x: 20.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["509BD8C205F2BACD"]
+			description: ["A deusa da tempestade."]
+			icon: "cataclysm:storm_eye"
+			id: "1C8B59A2E6C633E6"
+			rewards: [{
+				id: "14F43A8264A114C7"
+				type: "xp_levels"
+				xp_levels: 30
+			}]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				entity: "cataclysm:scylla"
+				icon: "cataclysm:storm_eye"
+				id: "230B1718E18E6BFD"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&bScylla"
+			x: 21.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["1C8B59A2E6C633E6"]
+			description: ["Raios na mão."]
+			id: "7DB6CB3837474EA5"
+			rewards: [{
+				id: "789C66D64821B18D"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [
+				{
+					id: "3AC6108883D55654"
+					item: "cataclysm:essence_of_the_storm"
+					type: "item"
+				}
+				{
+					id: "124F63764D0179FA"
+					item: "cataclysm:astrape"
+					type: "item"
+				}
+				{
+					id: "796DB5572A00A24D"
+					item: "cataclysm:ceraunus"
+					type: "item"
+				}
+			]
+			title: "Armas da Tempestade"
+			x: 23.0d
+			y: 6.75d
+		}
+		{
+			dependencies: [
+				"3272D2693D3735CD"
+				"18CAF5E36D49F4E3"
+				"4B81A81E22C9CEDE"
+				"6ACF941E33D8673E"
+				"01B0A6506714BAAA"
+				"7DB6CB3837474EA5"
+			]
+			description: [
+				"&4OBJETIVO FINAL CATACLYSM&r"
+				"8 lingotes de cada metal de chefe, 4 essências da tempestade, o Void Core e a Manopla do Maelstrom."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "77B5F3401779B45A"
+			rewards: [{
+				id: "166C022432A38F05"
+				type: "xp_levels"
+				xp_levels: 100
+			}]
+			shape: "octagon"
+			size: 2.5d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					count: 8L
+					id: "2463997E443843F7"
+					item: "cataclysm:ignitium_ingot"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "72505FEE670E798E"
+					item: "cataclysm:cursium_ingot"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "52AEA569A8D80669"
+					item: "cataclysm:witherite_ingot"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "65973F2D29759ECF"
+					item: "cataclysm:ancient_metal_ingot"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "41FC68E2FCC025BE"
+					item: "cataclysm:essence_of_the_storm"
+					type: "item"
+				}
+				{
+					id: "4FE05CD8D1414C98"
+					item: "cataclysm:void_core"
+					type: "item"
+				}
+				{
+					id: "0DFB3803133FC765"
+					item: "cataclysm:gauntlet_of_maelstrom"
+					type: "item"
+				}
+			]
+			title: "&4&lCaçador de Cataclismos"
+			x: 26.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Os chefes mais difíceis do pack, um por estrutura."]
+	title: "&4L'Ender's Cataclysm"
+}

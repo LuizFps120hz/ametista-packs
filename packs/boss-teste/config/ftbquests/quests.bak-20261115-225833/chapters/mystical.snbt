@@ -1,0 +1,368 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mystical"
+	group: ""
+	icon: "mysticalagriculture:supremium_essence"
+	id: "205652DC83C29231"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["07A2CD96212A0DE5"]
+			description: ["Quebre minério de &2Inferium&r e plante as sementes. Tudo começa aqui."]
+			icon: "mysticalagriculture:inferium_essence"
+			id: "4150BBC542DD231B"
+			rewards: [{
+				count: 2
+				id: "134DB3C8E09105C4"
+				item: "mysticalagriculture:inferium_seeds"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				count: 64L
+				id: "74DB4D36152C1601"
+				item: "mysticalagriculture:inferium_essence"
+				type: "item"
+			}]
+			title: "Essência de Inferium"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1BF8324469187FC1"
+			rewards: [{
+				count: 8
+				id: "649960291FD2C03B"
+				item: "mysticalagriculture:prudentium_essence"
+				type: "item"
+			}]
+			tasks: [{
+				count: 32L
+				id: "1AE612CB4D80B666"
+				item: "mysticalagriculture:prudentium_essence"
+				type: "item"
+			}]
+			title: "Prudentium"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "091C0FB7DE80EC74"
+			rewards: [{
+				id: "12E3C1764FBF35D2"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [
+				{
+					id: "2C76FD2A14FE73AB"
+					item: "mysticalagriculture:infusion_altar"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "21F746BFC38963ED"
+					item: "mysticalagriculture:infusion_pedestal"
+					type: "item"
+				}
+				{
+					id: "7C06ECCC1D8D8E8A"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:infusion_crystal"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Altar de Infusão"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1BF8324469187FC1"]
+			id: "4DFD62755CCE160D"
+			rewards: [{
+				count: 8
+				id: "095235201B3109F5"
+				item: "mysticalagriculture:tertium_essence"
+				type: "item"
+			}]
+			tasks: [{
+				count: 32L
+				id: "64A50BAABFBFAE61"
+				item: "mysticalagriculture:tertium_essence"
+				type: "item"
+			}]
+			title: "Tertium"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["091C0FB7DE80EC74"]
+			id: "0787944A9EE08E7C"
+			rewards: [{
+				id: "4358232965597FD8"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [
+				{
+					id: "62BBD0CB742B1A55"
+					item: "mysticalagriculture:iron_seeds"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "1B9220C2136DC230"
+					item: "mysticalagriculture:iron_essence"
+					type: "item"
+				}
+			]
+			title: "Sementes de Ferro"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "0CC07CD80846DF4E"
+			rewards: [{
+				count: 8
+				id: "37A76BFAC8D2EC50"
+				item: "mysticalagriculture:imperium_essence"
+				type: "item"
+			}]
+			tasks: [{
+				count: 32L
+				id: "1ADD1A756FEC3213"
+				item: "mysticalagriculture:imperium_essence"
+				type: "item"
+			}]
+			title: "Imperium"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: ["Mate mobs com o Soulium Dagger para encher Soul Jars — necessário para sementes de mobs."]
+			id: "70CBC50E536E40A8"
+			rewards: [{
+				id: "6F59ECBE31F2ACC4"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [
+				{
+					id: "28062A0943340345"
+					item: "mysticalagriculture:soul_extractor"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "23408EC1D883DAB1"
+					item: "mysticalagriculture:soul_jar"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3BA25EC0ADE10B4F"
+					item: "mysticalagriculture:soulium_ingot"
+					type: "item"
+				}
+			]
+			title: "Almas"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0787944A9EE08E7C"]
+			id: "2F406810F420A034"
+			rewards: [{
+				id: "6E6EB9AA6438E5FB"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					id: "58675077C55B242E"
+					item: "mysticalagriculture:diamond_seeds"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "2A0EF59765A778EB"
+					item: "mysticalagriculture:diamond_essence"
+					type: "item"
+				}
+			]
+			title: "Sementes de Diamante"
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "1DDC5FFA5DD8C5E6"
+			rewards: [{
+				id: "3A0DE5DFF5CF8623"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [
+				{
+					count: 64L
+					id: "51D06A2D66044FFB"
+					item: "mysticalagriculture:supremium_essence"
+					type: "item"
+				}
+				{
+					id: "7D0AD49D4B3D748C"
+					item: "mysticalagriculture:master_infusion_crystal"
+					type: "item"
+				}
+			]
+			title: "Supremium"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			description: ["&dDesperte&r o Supremium com essências elementais."]
+			id: "49237469C4B83D62"
+			rewards: [{
+				id: "44EEE6D3D59EB76E"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [
+				{
+					id: "5896F9F3C45E56FA"
+					item: "mysticalagriculture:awakening_altar"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "183456B6C36A8DB8"
+					item: "mysticalagriculture:awakening_pedestal"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "678CB0BEF2F1B808"
+					item: "mysticalagriculture:awakened_supremium_ingot"
+					type: "item"
+				}
+			]
+			title: "Altar do Despertar"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["49237469C4B83D62"]
+			id: "2BED9D296248F0D9"
+			rewards: [{
+				id: "623726EA2D7476D7"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [
+				{
+					count: 64L
+					id: "29DBF43FBE2FBF72"
+					item: "mysticalagradditions:insanium_essence"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2CD14A18AD3637E8"
+					item: "mysticalagradditions:insanium_ingot"
+					type: "item"
+				}
+			]
+			title: "&5Insanium"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"49237469C4B83D62"
+				"18E5B2E5DE463A3D"
+			]
+			description: ["Blocos que, debaixo da plantação, permitem cultivar &5estrelas do Nether&r e &5ovos de dragão&r."]
+			id: "557838A8F0717EED"
+			rewards: [{
+				id: "2D17B31B9280FB4E"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [
+				{
+					id: "27152376BD67BC88"
+					item: "mysticalagradditions:nether_star_crux"
+					type: "item"
+				}
+				{
+					id: "73DF241AE9A52E3B"
+					item: "mysticalagradditions:dragon_egg_crux"
+					type: "item"
+				}
+			]
+			title: "Cruxes"
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["557838A8F0717EED"]
+			description: [
+				"&2OBJETIVO FINAL MYSTICAL AGRICULTURE&r"
+				"16 blocos de Insanium, paxel desperto, 64 fragmentos de estrela, 16 pedaços de ovo de dragão e o regador desperto."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "3F7357687C6099B5"
+			rewards: [{
+				id: "412D93A4555528FB"
+				type: "xp_levels"
+				xp_levels: 80
+			}]
+			shape: "octagon"
+			size: 2.0d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					count: 16L
+					id: "600B14199C0C4434"
+					item: "mysticalagradditions:insanium_ingot_block"
+					type: "item"
+				}
+				{
+					id: "0307CD642CAB9AA0"
+					item: "mysticalagradditions:awakened_supremium_paxel"
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "3D0A767975301119"
+					item: "mysticalagradditions:nether_star_shard"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "7C738F1F2CFBB171"
+					item: "mysticalagradditions:dragon_egg_chunk"
+					type: "item"
+				}
+				{
+					id: "793C7607C1D10684"
+					item: "mysticalagriculture:awakened_supremium_watering_can"
+					type: "item"
+				}
+			]
+			title: "&2&lFazendeiro Supremo"
+			x: 15.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Plante seus recursos."]
+	title: "&2Mystical Agriculture"
+}

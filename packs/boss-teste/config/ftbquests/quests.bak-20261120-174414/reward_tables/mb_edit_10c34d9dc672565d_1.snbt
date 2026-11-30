@@ -1,0 +1,23 @@
+{
+	id: "1D35187ECAA4BADA"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{
+			count: 16
+			id: "53E6B132C84D1C48"
+			item: "minecraft:netherite_ingot"
+		}
+		{
+			count: 8
+			id: "1BB74229C1336E34"
+			item: "minecraft:enchanted_golden_apple"
+		}
+		{
+			count: 4
+			id: "0F790D313AB81E83"
+			item: "minecraft:totem_of_undying"
+		}
+	]
+	title: "Choose one"
+}

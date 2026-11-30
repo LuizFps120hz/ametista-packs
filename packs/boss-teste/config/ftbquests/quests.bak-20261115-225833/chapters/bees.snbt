@@ -1,0 +1,227 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bees"
+	group: ""
+	icon: "productivebees:centrifuge"
+	id: "1C359FBD9B0977D1"
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["07A2CD96212A0DE5"]
+			description: ["Abelhas especiais produzem favos de &eferro, ouro, diamante&r e muito mais."]
+			icon: "productivebees:advanced_oak_beehive"
+			id: "220BF8EE90351E53"
+			rewards: [{
+				count: 4
+				id: "277084848A2E1732"
+				item: "minecraft:honey_bottle"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "068566DB1A169988"
+					item: "productivebees:advanced_oak_beehive"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "24043194A660855B"
+					item: "minecraft:honeycomb"
+					type: "item"
+				}
+			]
+			title: "Colmeia Avançada"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["220BF8EE90351E53"]
+			id: "749F03AE3C0D0C56"
+			rewards: [{
+				count: 4
+				id: "1B64A696EA00758A"
+				item: "productivebees:bee_cage"
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "46897EA5E00CF916"
+				item: "productivebees:bee_cage"
+				type: "item"
+			}]
+			title: "Captura"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["220BF8EE90351E53"]
+			description: ["Separa os favos em recursos."]
+			id: "68753D07D0B1E71D"
+			rewards: [{
+				id: "00008F1056E034F0"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "7B48EA3437899E1C"
+				item: "productivebees:centrifuge"
+				type: "item"
+			}]
+			title: "Centrífuga"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["68753D07D0B1E71D"]
+			id: "2FEDC686E92A56E4"
+			rewards: [{
+				id: "532861E8CFA218FE"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "320B9C90A0292546"
+				item: "productivebees:powered_centrifuge"
+				type: "item"
+			}]
+			title: "Centrífuga Elétrica"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			id: "676728F82D352703"
+			rewards: [{
+				id: "488ADD48CF68AD2E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [
+				{
+					id: "0CC79C11AC8F72D9"
+					item: "productivebees:incubator"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "7CB18F239021D230"
+					item: "productivebees:honey_treat"
+					type: "item"
+				}
+			]
+			title: "Incubadora"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2FEDC686E92A56E4"]
+			id: "5BB8C6375BC45403"
+			optional: true
+			rewards: [{
+				id: "550B5FD6CA9FB2FD"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "1BED01497AE7B48B"
+				item: "productivebees:honey_generator"
+				type: "item"
+			}]
+			title: "Gerador de Mel"
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["676728F82D352703"]
+			id: "53BC8736C6B9FB39"
+			rewards: [{
+				id: "4BC7C78991E382C0"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					id: "5F29A7C47B2C72EF"
+					item: "productivebees:feeder"
+					type: "item"
+				}
+				{
+					id: "5DAE3381859AE401"
+					item: "productivebees:gene_indexer"
+					type: "item"
+				}
+			]
+			title: "Criação"
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2FEDC686E92A56E4"]
+			id: "728A34E9EAA577C9"
+			rewards: [{
+				id: "3EE74AF44771C82C"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "7AB1C0E89101007A"
+				item: "productivebees:heated_centrifuge"
+				type: "item"
+			}]
+			title: "Centrífuga Aquecida"
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["728A34E9EAA577C9"]
+			description: [
+				"&eOBJETIVO FINAL PRODUCTIVE BEES&r"
+				"4 centrífugas aquecidas, 16 colmeias avançadas, 64 blocos de favo e o indexador de genes."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "5BE980527BFD0C00"
+			rewards: [{
+				id: "6CFEBFF3F8B86031"
+				type: "xp_levels"
+				xp_levels: 50
+			}]
+			shape: "octagon"
+			size: 2.0d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					count: 4L
+					id: "2884D364FE631C0D"
+					item: "productivebees:heated_centrifuge"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "155CE5D367C91189"
+					item: "productivebees:advanced_oak_beehive"
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "5C34D770940BE129"
+					item: "minecraft:honeycomb_block"
+					type: "item"
+				}
+				{
+					id: "11D59985BE44060F"
+					item: "productivebees:gene_indexer"
+					type: "item"
+				}
+			]
+			title: "&e&lApicultor Mestre"
+			x: 11.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Abelhas que produzem recursos."]
+	title: "&eProductive Bees"
+}

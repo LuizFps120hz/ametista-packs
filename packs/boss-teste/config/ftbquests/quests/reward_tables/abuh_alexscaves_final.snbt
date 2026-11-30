@@ -1,0 +1,12 @@
+{
+	id: "28824F6205CC3FC8"
+	loot_size: 1
+	order_index: 16
+	rewards: [
+		{ count: 2, item: "alexscaves:fissile_core" }
+		{ count: 16, item: "alexscaves:tectonic_shard" }
+		{ count: 4, item: "alexscaves:azure_magnet" }
+		{ item: "alexscaves:submarine" }
+	]
+	title: "Escolha uma recompensa"
+}

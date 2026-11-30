@@ -1,0 +1,2096 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create"
+	group: "FCB65E0817012991"
+	icon: {
+		Count: 1b
+		id: "create:cogwheel"
+	}
+	id: "A2342087C3E31DF2"
+	images: [
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 22.200000000000003d
+			hover: [ ]
+			image: "abuhquests:textures/quests/create.png"
+			order: -100
+			rotation: 0.0d
+			width: 31.0d
+			x: 10.0d
+			y: -1.0d
+		}
+	]
+	order_index: 1
+	quest_links: [
+		{
+			id: "9F8A34B0CF4CD40D"
+			linked_quest: "C6F56064D6D7C762"
+			shape: "rsquare"
+			size: 1.0d
+			x: -3.0d
+			y: 0.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: [
+				"C6F56064D6D7C762"
+			]
+			description: [
+				"O Create transforma &6força rotacional&r em máquinas."
+				"Andesite Alloy = andesito + pepita de ferro (ou zinco). É o material base de tudo."
+				"Use os &6óculos (Goggles)&r para ver o estresse da rede."
+			]
+			id: "FB07F718592D09BF"
+			rewards: [
+				{
+					count: 16
+					id: "F2689DC871A65262"
+					item: {
+						Count: 1b
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					count: 16L
+					id: "992D4C56B44CD0AC"
+					item: {
+						Count: 1b
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+			]
+			title: "Rotação!"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"FB07F718592D09BF"
+			]
+			description: [
+				"Engrenagem pequena + grande muda a velocidade."
+			]
+			id: "7FB2FA0AAB65C784"
+			rewards: [
+				{
+					id: "4E86A26236D79B63"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "72C071599F58BCF5"
+					item: {
+						Count: 1b
+						id: "create:shaft"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7A5DE6E643DAEBDD"
+					item: {
+						Count: 1b
+						id: "create:cogwheel"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "23B1072A3F546534"
+					item: {
+						Count: 1b
+						id: "create:large_cogwheel"
+					}
+					type: "item"
+				}
+			]
+			title: "Eixos e Engrenagens"
+			x: 2.5d
+			y: -8.100000000000001d
+		}
+		{
+			dependencies: [
+				"7FB2FA0AAB65C784"
+			]
+			description: [
+				"A forma mais braçal de gerar rotação."
+			]
+			id: "743B7FC52771A961"
+			rewards: [
+				{
+					id: "EB8C385C7113ACEB"
+					type: "xp"
+					xp: 125
+				}
+			]
+			tasks: [
+				{
+					id: "33614AC4D9BE363E"
+					item: {
+						Count: 1b
+						id: "create:hand_crank"
+					}
+					type: "item"
+				}
+			]
+			title: "Manivela"
+			x: 4.0d
+			y: -8.100000000000001d
+		}
+		{
+			dependencies: [
+				"743B7FC52771A961"
+			]
+			description: [
+				"Água corrente gira a roda."
+			]
+			id: "F44987C0CC66AB3F"
+			rewards: [
+				{
+					id: "27E580A28702270B"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "C366F917BEDB0C1A"
+					item: {
+						Count: 1b
+						id: "create:water_wheel"
+					}
+					type: "item"
+				}
+			]
+			title: "Força da Água"
+			x: 5.5d
+			y: -8.100000000000001d
+		}
+		{
+			dependencies: [
+				"F44987C0CC66AB3F"
+			]
+			description: [
+				"Monte velas num rolamento e ative-o."
+			]
+			id: "C1464BB6E6E263D6"
+			rewards: [
+				{
+					id: "406D23B5AEBA0EB9"
+					type: "xp"
+					xp: 175
+				}
+			]
+			tasks: [
+				{
+					id: "B1F4B82C62C1DB13"
+					item: {
+						Count: 1b
+						id: "create:windmill_bearing"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "A3B401A91B06AFC0"
+					item: {
+						Count: 1b
+						id: "create:sail_frame"
+					}
+					type: "item"
+				}
+			]
+			title: "Força do Vento"
+			x: 7.0d
+			y: -8.100000000000001d
+		}
+		{
+			dependencies: [
+				"C1464BB6E6E263D6"
+			]
+			description: [
+				"Desvie, inverta e corte a rotação com redstone."
+			]
+			id: "E53FAEF2AD26D26F"
+			rewards: [
+				{
+					id: "CBD3010F4EB5BC58"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "E44F84E20468DDDC"
+					item: {
+						Count: 1b
+						id: "create:gearbox"
+					}
+					type: "item"
+				}
+				{
+					id: "8152F775F3A7E271"
+					item: {
+						Count: 1b
+						id: "create:clutch"
+					}
+					type: "item"
+				}
+				{
+					id: "73353CCAFDABB210"
+					item: {
+						Count: 1b
+						id: "create:gearshift"
+					}
+					type: "item"
+				}
+			]
+			title: "Câmbio"
+			x: 8.5d
+			y: -8.100000000000001d
+		}
+		{
+			dependencies: [
+				"E53FAEF2AD26D26F"
+			]
+			description: [
+				"Mais torque com o mesmo rio."
+			]
+			id: "77C02C073097A92D"
+			rewards: [
+				{
+					id: "ACEB3020F6183F8F"
+					type: "xp"
+					xp: 225
+				}
+			]
+			tasks: [
+				{
+					id: "62568981269FFAEC"
+					item: {
+						Count: 1b
+						id: "create:large_water_wheel"
+					}
+					type: "item"
+				}
+			]
+			title: "Roda d'Água Grande"
+			x: 10.0d
+			y: -8.100000000000001d
+		}
+		{
+			dependencies: [
+				"77C02C073097A92D"
+			]
+			description: [
+				"Saiba quanto estresse sua rede aguenta."
+			]
+			id: "1B1DA2CE2DC826CD"
+			rewards: [
+				{
+					id: "C2220CB3F13990A3"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "DB99B393DB73BB4A"
+					item: {
+						Count: 1b
+						id: "create:speedometer"
+					}
+					type: "item"
+				}
+				{
+					id: "F56C7905CD46E2CD"
+					item: {
+						Count: 1b
+						id: "create:stressometer"
+					}
+					type: "item"
+				}
+			]
+			title: "Medidores"
+			x: 11.5d
+			y: -8.100000000000001d
+		}
+		{
+			dependencies: [
+				"1B1DA2CE2DC826CD"
+			]
+			description: [
+				"Ajuste a RPM exata de uma linha."
+			]
+			id: "E127DF8FBECD98B8"
+			rewards: [
+				{
+					id: "017EECAA1CB774D3"
+					type: "xp"
+					xp: 275
+				}
+			]
+			tasks: [
+				{
+					id: "C02DC6F071C2350B"
+					item: {
+						Count: 1b
+						id: "create:rotation_speed_controller"
+					}
+					type: "item"
+				}
+			]
+			title: "Controle de Velocidade"
+			x: 13.0d
+			y: -8.100000000000001d
+		}
+		{
+			dependencies: [
+				"FB07F718592D09BF"
+			]
+			description: [
+				"Prensa lingotes em chapas."
+			]
+			id: "55304E17D462B0FD"
+			rewards: [
+				{
+					id: "60E13366298B6601"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "51A66538D15892C3"
+					item: {
+						Count: 1b
+						id: "create:andesite_casing"
+					}
+					type: "item"
+				}
+				{
+					id: "620465149D407486"
+					item: {
+						Count: 1b
+						id: "create:mechanical_press"
+					}
+					type: "item"
+				}
+			]
+			title: "Prensa Mecânica"
+			x: 2.5d
+			y: -5.4d
+		}
+		{
+			dependencies: [
+				"55304E17D462B0FD"
+			]
+			description: [
+				"Mistura itens e fluidos dentro da bacia."
+			]
+			id: "83FE9795096BB208"
+			rewards: [
+				{
+					id: "A7E2CAFD6E9429F9"
+					type: "xp"
+					xp: 125
+				}
+			]
+			tasks: [
+				{
+					id: "4BB56DB2790D70D3"
+					item: {
+						Count: 1b
+						id: "create:basin"
+					}
+					type: "item"
+				}
+				{
+					id: "746C9F8872D7E82F"
+					item: {
+						Count: 1b
+						id: "create:mechanical_mixer"
+					}
+					type: "item"
+				}
+			]
+			title: "Misturador"
+			x: 4.0d
+			y: -5.4d
+		}
+		{
+			dependencies: [
+				"83FE9795096BB208"
+			]
+			description: [
+				"Moe trigo em farinha, minério em pó."
+			]
+			id: "BBB41CB92149EA11"
+			rewards: [
+				{
+					id: "C9F49B5AFF0FB6AA"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "4326A511A9EF8F83"
+					item: {
+						Count: 1b
+						id: "create:millstone"
+					}
+					type: "item"
+				}
+			]
+			title: "Mó"
+			x: 5.5d
+			y: -5.4d
+		}
+		{
+			dependencies: [
+				"BBB41CB92149EA11"
+			]
+			description: [
+				"Duplicam minérios brutos!"
+			]
+			id: "AF770E3D83FCA4B7"
+			rewards: [
+				{
+					count: 32
+					id: "58C5E942C369F93C"
+					item: {
+						Count: 1b
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "44610AEBA67B1977"
+					item: {
+						Count: 1b
+						id: "create:crushing_wheel"
+					}
+					type: "item"
+				}
+			]
+			title: "Rodas Trituradoras"
+			x: 7.0d
+			y: -5.4d
+		}
+		{
+			dependencies: [
+				"AF770E3D83FCA4B7"
+			]
+			description: [
+				"Ventilador + água lava, + lava assa, + fogo de alma tinge."
+			]
+			id: "3A625CC057AD615C"
+			rewards: [
+				{
+					id: "0C680DDD24BDB160"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "81E52AFDF09D99DE"
+					item: {
+						Count: 1b
+						id: "create:encased_fan"
+					}
+					type: "item"
+				}
+			]
+			title: "Processamento em Massa"
+			x: 8.5d
+			y: -5.4d
+		}
+		{
+			dependencies: [
+				"3A625CC057AD615C"
+			]
+			description: [
+				"Corta madeira e funciona como cortador de pedra."
+			]
+			id: "DDA9D2E935CB0BB5"
+			rewards: [
+				{
+					id: "1681947B918FBB6D"
+					type: "xp"
+					xp: 225
+				}
+			]
+			tasks: [
+				{
+					id: "55475B914F396BD9"
+					item: {
+						Count: 1b
+						id: "create:mechanical_saw"
+					}
+					type: "item"
+				}
+			]
+			title: "Serra Mecânica"
+			x: 10.0d
+			y: -5.4d
+		}
+		{
+			dependencies: [
+				"DDA9D2E935CB0BB5"
+			]
+			description: [
+				"Uma mão robótica que usa itens."
+			]
+			id: "8D9DD906A66336BB"
+			rewards: [
+				{
+					id: "7751C7372CBF3239"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "E2DF10D86A34627D"
+					item: {
+						Count: 1b
+						id: "create:deployer"
+					}
+					type: "item"
+				}
+			]
+			title: "Deployer"
+			x: 11.5d
+			y: -5.4d
+		}
+		{
+			dependencies: [
+				"8D9DD906A66336BB"
+			]
+			description: [
+				"Encha e esvazie itens com fluidos."
+			]
+			id: "A67318801066CBFA"
+			rewards: [
+				{
+					id: "0A5E9ED6E562A053"
+					type: "xp"
+					xp: 275
+				}
+			]
+			tasks: [
+				{
+					id: "03EB5F2798E1F413"
+					item: {
+						Count: 1b
+						id: "create:spout"
+					}
+					type: "item"
+				}
+				{
+					id: "6672084ECBA30E4E"
+					item: {
+						Count: 1b
+						id: "create:item_drain"
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "7FC62EA1CB947CF1"
+					item: {
+						Count: 1b
+						id: "create:fluid_pipe"
+					}
+					type: "item"
+				}
+				{
+					id: "7DA6CEDB60B91BB0"
+					item: {
+						Count: 1b
+						id: "create:mechanical_pump"
+					}
+					type: "item"
+				}
+			]
+			title: "Fluidos"
+			x: 13.0d
+			y: -5.4d
+		}
+		{
+			dependencies: [
+				"83FE9795096BB208"
+			]
+			description: [
+				"Minério de zinco aparece em camadas profundas."
+			]
+			id: "99AF3A4DD6ABF8FF"
+			rewards: [
+				{
+					id: "58D3D280ECB0DED6"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "21F20B438B7847F1"
+					item: {
+						Count: 1b
+						id: "create:zinc_ingot"
+					}
+					type: "item"
+				}
+			]
+			title: "Zinco"
+			x: 6.0d
+			y: -2.7d
+		}
+		{
+			dependencies: [
+				"99AF3A4DD6ABF8FF"
+			]
+			description: [
+				"Prenda um blaze num queimador vazio para aquecer a bacia."
+			]
+			id: "F28A6F6D5D3B1BCC"
+			rewards: [
+				{
+					id: "A84D5F2BA696AA6E"
+					type: "xp"
+					xp: 125
+				}
+			]
+			tasks: [
+				{
+					id: "FBE5856E37855E06"
+					item: {
+						Count: 1b
+						id: "create:blaze_burner"
+					}
+					type: "item"
+				}
+			]
+			title: "Queimador de Blaze"
+			x: 7.5d
+			y: -2.7d
+		}
+		{
+			dependencies: [
+				"F28A6F6D5D3B1BCC"
+			]
+			description: [
+				"Cobre + zinco no misturador aquecido."
+			]
+			id: "1EF9163225435540"
+			rewards: [
+				{
+					count: 16
+					id: "D24DE753C6DAE186"
+					item: {
+						Count: 1b
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "65D65894B5A00549"
+					item: {
+						Count: 1b
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+			]
+			title: "Latão"
+			x: 9.0d
+			y: -2.7d
+		}
+		{
+			dependencies: [
+				"1EF9163225435540"
+			]
+			description: [
+				"Base das máquinas avançadas."
+			]
+			id: "0327348E7542DF56"
+			rewards: [
+				{
+					id: "044E3903B1ADFF26"
+					type: "xp"
+					xp: 175
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "8279C4AE44A17D56"
+					item: {
+						Count: 1b
+						id: "create:brass_casing"
+					}
+					type: "item"
+				}
+			]
+			title: "Revestimento de Latão"
+			x: 10.5d
+			y: -2.7d
+		}
+		{
+			dependencies: [
+				"0327348E7542DF56"
+			]
+			description: [
+				"Quartzo rosa polido + ferro."
+			]
+			id: "4441221BB00CA842"
+			rewards: [
+				{
+					id: "F0B6427B8397EC1A"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1ACD37490179EBA1"
+					item: {
+						Count: 1b
+						id: "create:electron_tube"
+					}
+					type: "item"
+				}
+			]
+			title: "Tubos de Elétron"
+			x: 12.0d
+			y: -2.7d
+		}
+		{
+			dependencies: [
+				"4441221BB00CA842"
+			]
+			description: [
+				"Receita em &6sequência&r: deployer, prensa e serra na esteira."
+			]
+			id: "D4EC6DA527F680D8"
+			rewards: [
+				{
+					count: 2
+					id: "AD3295C16EF46350"
+					item: {
+						Count: 1b
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "41708890265CA1AD"
+					item: {
+						Count: 1b
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+			]
+			title: "Mecanismo de Precisão"
+			x: 13.5d
+			y: -2.7d
+		}
+		{
+			dependencies: [
+				"D4EC6DA527F680D8"
+			]
+			description: [
+				"Craft automático em grades enormes."
+			]
+			id: "611DBEFFFE7B7245"
+			rewards: [
+				{
+					id: "4CE32A0B444EEEF8"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					count: 9L
+					id: "9440198C113A64F3"
+					item: {
+						Count: 1b
+						id: "create:mechanical_crafter"
+					}
+					type: "item"
+				}
+			]
+			title: "Montador Mecânico"
+			x: 15.0d
+			y: -2.7d
+		}
+		{
+			dependencies: [
+				"611DBEFFFE7B7245"
+			]
+			description: [
+				"Move itens entre qualquer coisa."
+			]
+			id: "BE20530A98A8BD96"
+			rewards: [
+				{
+					id: "136625E7882E5F6C"
+					type: "xp"
+					xp: 275
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "F2BB1E2F33F8EEE1"
+					item: {
+						Count: 1b
+						id: "create:mechanical_arm"
+					}
+					type: "item"
+				}
+			]
+			title: "Braço Mecânico"
+			x: 16.5d
+			y: -2.7d
+		}
+		{
+			dependencies: [
+				"BE20530A98A8BD96"
+			]
+			description: [
+				"Caldeira de tanques + queimadores = muita força."
+			]
+			id: "183F24D41C484118"
+			rewards: [
+				{
+					id: "0D6586A941B515F8"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "13F4A57C6CA0D2F1"
+					item: {
+						Count: 1b
+						id: "create:steam_engine"
+					}
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "C56E2B790FA3BB1A"
+					item: {
+						Count: 1b
+						id: "create:fluid_tank"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "899F74DF55E03A53"
+					item: {
+						Count: 1b
+						id: "create:blaze_burner"
+					}
+					type: "item"
+				}
+			]
+			title: "Motor a Vapor"
+			x: 18.0d
+			y: -2.7d
+		}
+		{
+			dependencies: [
+				"55304E17D462B0FD"
+			]
+			description: [
+				"Conecte dois eixos com a esteira."
+			]
+			id: "BC03A63E6C5FEEF0"
+			rewards: [
+				{
+					id: "AF2C5FDC451A9107"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "055A4EAB5B70DC9F"
+					item: {
+						Count: 1b
+						id: "create:belt_connector"
+					}
+					type: "item"
+				}
+			]
+			title: "Esteiras"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"BC03A63E6C5FEEF0"
+			]
+			description: [
+				"Arremesse itens até um alvo."
+			]
+			id: "5A67A782AD49CFB8"
+			rewards: [
+				{
+					id: "2626E7FBD74C8BDD"
+					type: "xp"
+					xp: 125
+				}
+			]
+			tasks: [
+				{
+					id: "5478A4C9E48D8E50"
+					item: {
+						Count: 1b
+						id: "create:depot"
+					}
+					type: "item"
+				}
+				{
+					id: "DE9A06E614DE4369"
+					item: {
+						Count: 1b
+						id: "create:weighted_ejector"
+					}
+					type: "item"
+				}
+			]
+			title: "Depósito e Ejetor"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5A67A782AD49CFB8"
+			]
+			description: [
+				"Pegue e solte itens nas esteiras."
+			]
+			id: "88AE1B6A6D45CE8C"
+			rewards: [
+				{
+					id: "0387FF49CB0390D3"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "4F510278D6463C48"
+					item: {
+						Count: 1b
+						id: "create:andesite_funnel"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6771526DEE8F6791"
+					item: {
+						Count: 1b
+						id: "create:andesite_tunnel"
+					}
+					type: "item"
+				}
+			]
+			title: "Funis e Túneis"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"88AE1B6A6D45CE8C"
+			]
+			description: [
+				"Funis de latão aceitam filtros."
+			]
+			id: "1AF6BAAB46560C2A"
+			rewards: [
+				{
+					id: "33E3F89618C4B2BF"
+					type: "xp"
+					xp: 175
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "58DEDB55286B430A"
+					item: {
+						Count: 1b
+						id: "create:brass_funnel"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4E22C5252B97E694"
+					item: {
+						Count: 1b
+						id: "create:brass_tunnel"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "753DF747F35E0FD1"
+					item: {
+						Count: 1b
+						id: "create:filter"
+					}
+					type: "item"
+				}
+			]
+			title: "Filtragem"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1AF6BAAB46560C2A"
+			]
+			description: [
+				"Transporte vertical de itens."
+			]
+			id: "834E74458DB4082D"
+			rewards: [
+				{
+					id: "896E802274436A43"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "DEF8D5086CA0A93D"
+					item: {
+						Count: 1b
+						id: "create:chute"
+					}
+					type: "item"
+				}
+				{
+					id: "0DA530310B3F8FB7"
+					item: {
+						Count: 1b
+						id: "create:smart_chute"
+					}
+					type: "item"
+				}
+			]
+			title: "Calhas"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"834E74458DB4082D"
+			]
+			description: [
+				"Um baú multibloco gigante."
+			]
+			id: "C29E5CA13CF93F08"
+			rewards: [
+				{
+					id: "A0441B33A30959C1"
+					type: "xp"
+					xp: 225
+				}
+			]
+			tasks: [
+				{
+					count: 9L
+					id: "05C33638E7BEBDF8"
+					item: {
+						Count: 1b
+						id: "create:item_vault"
+					}
+					type: "item"
+				}
+			]
+			title: "Cofre de Itens"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"C29E5CA13CF93F08"
+			]
+			description: [
+				"Mostre dados da fábrica em placas."
+			]
+			id: "7898048F66A0B166"
+			rewards: [
+				{
+					id: "BD9591BD3558BC6E"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "169015BBE57563E9"
+					item: {
+						Count: 1b
+						id: "create:display_link"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "A2E968CC09333A32"
+					item: {
+						Count: 1b
+						id: "create:display_board"
+					}
+					type: "item"
+				}
+				{
+					id: "1EF64CDEF582BC7C"
+					item: {
+						Count: 1b
+						id: "create:nixie_tube"
+					}
+					type: "item"
+				}
+			]
+			title: "Painéis"
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7898048F66A0B166"
+			]
+			description: [
+				"O sistema de pacotes do Create 6."
+			]
+			id: "19E3CBB397D9E095"
+			rewards: [
+				{
+					id: "3D9E427BEB9AA763"
+					type: "xp"
+					xp: 275
+				}
+			]
+			tasks: [
+				{
+					id: "2C6BE744C75725E1"
+					item: {
+						Count: 1b
+						id: "create:packager"
+					}
+					type: "item"
+				}
+				{
+					id: "5DA1626A69C87B6D"
+					item: {
+						Count: 1b
+						id: "create:package_frogport"
+					}
+					type: "item"
+				}
+				{
+					id: "8711CDC33B31F033"
+					item: {
+						Count: 1b
+						id: "create:stock_link"
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "5ED1CC54D98461E1"
+					item: {
+						Count: 1b
+						id: "create:cardboard"
+					}
+					type: "item"
+				}
+			]
+			title: "Logística de Pacotes"
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"19E3CBB397D9E095"
+			]
+			description: [
+				"Peça itens da rede inteira por um só bloco."
+			]
+			id: "859B597EEAAF7122"
+			rewards: [
+				{
+					id: "9D9F2E945F6DF30A"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "84EF108F081FB706"
+					item: {
+						Count: 1b
+						id: "create:stock_ticker"
+					}
+					type: "item"
+				}
+				{
+					id: "671B7F0FE4CE0A94"
+					item: {
+						Count: 1b
+						id: "create:redstone_requester"
+					}
+					type: "item"
+				}
+			]
+			title: "Central de Estoque"
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7FB2FA0AAB65C784"
+			]
+			description: [
+				"Mova estruturas inteiras."
+			]
+			id: "C788955B4C85E59F"
+			rewards: [
+				{
+					id: "E86F5E29925EB259"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "141A507280C16CF9"
+					item: {
+						Count: 1b
+						id: "create:mechanical_piston"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "A82152DF0A61E5FF"
+					item: {
+						Count: 1b
+						id: "create:piston_extension_pole"
+					}
+					type: "item"
+				}
+				{
+					id: "37F426992AF7AFDC"
+					item: {
+						Count: 1b
+						id: "create:super_glue"
+					}
+					type: "item"
+				}
+			]
+			title: "Pistão Mecânico"
+			x: 4.5d
+			y: 2.7d
+		}
+		{
+			dependencies: [
+				"C788955B4C85E59F"
+			]
+			description: [
+				"Gire estruturas — moinhos, portas, relógios."
+			]
+			id: "912B8C7BA652C2C6"
+			rewards: [
+				{
+					id: "6DB824467104C1C0"
+					type: "xp"
+					xp: 125
+				}
+			]
+			tasks: [
+				{
+					id: "241230129EDD2A31"
+					item: {
+						Count: 1b
+						id: "create:mechanical_bearing"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "34E25622BA7A0D72"
+					item: {
+						Count: 1b
+						id: "create:linear_chassis"
+					}
+					type: "item"
+				}
+			]
+			title: "Rolamento"
+			x: 6.0d
+			y: 2.7d
+		}
+		{
+			dependencies: [
+				"912B8C7BA652C2C6"
+			]
+			description: [
+				"Mineração automática em contraptions."
+			]
+			id: "CA9CBC2AD6CC0582"
+			rewards: [
+				{
+					id: "BCCFBCCA0E14E842"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "31D2B7C593D7629C"
+					item: {
+						Count: 1b
+						id: "create:mechanical_drill"
+					}
+					type: "item"
+				}
+			]
+			title: "Broca Mecânica"
+			x: 7.5d
+			y: 2.7d
+		}
+		{
+			dependencies: [
+				"CA9CBC2AD6CC0582"
+			]
+			description: [
+				"Fazendas que andam sozinhas."
+			]
+			id: "83B6464926D0B2F5"
+			rewards: [
+				{
+					id: "161F46135B380F5B"
+					type: "xp"
+					xp: 175
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "CFD39DD8E143544D"
+					item: {
+						Count: 1b
+						id: "create:mechanical_harvester"
+					}
+					type: "item"
+				}
+				{
+					id: "38A215D782F94BA0"
+					item: {
+						Count: 1b
+						id: "create:mechanical_plough"
+					}
+					type: "item"
+				}
+			]
+			title: "Colheitadeira"
+			x: 9.0d
+			y: 2.7d
+		}
+		{
+			dependencies: [
+				"83B6464926D0B2F5"
+			]
+			description: [
+				"Monte contraptions em carrinhos."
+			]
+			id: "AB5E1E63307F2F5F"
+			rewards: [
+				{
+					id: "3E113A0363CC4C21"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "7640CF3B339D4624"
+					item: {
+						Count: 1b
+						id: "create:cart_assembler"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "0CC779C25D870EDC"
+					item: {
+						Count: 1b
+						id: "create:controller_rail"
+					}
+					type: "item"
+				}
+			]
+			title: "Carrinhos"
+			x: 10.5d
+			y: 2.7d
+		}
+		{
+			dependencies: [
+				"AB5E1E63307F2F5F"
+			]
+			description: [
+				"Redstone sem fio."
+			]
+			id: "10C0AA0D28FCB923"
+			rewards: [
+				{
+					id: "2D56596942D0848A"
+					type: "xp"
+					xp: 225
+				}
+			]
+			tasks: [
+				{
+					id: "84F99820513F7C38"
+					item: {
+						Count: 1b
+						id: "create:linked_controller"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "BFFD442BA306C481"
+					item: {
+						Count: 1b
+						id: "create:redstone_link"
+					}
+					type: "item"
+				}
+			]
+			title: "Controle Remoto"
+			x: 12.0d
+			y: 2.7d
+		}
+		{
+			dependencies: [
+				"10C0AA0D28FCB923"
+			]
+			description: [
+				"Copie e cole construções inteiras."
+			]
+			id: "923956033384E386"
+			rewards: [
+				{
+					id: "A63AF1C1E8126133"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "48B62735A174D2F2"
+					item: {
+						Count: 1b
+						id: "create:schematic_table"
+					}
+					type: "item"
+				}
+				{
+					id: "AEF23FCF03A7B176"
+					item: {
+						Count: 1b
+						id: "create:schematicannon"
+					}
+					type: "item"
+				}
+				{
+					id: "01AA030B44AC55D2"
+					item: {
+						Count: 1b
+						id: "create:empty_schematic"
+					}
+					type: "item"
+				}
+			]
+			title: "Esquemas"
+			x: 13.5d
+			y: 2.7d
+		}
+		{
+			dependencies: [
+				"923956033384E386"
+			]
+			description: [
+				"Exatamente o que parece."
+			]
+			id: "680CF5E518CDE1C6"
+			rewards: [
+				{
+					id: "D532830369A85BAE"
+					type: "xp"
+					xp: 275
+				}
+			]
+			tasks: [
+				{
+					id: "C68DED3262B5A10F"
+					item: {
+						Count: 1b
+						id: "create:potato_cannon"
+					}
+					type: "item"
+				}
+			]
+			title: "Canhão de Batata"
+			x: 15.0d
+			y: 2.7d
+		}
+		{
+			dependencies: [
+				"1EF9163225435540"
+			]
+			description: [
+				"Trilhos com curvas suaves."
+			]
+			id: "252CAC0A9C6F72C1"
+			rewards: [
+				{
+					id: "6F595227FB8F8B5E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 64L
+					id: "FE583A5CA726D904"
+					item: {
+						Count: 1b
+						id: "create:track"
+					}
+					type: "item"
+				}
+			]
+			title: "Trilhos"
+			x: 11.0d
+			y: 5.4d
+		}
+		{
+			dependencies: [
+				"252CAC0A9C6F72C1"
+			]
+			description: [
+				"Base dos componentes de trem."
+			]
+			id: "5A1C0990241F94F6"
+			rewards: [
+				{
+					id: "71368C8DB45ED380"
+					type: "xp"
+					xp: 125
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "6B741AF07B53B492"
+					item: {
+						Count: 1b
+						id: "create:railway_casing"
+					}
+					type: "item"
+				}
+			]
+			title: "Casco Ferroviário"
+			x: 12.5d
+			y: 5.4d
+		}
+		{
+			dependencies: [
+				"5A1C0990241F94F6"
+			]
+			description: [
+				"Todo trem precisa de um painel de controle."
+			]
+			id: "4FBD499BC6491360"
+			rewards: [
+				{
+					id: "A2C2A176A2CAC003"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "B45A6EBFF725FD54"
+					item: {
+						Count: 1b
+						id: "create:controls"
+					}
+					type: "item"
+				}
+			]
+			title: "Comandos do Trem"
+			x: 14.0d
+			y: 5.4d
+		}
+		{
+			dependencies: [
+				"4FBD499BC6491360"
+			]
+			description: [
+				"Monte e desmonte trens aqui."
+			]
+			id: "44F63726B233E37A"
+			rewards: [
+				{
+					id: "5D01A33F2BA42B83"
+					type: "xp"
+					xp: 175
+				}
+			]
+			tasks: [
+				{
+					id: "CCCEFEF4522ECD27"
+					item: {
+						Count: 1b
+						id: "create:track_station"
+					}
+					type: "item"
+				}
+			]
+			title: "Estação"
+			x: 15.5d
+			y: 5.4d
+		}
+		{
+			dependencies: [
+				"44F63726B233E37A"
+			]
+			description: [
+				"Evite colisões em linhas compartilhadas."
+			]
+			id: "2AC5CE05204848AA"
+			rewards: [
+				{
+					id: "9F727A5B5971BF27"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "6C2B46E85E235FCC"
+					item: {
+						Count: 1b
+						id: "create:track_signal"
+					}
+					type: "item"
+				}
+				{
+					id: "8134BBF48EB71623"
+					item: {
+						Count: 1b
+						id: "create:track_observer"
+					}
+					type: "item"
+				}
+			]
+			title: "Sinalização"
+			x: 17.0d
+			y: 5.4d
+		}
+		{
+			dependencies: [
+				"2AC5CE05204848AA"
+			]
+			description: [
+				"Rotas automáticas entre estações."
+			]
+			id: "33EE615A36E4BD73"
+			rewards: [
+				{
+					id: "E216999CE3704045"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [
+				{
+					id: "EBFEB4E27CC83847"
+					item: {
+						Count: 1b
+						id: "create:schedule"
+					}
+					type: "item"
+				}
+			]
+			title: "Cronograma"
+			x: 18.5d
+			y: 5.4d
+		}
+		{
+			dependencies: [
+				"0327348E7542DF56"
+			]
+			description: [
+				"Mostra estresse e capacidade."
+			]
+			id: "B61CA2F651235E72"
+			rewards: [
+				{
+					id: "EB79A3CECE28E0BE"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "2C64F9EF8A0AED13"
+					item: {
+						Count: 1b
+						id: "create:goggles"
+					}
+					type: "item"
+				}
+			]
+			title: "Óculos de Engenheiro"
+			x: 12.5d
+			y: 8.100000000000001d
+		}
+		{
+			dependencies: [
+				"B61CA2F651235E72"
+			]
+			description: [
+				"Gira e desmonta blocos do Create."
+			]
+			id: "1EB426394183E23D"
+			rewards: [
+				{
+					id: "899E0F2C5B5BC8F9"
+					type: "xp"
+					xp: 125
+				}
+			]
+			tasks: [
+				{
+					id: "7F0E6DD94CAD98DD"
+					item: {
+						Count: 1b
+						id: "create:wrench"
+					}
+					type: "item"
+				}
+			]
+			title: "Chave Inglesa"
+			x: 14.0d
+			y: 8.100000000000001d
+		}
+		{
+			dependencies: [
+				"1EB426394183E23D"
+			]
+			description: [
+				"Ar comprimido para mergulhar."
+			]
+			id: "9F54A9DD1806C40A"
+			rewards: [
+				{
+					id: "4923706F14B2D63B"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "EE861000B9355304"
+					item: {
+						Count: 1b
+						id: "create:copper_backtank"
+					}
+					type: "item"
+				}
+				{
+					id: "760F18290F90F155"
+					item: {
+						Count: 1b
+						id: "create:copper_diving_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "C5DDF6095012E0F9"
+					item: {
+						Count: 1b
+						id: "create:copper_diving_boots"
+					}
+					type: "item"
+				}
+			]
+			title: "Mergulho"
+			x: 15.5d
+			y: 8.100000000000001d
+		}
+		{
+			dependencies: [
+				"9F54A9DD1806C40A"
+			]
+			description: [
+				"Alcance maior para construir."
+			]
+			id: "3546F78BBE6C9117"
+			rewards: [
+				{
+					id: "83B62C362B163BF9"
+					type: "xp"
+					xp: 175
+				}
+			]
+			tasks: [
+				{
+					id: "DCBB808C0314E697"
+					item: {
+						Count: 1b
+						id: "create:extendo_grip"
+					}
+					type: "item"
+				}
+			]
+			title: "Braço Extensor"
+			x: 17.0d
+			y: 8.100000000000001d
+		}
+		{
+			dependencies: [
+				"3546F78BBE6C9117"
+			]
+			description: [
+				"Construa espelhado."
+			]
+			id: "1EA6ED46BDCFEC42"
+			rewards: [
+				{
+					id: "E1F3C487F4A23314"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "83FB33397D9FE351"
+					item: {
+						Count: 1b
+						id: "create:wand_of_symmetry"
+					}
+					type: "item"
+				}
+			]
+			title: "Varinha de Simetria"
+			x: 18.5d
+			y: 8.100000000000001d
+		}
+		{
+			dependencies: [
+				"1EA6ED46BDCFEC42"
+				"DE4901FEB382CDFB"
+			]
+			description: [
+				"Resistente a lava!"
+			]
+			id: "27D5791A65A6BC44"
+			rewards: [
+				{
+					id: "C091200F8F1BFD23"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			tasks: [
+				{
+					id: "936AD5C22BF8D401"
+					item: {
+						Count: 1b
+						id: "create:netherite_backtank"
+					}
+					type: "item"
+				}
+				{
+					id: "F0CA33023FD859DB"
+					item: {
+						Count: 1b
+						id: "create:netherite_diving_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "3BCEB823005C2E9F"
+					item: {
+						Count: 1b
+						id: "create:netherite_diving_boots"
+					}
+					type: "item"
+				}
+			]
+			title: "Mergulho de Netherite"
+			x: 20.0d
+			y: 8.100000000000001d
+		}
+		{
+			dependencies: [
+				"E127DF8FBECD98B8"
+				"A67318801066CBFA"
+				"183F24D41C484118"
+				"859B597EEAAF7122"
+				"680CF5E518CDE1C6"
+				"33EE615A36E4BD73"
+				"27D5791A65A6BC44"
+			]
+			description: [
+				"&6OBJETIVO FINAL CREATE&r"
+				"16 motores a vapor, 64 mecanismos de precisão, 8 braços, estação, backtank de netherite, central de estoque e 256 de latão."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "360D7345251E9AE8"
+			rewards: [
+				{
+					id: "604F261FD0E8C6DA"
+					type: "xp_levels"
+					xp_levels: 60
+				}
+				{
+					count: 16
+					id: "B80C725C65DF6E2B"
+					item: {
+						Count: 1b
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 2.5d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					count: 16L
+					id: "7E1D7091B8357BC0"
+					item: {
+						Count: 1b
+						id: "create:steam_engine"
+					}
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "B80BB3736CA93E45"
+					item: {
+						Count: 1b
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "391F38A92574CACD"
+					item: {
+						Count: 1b
+						id: "create:mechanical_arm"
+					}
+					type: "item"
+				}
+				{
+					id: "2DB5C95756C1A6C6"
+					item: {
+						Count: 1b
+						id: "create:track_station"
+					}
+					type: "item"
+				}
+				{
+					id: "334E0926B5A81794"
+					item: {
+						Count: 1b
+						id: "create:netherite_backtank"
+					}
+					type: "item"
+				}
+				{
+					id: "AB657065CA21E21A"
+					item: {
+						Count: 1b
+						id: "create:stock_ticker"
+					}
+					type: "item"
+				}
+				{
+					count: 256L
+					id: "6AB29404BDC39BE1"
+					item: {
+						Count: 1b
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+			]
+			title: "&6&lEngenheiro-Chefe"
+			x: 23.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [
+		"Engrenagens, fábricas mecânicas e trens."
+	]
+	title: "&6Create"
+}

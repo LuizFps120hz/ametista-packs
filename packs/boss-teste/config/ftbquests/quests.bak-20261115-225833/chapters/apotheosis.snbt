@@ -1,0 +1,324 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "apotheosis"
+	group: ""
+	icon: "apotheosis:draconic_endshelf"
+	id: "3340A80A91A38798"
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0DB831C1C72F3378"]
+			description: ["Apotheosis reformula o encantamento: &bEterna&r (nível), &bQuanta&r (caos) e &bArcana&r (raridade)."]
+			icon: "apotheosis:hellshelf"
+			id: "01B4723967FA51AC"
+			rewards: [{
+				count: 32
+				id: "7D0492B2E05309D9"
+				item: "minecraft:lapis_lazuli"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				count: 8L
+				id: "3993BD40D2A2B947"
+				item: "apotheosis:hellshelf"
+				type: "item"
+			}]
+			title: "Estantes do Inferno"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["01B4723967FA51AC"]
+			id: "3CA3AB5B23ED27AA"
+			rewards: [{
+				id: "4FA151993401C96F"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				count: 8L
+				id: "6197AB5192C8E1A3"
+				item: "apotheosis:seashelf"
+				type: "item"
+			}]
+			title: "Estantes do Mar"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["01B4723967FA51AC"]
+			id: "3027F4168C539105"
+			rewards: [{
+				id: "33AC6343243DDA90"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "26FF35FE902B2D29"
+					item: "apotheosis:infused_hellshelf"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "241A8375A8E1DBF5"
+					item: "apotheosis:infused_seashelf"
+					type: "item"
+				}
+			]
+			title: "Infusão"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			id: "4C9CB1409145396F"
+			rewards: [{
+				id: "067C15F721A06884"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "025D78DCCF28A4B5"
+					item: "apotheosis:deepshelf"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "3E5F117D3ED97E26"
+					item: "apotheosis:echoing_deepshelf"
+					type: "item"
+				}
+			]
+			title: "Estantes Profundas"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3027F4168C539105"]
+			description: ["Equipamentos com &bafixos&r caem de mobs. Encaixe gemas com o Sigil of Socketing."]
+			id: "0748C5E93B6B2400"
+			rewards: [{
+				id: "64B513F6E8CFE840"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [
+				{
+					id: "757750FEE4FD00A0"
+					item: "apotheosis:gem_cutting_table"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "62355ECB29405F6C"
+					item: "apotheosis:gem_dust"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "62206034A43CA66E"
+					item: "apotheosis:sigil_of_socketing"
+					type: "item"
+				}
+			]
+			title: "Gemas"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0748C5E93B6B2400"]
+			id: "7915A14939B27E20"
+			rewards: [{
+				id: "5D0DB057FF41FD26"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					id: "2ED7C03FBB3438A0"
+					item: "apotheosis:salvaging_table"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "76D1D6C5494D22BC"
+					item: "apotheosis:rare_material"
+					type: "item"
+				}
+			]
+			title: "Reciclagem"
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7915A14939B27E20"]
+			id: "3B02E8A0C86AFDD9"
+			rewards: [{
+				id: "6D1A3A6B65138137"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [
+				{
+					id: "2ED5C982AECB871D"
+					item: "apotheosis:reforging_table"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "3141B7B5A8BF8885"
+					item: "apotheosis:epic_material"
+					type: "item"
+				}
+			]
+			title: "Reforja"
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4C9CB1409145396F"]
+			id: "07266B7D4E061A64"
+			rewards: [{
+				id: "27DAEA72A334607E"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "7C5F042360F5F5A5"
+					item: "apotheosis:endshelf"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "23026AF703F8D328"
+					item: "apotheosis:pearl_endshelf"
+					type: "item"
+				}
+			]
+			title: "Estantes do Fim"
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			id: "0C44E9A72F9416AB"
+			rewards: [{
+				id: "72B8ED77DD723198"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				count: 4L
+				id: "27FB27C1510D789F"
+				item: "apotheosis:draconic_endshelf"
+				type: "item"
+			}]
+			title: "Estante Dracônica"
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			description: ["Guarda livros encantados até nível 31."]
+			id: "5A5AE9B25463AA0A"
+			rewards: [{
+				id: "2BEAC3EEA6EDCCAE"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				id: "56A852FBDD237A0E"
+				item: "apotheosis:ender_library"
+				type: "item"
+			}]
+			title: "Biblioteca do Fim"
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			id: "0B860F1AB070188F"
+			rewards: [{
+				id: "46E970C7D734218D"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "1B7E29F83CB34F81"
+					item: "apotheosis:mythic_material"
+					type: "item"
+				}
+				{
+					id: "7FEA951EADA94EC7"
+					item: "apotheosis:augmenting_table"
+					type: "item"
+				}
+			]
+			title: "Material Mítico"
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0B860F1AB070188F"]
+			description: [
+				"&bOBJETIVO FINAL APOTHEOSIS&r"
+				"Biblioteca do Fim, 16 estantes dracônicas, 16 materiais míticos, 4 ancestrais e 4 Sigils of Rebirth."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "4A61EFBA854E1699"
+			rewards: [{
+				id: "6A187F92CF191902"
+				type: "xp_levels"
+				xp_levels: 100
+			}]
+			shape: "octagon"
+			size: 2.0d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					id: "14887E42A2EF6E64"
+					item: "apotheosis:ender_library"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "4B8C028E3A1351F7"
+					item: "apotheosis:draconic_endshelf"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "0BC82C7100CBA066"
+					item: "apotheosis:mythic_material"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "77769D9D1164442A"
+					item: "apotheosis:ancient_material"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "769BCF5A4AD55F6E"
+					item: "apotheosis:sigil_of_rebirth"
+					type: "item"
+				}
+			]
+			title: "&b&lEncantador Supremo"
+			x: 13.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Encantamentos além do limite, gemas e afixos."]
+	title: "&bApotheosis"
+}
