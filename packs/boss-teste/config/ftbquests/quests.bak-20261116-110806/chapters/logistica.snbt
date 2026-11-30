@@ -1,0 +1,1319 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "logistica"
+	group: "451AF1A4425EA8F3"
+	icon: "sophisticatedbackpacks:netherite_backpack"
+	id: "2181BE7E48E9F7E8"
+	images: [{
+		height: 19.5d
+		image: "abuhquests:textures/quests/logistica.png"
+		order: -100
+		rotation: 0.0d
+		width: 29.5d
+		x: 9.25d
+		y: -1.0d
+	}]
+	order_index: 0
+	quest_links: [{
+		id: "70A3D7CABCDD12D5"
+		linked_quest: "46F56064D6D7C762"
+		shape: "rsquare"
+		x: -3.0d
+		y: 0.0d
+	}]
+	quests: [
+		{
+			dependencies: ["46F56064D6D7C762"]
+			description: [
+				"&3Sophisticated Backpacks&r: mochilas com upgrades (ímã, coleta, crafting, fundição...)."
+				"Este capítulo junta todos os mods de armazenamento, transporte e qualidade de vida."
+			]
+			id: "51DFA4C656092FC2"
+			rewards: [{
+				count: 4
+				id: "018E80859A9BDD8D"
+				item: "minecraft:chest"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "7BB7641C798262A4"
+				item: "sophisticatedbackpacks:backpack"
+				type: "item"
+			}]
+			title: "Mochila"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["51DFA4C656092FC2"]
+			description: ["Um pouco mais de espaço."]
+			id: "697B3D7317F62E7D"
+			rewards: [{
+				id: "5A8516AEFAEE643A"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "579BE52383C7454D"
+				item: "sophisticatedbackpacks:copper_backpack"
+				type: "item"
+			}]
+			title: "Mochila de Cobre"
+			x: 2.5d
+			y: -6.75d
+		}
+		{
+			dependencies: ["697B3D7317F62E7D"]
+			description: ["Mais espaço e upgrades."]
+			id: "7D755F8B1DE4143A"
+			rewards: [{
+				id: "756A7375DDDD6C04"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				id: "583962FAA271E832"
+				item: "sophisticatedbackpacks:iron_backpack"
+				type: "item"
+			}]
+			title: "Mochila de Ferro"
+			x: 4.0d
+			y: -6.75d
+		}
+		{
+			dependencies: ["7D755F8B1DE4143A"]
+			description: ["Ainda mais."]
+			id: "445A14C3331F5308"
+			rewards: [{
+				id: "38D54B3F601CF9F9"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "041CBE95422BA863"
+				item: "sophisticatedbackpacks:gold_backpack"
+				type: "item"
+			}]
+			title: "Mochila de Ouro"
+			x: 5.5d
+			y: -6.75d
+		}
+		{
+			dependencies: ["445A14C3331F5308"]
+			description: ["Muito espaço."]
+			id: "5A3F3A197422DAD7"
+			rewards: [{
+				id: "04C6EF85AD30BB43"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [{
+				id: "2DD5D60381644C68"
+				item: "sophisticatedbackpacks:diamond_backpack"
+				type: "item"
+			}]
+			title: "Mochila de Diamante"
+			x: 7.0d
+			y: -6.75d
+		}
+		{
+			dependencies: [
+				"5A3F3A197422DAD7"
+				"5E4901FEB382CDFB"
+			]
+			description: ["A melhor mochila."]
+			id: "4706BAC7B129F60C"
+			rewards: [{
+				id: "342D2609E2C1CF10"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "382477BD79FB1BDB"
+				item: "sophisticatedbackpacks:netherite_backpack"
+				type: "item"
+			}]
+			title: "Mochila de Netherite"
+			x: 8.5d
+			y: -6.75d
+		}
+		{
+			dependencies: ["4706BAC7B129F60C"]
+			description: ["Mais itens por espaço."]
+			id: "5A62BA9D745948A0"
+			rewards: [{
+				id: "6953C4DE061A0566"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					id: "2FAE71B7C0709D37"
+					item: "sophisticatedbackpacks:stack_upgrade_tier_1"
+					type: "item"
+				}
+				{
+					id: "76ED59C62EA06F6C"
+					item: "sophisticatedbackpacks:stack_upgrade_tier_2"
+					type: "item"
+				}
+				{
+					id: "59D73BBE09023285"
+					item: "sophisticatedbackpacks:stack_upgrade_tier_3"
+					type: "item"
+				}
+			]
+			title: "Upgrades de Pilha"
+			x: 10.0d
+			y: -6.75d
+		}
+		{
+			dependencies: ["5A62BA9D745948A0"]
+			description: ["Pilhas enormes."]
+			id: "16B4262EE63CE657"
+			rewards: [{
+				id: "5663D9D1CCF09C7F"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [{
+				id: "5364EC9F5433E142"
+				item: "sophisticatedbackpacks:stack_upgrade_tier_4"
+				type: "item"
+			}]
+			title: "Pilha Tier 4"
+			x: 11.5d
+			y: -6.75d
+		}
+		{
+			dependencies: ["51DFA4C656092FC2"]
+			description: ["Itens vão direto para a mochila."]
+			id: "248EC4D98402B6EE"
+			rewards: [{
+				id: "38EC5E0B0BEA34EB"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "03F3DDAF508674B2"
+					item: "sophisticatedbackpacks:pickup_upgrade"
+					type: "item"
+				}
+				{
+					id: "5D1F7758D9BDD357"
+					item: "sophisticatedbackpacks:magnet_upgrade"
+					type: "item"
+				}
+			]
+			title: "Coleta e Ímã"
+			x: 2.5d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: ["248EC4D98402B6EE"]
+			description: ["Bancada portátil."]
+			id: "142B866AE453B553"
+			rewards: [{
+				id: "20EA8C95A0860E08"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [
+				{
+					id: "4C3AEA20282258C7"
+					item: "sophisticatedbackpacks:crafting_upgrade"
+					type: "item"
+				}
+				{
+					id: "07A5C157D34F3386"
+					item: "sophisticatedbackpacks:stonecutter_upgrade"
+					type: "item"
+				}
+			]
+			title: "Crafting na Mochila"
+			x: 4.0d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: ["142B866AE453B553"]
+			description: ["Funde minérios coletados."]
+			id: "6DBDD7308C58F041"
+			rewards: [{
+				id: "58C7E9CAD82D59FA"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					id: "63F2A1F0A12D44CB"
+					item: "sophisticatedbackpacks:auto_smelting_upgrade"
+					type: "item"
+				}
+				{
+					id: "022BBD405F8FBA73"
+					item: "sophisticatedbackpacks:smelting_upgrade"
+					type: "item"
+				}
+			]
+			title: "Fundição Automática"
+			x: 5.5d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: ["6DBDD7308C58F041"]
+			description: ["Come sozinho quando tiver fome."]
+			id: "1E498DA00ECCC486"
+			rewards: [{
+				id: "10392443EF7C96BC"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [{
+				id: "4805308465AA73D2"
+				item: "sophisticatedbackpacks:feeding_upgrade"
+				type: "item"
+			}]
+			title: "Alimentação"
+			x: 7.0d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: ["1E498DA00ECCC486"]
+			description: ["Escolhe a ferramenta certa."]
+			id: "0F151F882EB886BE"
+			rewards: [{
+				id: "3F6100ECDE87DA97"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "05F3C801551E16BC"
+				item: "sophisticatedbackpacks:tool_swapper_upgrade"
+				type: "item"
+			}]
+			title: "Troca de Ferramentas"
+			x: 8.5d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: ["0F151F882EB886BE"]
+			description: ["Versões com filtros."]
+			id: "0619462F03155CC1"
+			rewards: [{
+				id: "332EE02B39F78CF5"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					id: "2C7A2B26B9D3715D"
+					item: "sophisticatedbackpacks:advanced_magnet_upgrade"
+					type: "item"
+				}
+				{
+					id: "7F937B21C9E6518B"
+					item: "sophisticatedbackpacks:advanced_pickup_upgrade"
+					type: "item"
+				}
+				{
+					id: "73345A6FDD901E7E"
+					item: "sophisticatedbackpacks:advanced_void_upgrade"
+					type: "item"
+				}
+			]
+			title: "Upgrades Avançados"
+			x: 10.0d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: ["0619462F03155CC1"]
+			description: ["Mochilas dentro de mochilas — e que não somem."]
+			id: "7D13E5A0FDEA25AD"
+			rewards: [{
+				id: "02BEB76B8BCBD6CF"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [
+				{
+					id: "2749F4CDEB061890"
+					item: "sophisticatedbackpacks:inception_upgrade"
+					type: "item"
+				}
+				{
+					id: "4C0DEB17F5793F77"
+					item: "sophisticatedbackpacks:everlasting_upgrade"
+					type: "item"
+				}
+			]
+			title: "Mochila na Mochila"
+			x: 11.5d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: ["697B3D7317F62E7D"]
+			description: ["Baús e barris com upgrades."]
+			id: "6AD224EC6B1231B4"
+			rewards: [{
+				id: "136C6951677B6885"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "17066210B5C81CB2"
+					item: "sophisticatedstorage:chest"
+					type: "item"
+				}
+				{
+					id: "539C771327129B86"
+					item: "sophisticatedstorage:barrel"
+					type: "item"
+				}
+			]
+			title: "Baú Sofisticado"
+			x: 4.5d
+			y: -1.35d
+		}
+		{
+			dependencies: ["6AD224EC6B1231B4"]
+			description: ["Mais espaço."]
+			id: "4D369D5E538C4445"
+			rewards: [{
+				id: "20CB7455B96F1C40"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [
+				{
+					id: "6D630E1F4DC2BD2F"
+					item: "sophisticatedstorage:iron_chest"
+					type: "item"
+				}
+				{
+					id: "53D8C1A9F393D172"
+					item: "sophisticatedstorage:gold_chest"
+					type: "item"
+				}
+			]
+			title: "Baús de Metal"
+			x: 6.0d
+			y: -1.35d
+		}
+		{
+			dependencies: ["4D369D5E538C4445"]
+			description: ["Muito espaço."]
+			id: "44AB464849351768"
+			rewards: [{
+				id: "69A272BB03078391"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "070D52C4F9295FE9"
+				item: "sophisticatedstorage:diamond_chest"
+				type: "item"
+			}]
+			title: "Baú de Diamante"
+			x: 7.5d
+			y: -1.35d
+		}
+		{
+			dependencies: ["44AB464849351768"]
+			description: ["Junte todos os baús num só acesso."]
+			id: "128DC7A1ADFBF3F4"
+			rewards: [{
+				id: "43AAC0C0BC6834D9"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					id: "7E97C0DF22A8BB3C"
+					item: "sophisticatedstorage:controller"
+					type: "item"
+				}
+				{
+					id: "0B902399BE2A2F2A"
+					item: "sophisticatedstorage:storage_link"
+					type: "item"
+				}
+			]
+			title: "Controlador"
+			x: 9.0d
+			y: -1.35d
+		}
+		{
+			dependencies: ["128DC7A1ADFBF3F4"]
+			description: ["Automatize o sistema."]
+			id: "1E03F8207FCD3464"
+			rewards: [{
+				id: "25FFD3F6D76EC8A3"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "26B803B597852672"
+					item: "sophisticatedstorage:storage_input"
+					type: "item"
+				}
+				{
+					id: "5E878862E4B51977"
+					item: "sophisticatedstorage:storage_output"
+					type: "item"
+				}
+				{
+					id: "16B36DFAB83FA83C"
+					item: "sophisticatedstorage:storage_io"
+					type: "item"
+				}
+			]
+			title: "Entrada e Saída"
+			x: 10.5d
+			y: -1.35d
+		}
+		{
+			dependencies: ["1E03F8207FCD3464"]
+			description: ["Mais itens por espaço."]
+			id: "09C9A352D4C69281"
+			rewards: [{
+				id: "02AD07CE6D576F46"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					id: "40D7A7E985145908"
+					item: "sophisticatedstorage:stack_upgrade_tier_1"
+					type: "item"
+				}
+				{
+					id: "005FDD75A8CD483A"
+					item: "sophisticatedstorage:stack_upgrade_tier_2"
+					type: "item"
+				}
+				{
+					id: "3534963C8EF52A89"
+					item: "sophisticatedstorage:stack_upgrade_tier_3"
+					type: "item"
+				}
+			]
+			title: "Pilhas de Baú"
+			x: 12.0d
+			y: -1.35d
+		}
+		{
+			dependencies: ["09C9A352D4C69281"]
+			description: ["O maior baú."]
+			id: "7C601F0F17240506"
+			rewards: [{
+				id: "2F0564FB3D357CF4"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [{
+				id: "7A64E5E85EF2CFCC"
+				item: "sophisticatedstorage:netherite_chest"
+				type: "item"
+			}]
+			title: "Baú de Netherite"
+			x: 13.5d
+			y: -1.35d
+		}
+		{
+			dependencies: ["7C601F0F17240506"]
+			description: ["Pilhas praticamente infinitas."]
+			id: "6BF502795AF0609F"
+			rewards: [{
+				id: "4C135963D1D03154"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				id: "24A09CA47D20A702"
+				item: "sophisticatedstorage:stack_upgrade_omega_tier"
+				type: "item"
+			}]
+			title: "Upgrade Omega"
+			x: 15.0d
+			y: -1.35d
+		}
+		{
+			dependencies: ["51DFA4C656092FC2"]
+			description: ["&3Pipez&r: tubos simples e baratos."]
+			id: "03E2703DECB9A403"
+			rewards: [{
+				id: "33EC060834D4B262"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "11A2DC09FE9FCB73"
+					item: "pipez:item_pipe"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "65C7643D968F6F48"
+					item: "pipez:fluid_pipe"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "7C11C40DD318A069"
+					item: "pipez:energy_pipe"
+					type: "item"
+				}
+			]
+			title: "Tubos"
+			x: 2.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["03E2703DECB9A403"]
+			description: ["Mais velocidade e filtros."]
+			id: "7E3F0D54655656F5"
+			rewards: [{
+				id: "021BE541C7C39179"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [
+				{
+					id: "29CC15B0C2A92C43"
+					item: "pipez:basic_upgrade"
+					type: "item"
+				}
+				{
+					id: "34682FCB2E203CB0"
+					item: "pipez:improved_upgrade"
+					type: "item"
+				}
+				{
+					id: "387A5CF606899E1B"
+					item: "pipez:advanced_upgrade"
+					type: "item"
+				}
+			]
+			title: "Upgrades de Tubo"
+			x: 4.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["7E3F0D54655656F5"]
+			description: ["Itens, fluidos, energia e gás num tubo só."]
+			id: "3FEB0ADF19A1EF3F"
+			rewards: [{
+				id: "12B162F168CC5E83"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					id: "4FEF3B5B6F3CF87E"
+					item: "pipez:universal_pipe"
+					type: "item"
+				}
+				{
+					id: "1CC9814ACF4B6927"
+					item: "pipez:ultimate_upgrade"
+					type: "item"
+				}
+			]
+			title: "Tubo Universal"
+			x: 5.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["3FEB0ADF19A1EF3F"]
+			description: ["&3Modular Routers&r: automação por módulos."]
+			id: "393B81077D2050AD"
+			rewards: [{
+				id: "37D78E90F1E54FFB"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					id: "5110C15B726745E3"
+					item: "modularrouters:modular_router"
+					type: "item"
+				}
+				{
+					id: "5DC4BE47977654DB"
+					item: "modularrouters:blank_module"
+					type: "item"
+				}
+			]
+			title: "Roteador Modular"
+			x: 7.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["393B81077D2050AD"]
+			description: ["Envie, puxe, aspire, quebre e coloque."]
+			id: "3D6E0B7DB99C7C7A"
+			rewards: [{
+				id: "65BBF06CE5BBC03C"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "0B33D33EF35CDD48"
+					item: "modularrouters:sender_module_1"
+					type: "item"
+				}
+				{
+					id: "7B2CB565FE548A84"
+					item: "modularrouters:puller_module_1"
+					type: "item"
+				}
+				{
+					id: "4EF7F8A7376AA6E3"
+					item: "modularrouters:vacuum_module"
+					type: "item"
+				}
+				{
+					id: "6B232766B0FA9312"
+					item: "modularrouters:breaker_module"
+					type: "item"
+				}
+				{
+					id: "7A81688A63C2FD7B"
+					item: "modularrouters:placer_module"
+					type: "item"
+				}
+			]
+			title: "Módulos"
+			x: 8.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["3D6E0B7DB99C7C7A"]
+			description: ["&3XNet&r: redes de cabos com canais."]
+			id: "5D1B404DFC656920"
+			rewards: [{
+				id: "2C543F13560ED528"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					id: "7CCB13D84CF2AA38"
+					item: "xnet:controller"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "62913668359F74E8"
+					item: "xnet:connector_red"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "3A37B41FE0D05A71"
+					item: "xnet:netcable_red"
+					type: "item"
+				}
+			]
+			title: "XNet"
+			x: 10.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["5D1B404DFC656920"]
+			description: ["Conecte redes XNet à distância."]
+			id: "5369B1E41527FA97"
+			rewards: [{
+				id: "2E875B05048C756E"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [
+				{
+					id: "07FD3F34CAEBB896"
+					item: "xnet:router"
+					type: "item"
+				}
+				{
+					id: "368DFD91162EA8C2"
+					item: "xnet:wireless_router"
+					type: "item"
+				}
+				{
+					id: "6951E3D900618CA4"
+					item: "xnet:antenna"
+					type: "item"
+				}
+			]
+			title: "XNet Sem Fio"
+			x: 11.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["5369B1E41527FA97"]
+			description: ["Baús e tanques ligados por cores."]
+			id: "4B49FAA12C9ACEAF"
+			rewards: [{
+				id: "0CAAE24772D95759"
+				type: "xp"
+				xp: 275
+			}]
+			tasks: [
+				{
+					id: "69969DEE2ED2EF71"
+					item: "enderstorage:ender_chest"
+					type: "item"
+				}
+				{
+					id: "36D0CE2328F79F65"
+					item: "enderstorage:ender_tank"
+					type: "item"
+				}
+				{
+					id: "62AF0F538082DB51"
+					item: "enderstorage:ender_pouch"
+					type: "item"
+				}
+			]
+			title: "Ender Storage"
+			x: 13.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["03E2703DECB9A403"]
+			description: ["Jogue redstone na obsidiana... sob a bigorna? Veja no JEI."]
+			id: "65C6033EB8A30688"
+			rewards: [{
+				id: "0A06BED46760F18D"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					count: 32L
+					id: "762EC0C7C18C3486"
+					item: "fluxnetworks:flux_dust"
+					type: "item"
+				}
+				{
+					id: "3A735FCA065F96C5"
+					item: "fluxnetworks:flux_core"
+					type: "item"
+				}
+			]
+			title: "Pó de Flux"
+			x: 4.5d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: ["65C6033EB8A30688"]
+			description: ["O centro da rede."]
+			id: "17797997CD6E7F84"
+			rewards: [{
+				id: "2C46AB2F5AC4C877"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [
+				{
+					id: "28835D160873F95C"
+					item: "fluxnetworks:flux_controller"
+					type: "item"
+				}
+				{
+					id: "60D01A2D0F893A9F"
+					item: "fluxnetworks:flux_configurator"
+					type: "item"
+				}
+			]
+			title: "Controlador Flux"
+			x: 6.0d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: ["17797997CD6E7F84"]
+			description: ["Entrada e saída de energia sem fio."]
+			id: "2AD15F848B0A19ED"
+			rewards: [{
+				id: "281154CC739C63CB"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					count: 2L
+					id: "6756824BE038393D"
+					item: "fluxnetworks:flux_plug"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "23FD6573E069DB57"
+					item: "fluxnetworks:flux_point"
+					type: "item"
+				}
+			]
+			title: "Plug e Ponto"
+			x: 7.5d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: ["2AD15F848B0A19ED"]
+			description: ["Baterias da rede."]
+			id: "4BA91496CD4019C4"
+			rewards: [{
+				id: "18C8026A12A82635"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					id: "335A6CB238F55ED9"
+					item: "fluxnetworks:basic_flux_storage"
+					type: "item"
+				}
+				{
+					id: "340F2D7A479A629F"
+					item: "fluxnetworks:herculean_flux_storage"
+					type: "item"
+				}
+			]
+			title: "Armazenamento Flux"
+			x: 9.0d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: ["4BA91496CD4019C4"]
+			description: ["Uma sala inteira dentro de um bloco."]
+			id: "69E3C4551DBE7CB0"
+			rewards: [{
+				id: "59898E89023F3809"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "0B397C356B159198"
+					item: "compactmachines:machine_tiny"
+					type: "item"
+				}
+				{
+					id: "65E25A5822FB7B9C"
+					item: "compactmachines:machine_small"
+					type: "item"
+				}
+				{
+					id: "54252465889D4C0B"
+					item: "compactmachines:personal_shrinking_device"
+					type: "item"
+				}
+			]
+			title: "Compact Machine"
+			x: 10.5d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: ["69E3C4551DBE7CB0"]
+			description: ["Salas maiores."]
+			id: "1551981B03D24B97"
+			rewards: [{
+				id: "2F6086CAB095359A"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					id: "60980F5892C68ED6"
+					item: "compactmachines:machine_normal"
+					type: "item"
+				}
+				{
+					id: "5724038901681382"
+					item: "compactmachines:machine_large"
+					type: "item"
+				}
+				{
+					id: "7985BE7CFD0F7EFB"
+					item: "compactmachines:machine_giant"
+					type: "item"
+				}
+			]
+			title: "Máquinas Maiores"
+			x: 12.0d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: ["1551981B03D24B97"]
+			description: ["Passe itens, fluidos e energia para dentro da máquina."]
+			id: "42A35EF074DC2300"
+			rewards: [{
+				id: "634C328E3662C281"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [{
+				count: 4L
+				id: "1104B28A8754D8FA"
+				item: "compactmachines:tunnel"
+				type: "item"
+			}]
+			title: "Túneis"
+			x: 13.5d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: ["42A35EF074DC2300"]
+			description: ["A maior sala possível."]
+			id: "23BC596AC160A2C6"
+			rewards: [{
+				id: "6E96EEBA2BE34D25"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "5AF33054FDD783F9"
+				item: "compactmachines:machine_maximum"
+				type: "item"
+			}]
+			title: "Compact Machine Máxima"
+			x: 15.0d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: ["6AD224EC6B1231B4"]
+			description: ["&3Iron Furnaces&r: fornalhas mais rápidas."]
+			id: "5320A7638FD650C1"
+			rewards: [{
+				id: "7792607F149FD99A"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "2E6ABE828E03317A"
+					item: "ironfurnaces:iron_furnace"
+					type: "item"
+				}
+				{
+					id: "1284D895100AF494"
+					item: "ironfurnaces:gold_furnace"
+					type: "item"
+				}
+				{
+					id: "7B466D77046BA1F3"
+					item: "ironfurnaces:diamond_furnace"
+					type: "item"
+				}
+			]
+			title: "Fornalhas de Ferro"
+			x: 6.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["5320A7638FD650C1"]
+			description: ["As mais rápidas."]
+			id: "2CB75AB570B9BE0D"
+			rewards: [{
+				id: "644DD6539936C923"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [
+				{
+					id: "1BDF6F8DC2330D79"
+					item: "ironfurnaces:emerald_furnace"
+					type: "item"
+				}
+				{
+					id: "2768CD794CEC00A2"
+					item: "ironfurnaces:obsidian_furnace"
+					type: "item"
+				}
+				{
+					id: "7CCF36FDE2C9AC01"
+					item: "ironfurnaces:netherite_furnace"
+					type: "item"
+				}
+			]
+			title: "Fornalhas Supremas"
+			x: 8.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["2CB75AB570B9BE0D"]
+			description: ["Velocidade, economia e modo fábrica."]
+			id: "0AE54B29175D3CAF"
+			rewards: [{
+				id: "5F90025F54761897"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					id: "10ED64F4AB4EBFAA"
+					item: "ironfurnaces:augment_speed"
+					type: "item"
+				}
+				{
+					id: "1ED13F23E5449EEF"
+					item: "ironfurnaces:augment_fuel"
+					type: "item"
+				}
+				{
+					id: "2D1D37A55014A622"
+					item: "ironfurnaces:augment_factory"
+					type: "item"
+				}
+			]
+			title: "Aumentos de Fornalha"
+			x: 9.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["0AE54B29175D3CAF"]
+			description: ["Impede (ou atrai) spawns numa área enorme."]
+			id: "32D2CA7BDEA47148"
+			rewards: [{
+				id: "5032865F0ABFBB5C"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					id: "635C3CE1F2ED1469"
+					item: "torchmaster:megatorch"
+					type: "item"
+				}
+				{
+					id: "3049C90334BE46AF"
+					item: "torchmaster:dreadlamp"
+					type: "item"
+				}
+			]
+			title: "Megatocha"
+			x: 11.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["32D2CA7BDEA47148"]
+			description: ["Pule e agache para mudar de andar."]
+			id: "55D350D85FE275E0"
+			rewards: [{
+				id: "0AD6E9F112B53DDC"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				count: 2L
+				id: "74CFDBA553B14DFA"
+				item: "elevatorid:elevator_white"
+				type: "item"
+			}]
+			title: "Elevadores"
+			x: 12.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["55D350D85FE275E0"]
+			description: ["Destrua o excesso."]
+			id: "3E51314014EB2ED9"
+			rewards: [{
+				id: "5C69C81EB2B789D6"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					id: "53D4B55878FA3E22"
+					item: "trashcans:item_trash_can"
+					type: "item"
+				}
+				{
+					id: "4399C563BB28637C"
+					item: "trashcans:liquid_trash_can"
+					type: "item"
+				}
+				{
+					id: "4121300A26875B20"
+					item: "trashcans:energy_trash_can"
+					type: "item"
+				}
+			]
+			title: "Lixeiras"
+			x: 14.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["3E51314014EB2ED9"]
+			description: ["Aldeões dentro de blocos."]
+			id: "7C36275B7AA41B3D"
+			rewards: [{
+				id: "7D15ED6F0072BCE6"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [
+				{
+					id: "0E0DECA8BA15780A"
+					item: "easy_villagers:trader"
+					type: "item"
+				}
+				{
+					id: "3E84073D44724C07"
+					item: "easy_villagers:iron_farm"
+					type: "item"
+				}
+				{
+					id: "499720BEDA3B710B"
+					item: "easy_villagers:breeder"
+					type: "item"
+				}
+			]
+			title: "Easy Villagers"
+			x: 15.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["7C36275B7AA41B3D"]
+			description: ["&3Mob Grinding Utils&r: fazendas de XP."]
+			id: "3F3A65B4F05EC070"
+			rewards: [{
+				id: "33F3CC7D1C5499EC"
+				type: "xp"
+				xp: 275
+			}]
+			tasks: [
+				{
+					id: "7AEEEB848233C42A"
+					item: "mob_grinding_utils:fan"
+					type: "item"
+				}
+				{
+					id: "7CF5E7D4FC6F39D6"
+					item: "mob_grinding_utils:saw"
+					type: "item"
+				}
+				{
+					id: "1A5312110C63A96E"
+					item: "mob_grinding_utils:spikes"
+					type: "item"
+				}
+				{
+					id: "11BE05A385803054"
+					item: "mob_grinding_utils:absorption_hopper"
+					type: "item"
+				}
+			]
+			title: "Fazenda de Mobs"
+			x: 17.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["3F3A65B4F05EC070"]
+			description: ["Guarde XP em blocos."]
+			id: "681793570E00BCF8"
+			rewards: [{
+				id: "3D7D8EF818970E12"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [
+				{
+					id: "14F830CBE246F537"
+					item: "mob_grinding_utils:xp_tap"
+					type: "item"
+				}
+				{
+					id: "6B7AE8D3B5598340"
+					item: "mob_grinding_utils:tank"
+					type: "item"
+				}
+				{
+					id: "50AA0A88A75C26A6"
+					item: "mob_grinding_utils:solid_xp_block"
+					type: "item"
+				}
+			]
+			title: "XP Sólido"
+			x: 18.5d
+			y: 6.75d
+		}
+		{
+			dependencies: [
+				"16B4262EE63CE657"
+				"7D13E5A0FDEA25AD"
+				"6BF502795AF0609F"
+				"4B49FAA12C9ACEAF"
+				"23BC596AC160A2C6"
+				"681793570E00BCF8"
+			]
+			description: [
+				"&3OBJETIVO FINAL LOGÍSTICA&r"
+				"Mochila de netherite, upgrade Omega, Gargantuan Flux Storage, Compact Machine máxima, 4 baús de netherite, tubo universal e roteador XNet sem fio."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "4C1A5146B631BB09"
+			rewards: [{
+				id: "6E7BFECEB83A97E5"
+				type: "xp_levels"
+				xp_levels: 60
+			}]
+			shape: "octagon"
+			size: 2.5d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					id: "583CE0194478C710"
+					item: "sophisticatedbackpacks:netherite_backpack"
+					type: "item"
+				}
+				{
+					id: "5B87BE890323BBE2"
+					item: "sophisticatedstorage:stack_upgrade_omega_tier"
+					type: "item"
+				}
+				{
+					id: "195387F52A826AE5"
+					item: "fluxnetworks:gargantuan_flux_storage"
+					type: "item"
+				}
+				{
+					id: "2F773244BDF77354"
+					item: "compactmachines:machine_maximum"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7839FB6B8015348F"
+					item: "sophisticatedstorage:netherite_chest"
+					type: "item"
+				}
+				{
+					id: "5702C44F219A0CC2"
+					item: "pipez:universal_pipe"
+					type: "item"
+				}
+				{
+					id: "461D58C3C28C1080"
+					item: "xnet:wireless_router"
+					type: "item"
+				}
+			]
+			title: "&3&lMestre da Logística"
+			x: 21.5d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Mochilas, baús, tubos, energia sem fio e máquinas compactas."]
+	title: "&3Armazenamento e Logística"
+}

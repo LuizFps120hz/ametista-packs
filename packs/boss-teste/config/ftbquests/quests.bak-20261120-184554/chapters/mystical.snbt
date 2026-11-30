@@ -1,0 +1,2296 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mystical"
+	group: "7980910DA57FEFBA"
+	icon: "mysticalagriculture:supremium_essence"
+	id: "205652DC83C29231"
+	order_index: 0
+	quest_links: [{
+		id: "442ADFF26BFE22AB"
+		linked_quest: "07A2CD96212A0DE5"
+		shape: "rsquare"
+		x: -3.0d
+		y: 0.0d
+	}]
+	quests: [
+		{
+			dependencies: ["07A2CD96212A0DE5"]
+			description: [
+				"Tudo começa aqui: cada colheita de inferium vira essência, e a essência é a moeda de quase tudo no mod."
+				"Dica: deixe as plantações crescendo e colha em lote, porque o tempo de espera é o que mais pesa no começo."
+			]
+			id: "4B98FF6196687227"
+			rewards: [
+				{
+					count: 2
+					id: "4C01D03BC799D482"
+					item: "mysticalagriculture:inferium_seeds"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1945220A0B6809FC"
+					item: "mysticalagriculture:inferium_seeds"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "487A112AFC419704"
+					item: "mysticalagriculture:prosperity_shard"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				count: 64L
+				id: "65389A2677FEDF4D"
+				item: "mysticalagriculture:inferium_essence"
+				type: "item"
+			}]
+			title: "Essência de Inferium"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B98FF6196687227"]
+			description: [
+				"Prudentium é o primeiro salto de tier, e é aqui que a fazenda deixa de depender só de inferium."
+				"Dica: reúna as 4 essências de inferium e a semente de prosperidade antes de começar, pra não ficar parado no meio."
+			]
+			id: "1BF8324469187FC1"
+			rewards: [
+				{
+					id: "3E3500A45367079B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "099A85459FD97087"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5560795CC42D4E00"
+					item: "mysticalagriculture:prosperity_shard"
+					type: "item"
+				}
+			]
+			subtitle: "&7Tiers de Essência"
+			tasks: [{
+				count: 32L
+				id: "1AE612CB4D80B666"
+				item: "mysticalagriculture:prudentium_essence"
+				type: "item"
+			}]
+			title: "Prudentium"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1BF8324469187FC1"]
+			description: [
+				"Tertium é o tier que alimenta boa parte dos lingotes e equipamentos do meio do jogo."
+				"Dica: deixe a fazenda de prudentium rodando enquanto faz o lote, porque a essência se acumula rápido."
+			]
+			id: "53DCBA0B3ABC6B84"
+			rewards: [
+				{
+					id: "792E85D9968A4205"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 16
+					id: "4E76CC479D2DEF6C"
+					item: "mysticalagriculture:prudentium_essence"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4CC021CEBC84D451"
+					item: "mysticalagriculture:prosperity_shard"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 32L
+				id: "2604A3B272DF166B"
+				item: "mysticalagriculture:tertium_essence"
+				type: "item"
+			}]
+			title: "Tertium"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["53DCBA0B3ABC6B84"]
+			description: [
+				"Imperium é o penúltimo degrau antes do supremium, e cada salto de tier deixa a base bem mais forte."
+				"Dica: guarde as sobras de tertium num baú só delas, assim você sabe sempre o que tem à mão."
+			]
+			id: "642422C2C5254C1A"
+			rewards: [
+				{
+					id: "37A76BFAC8D2EC50"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 16
+					id: "42E4F17676B4D701"
+					item: "mysticalagriculture:tertium_essence"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "0174AA2365B00349"
+					item: "mysticalagriculture:prosperity_shard"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 32L
+				id: "1ADD1A756FEC3213"
+				item: "mysticalagriculture:imperium_essence"
+				type: "item"
+			}]
+			title: "Imperium"
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["642422C2C5254C1A"]
+			description: [
+				"Supremium é o tier máximo antes do Insanium, então vale fazer com calma e sem pressa."
+				"Faça em lote: 64 essências somem rápido, e a essência de imperium volta a servir como reserva."
+			]
+			id: "50F684B53FFCFC51"
+			rewards: [
+				{
+					id: "3A0DE5DFF5CF8623"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 16
+					id: "251EDCDAB3875C52"
+					item: "mysticalagriculture:imperium_essence"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "49546D988BE052FC"
+					item: "mysticalagriculture:prosperity_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 64L
+				id: "1FED5523B442574F"
+				item: "mysticalagriculture:supremium_essence"
+				type: "item"
+			}]
+			title: "Supremium"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["50F684B53FFCFC51"]
+			description: [
+				"Lingotes de inferium, prudentium e tertium são material de equipamento e de máquina desde o começo da base."
+				"Dica: faça os três em sequência e deixe o excedente guardado, porque você vai usar nas peças de equipamento."
+			]
+			id: "0059F773D64E672E"
+			rewards: [
+				{
+					id: "2A235CDD38A2636C"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 16
+					id: "4BB1D1FA823856AE"
+					item: "mysticalagriculture:tertium_essence"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0540658E26192ADF"
+					item: "mysticalagriculture:prosperity_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "236ADE7CD09CFE10"
+					item: "mysticalagriculture:inferium_ingot"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "464D3669BEC38368"
+					item: "mysticalagriculture:prudentium_ingot"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2AA05ECF0E1F740D"
+					item: "mysticalagriculture:tertium_ingot"
+					type: "item"
+				}
+			]
+			title: "Lingotes de Essência"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0059F773D64E672E"]
+			description: [
+				"Imperium e supremium são os melhores lingotes comuns do mod e sustentam as ferramentas e armaduras mais fortes."
+				"Dica: não gaste todos no primeiro item; sempre sobra demanda para ajustes e aumentos."
+			]
+			id: "410565BCC29DB7DB"
+			rewards: [
+				{
+					id: "7C8A27B705F102C3"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 2
+					id: "1D35022D3373C2E7"
+					item: "mysticalagriculture:imperium_ingot_block"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "70EB7142E304A06F"
+					item: "mysticalagriculture:supremium_essence"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "30EC8FF44EA21F9F"
+					item: "mysticalagriculture:imperium_ingot"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "0FC11985B8771910"
+					item: "mysticalagriculture:supremium_ingot"
+					type: "item"
+				}
+			]
+			title: "Lingotes Superiores"
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["410565BCC29DB7DB"]
+			description: [
+				"Compactar em bloco é a forma mais prática de estocar material sem lotar o inventário."
+				"Dica: compacte antes de guardar, porque um baú de blocos segura muito mais que um de lingotes soltos."
+			]
+			id: "79F151D1C4B73805"
+			rewards: [
+				{
+					id: "0FE58270EE699435"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 2
+					id: "052BC5C949AB39B1"
+					item: "mysticalagriculture:supremium_ingot_block"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "64EF57AE2408B4E7"
+					item: "mysticalagriculture:prosperity_block"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "279FDDD0999F3F5A"
+					item: "mysticalagriculture:inferium_block"
+					type: "item"
+				}
+				{
+					id: "0E479BDD5C81E4FC"
+					item: "mysticalagriculture:prudentium_block"
+					type: "item"
+				}
+				{
+					id: "3F566E181B74F15C"
+					item: "mysticalagriculture:tertium_block"
+					type: "item"
+				}
+				{
+					id: "1EF6C10CB278440A"
+					item: "mysticalagriculture:imperium_block"
+					type: "item"
+				}
+				{
+					id: "730A8C1CB6C3E1B6"
+					item: "mysticalagriculture:supremium_block"
+					type: "item"
+				}
+			]
+			title: "Blocos de Essência"
+			x: 14.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B98FF6196687227"]
+			description: [
+				"Prosperidade é o minério de onde saem a semente-base e os fragmentos que pedem os tiers seguintes."
+				"Dica: monte uma pequena fazenda só pra semente-base, porque ela é a que você mais vai usar."
+			]
+			id: "7EC7D643419E08E3"
+			rewards: [
+				{
+					id: "5F64D9BD88417A03"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "4FFFF03039F2A3A7"
+					item: "mysticalagriculture:prosperity_ore"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2AE7A03F2C161D17"
+					item: "mysticalagriculture:prosperity_gemstone"
+					type: "item"
+				}
+			]
+			subtitle: "&7Infusão e Sementes"
+			tasks: [
+				{
+					count: 16L
+					id: "78C0E290228AA1BF"
+					item: "mysticalagriculture:prosperity_shard"
+					type: "item"
+				}
+				{
+					id: "568208EBB30FB122"
+					item: "mysticalagriculture:prosperity_seed_base"
+					type: "item"
+				}
+			]
+			title: "Prosperidade"
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7EC7D643419E08E3"]
+			description: [
+				"O altar de infusão é a máquina que transforma essência em sementes de recurso, e é o que dá sentido à fazenda inteira."
+				"Dica: monte o altar perto da fazenda, pra não ficar correndo atrás de cada semente que sai."
+			]
+			id: "091C0FB7DE80EC74"
+			rewards: [
+				{
+					id: "60F675EB5DABBB57"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 4
+					id: "0FA4CD5C1DD86C02"
+					item: "mysticalagriculture:prosperity_ingot"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "64226208E23BA434"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7260A03303C6F7AE"
+					item: "mysticalagriculture:infusion_altar"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "21F746BFC38963ED"
+					item: "mysticalagriculture:infusion_pedestal"
+					type: "item"
+				}
+				{
+					id: "36A9C7A1E0BC15EA"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:infusion_crystal"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Altar de Infusão"
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["091C0FB7DE80EC74"]
+			description: [
+				"Ferro é o recurso que sustenta a base do começo ao fim, e a semente dele rende sem parar."
+				"Dica: deixe a semente de ferro num canteiro ligado à colheitadeira, e você não precisa mais sair pra minerar."
+			]
+			id: "0787944A9EE08E7C"
+			rewards: [
+				{
+					id: "7B0B988AE937D486"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 16
+					id: "2587512B6F774A62"
+					item: "mysticalagriculture:coal_essence"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3F0B99A7CFD34A50"
+					item: "mysticalagriculture:lapis_lazuli_essence"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4B0AA6A0AB7E1B27"
+					item: "mysticalagriculture:iron_seeds"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "3FADC9FB485726F4"
+					item: "mysticalagriculture:iron_essence"
+					type: "item"
+				}
+			]
+			title: "Sementes de Ferro"
+			x: 6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0787944A9EE08E7C"]
+			description: [
+				"Carvão, redstone e lápis são os recursos do dia a dia, e cada um aparece em alguma máquina."
+				"Dica: mantenha um canteiro de carvão sempre plantado, porque combustível some rápido quando as máquinas começam a rodar."
+			]
+			id: "17EDB922FCB1CD1A"
+			rewards: [
+				{
+					id: "662E9F25343248ED"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 16
+					id: "77E6B409ADB41502"
+					item: "mysticalagriculture:redstone_essence"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "430398140EB94A3E"
+					item: "mysticalagriculture:coal_essence"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "717198E4AD703B68"
+					item: "mysticalagriculture:coal_seeds"
+					type: "item"
+				}
+				{
+					id: "001AFB8CAE2E4C2A"
+					item: "mysticalagriculture:redstone_seeds"
+					type: "item"
+				}
+				{
+					id: "206DD8CD55D36B48"
+					item: "mysticalagriculture:lapis_lazuli_seeds"
+					type: "item"
+				}
+			]
+			title: "Sementes Básicas"
+			x: 8.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["17EDB922FCB1CD1A"]
+			description: [
+				"Ouro é o tier 3 dos recursos e aparece em muitos circuitos e máquinas intermediárias."
+				"Dica: use fertilizante místico quando precisar de essência rápido, sem esperar a planta crescer."
+			]
+			id: "1975CB9BF97A0188"
+			rewards: [
+				{
+					id: "25C06B99ACE9B816"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 8
+					id: "6C5EC49663CD7387"
+					item: "mysticalagriculture:tertium_essence"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "0D8EE70A1CCDF8A1"
+					item: "mysticalagriculture:prosperity_shard"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "09207AD77083E679"
+					item: "mysticalagriculture:gold_seeds"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "31F38A27FD5BA1A3"
+					item: "mysticalagriculture:gold_essence"
+					type: "item"
+				}
+			]
+			title: "Sementes de Ouro"
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1975CB9BF97A0188"]
+			description: [
+				"Diamante é o tier 4 e a base de muita ferramenta boa antes do supremium."
+				"Dica: uma fazenda de diamante bem cuidada rende bastante sem precisar de atenção todo dia."
+			]
+			id: "68F361E585A453FD"
+			rewards: [
+				{
+					id: "70284DF62B80418F"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 8
+					id: "0BF257F008C07E84"
+					item: "mysticalagriculture:imperium_essence"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1F78AD523F1635B3"
+					item: "mysticalagriculture:prosperity_shard"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "09481248CF8DE122"
+					item: "mysticalagriculture:diamond_seeds"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "2A0EF59765A778EB"
+					item: "mysticalagriculture:diamond_essence"
+					type: "item"
+				}
+			]
+			title: "Sementes de Diamante"
+			x: 12.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["68F361E585A453FD"]
+			description: [
+				"Esmeralda também é tier 4, e a essência dela segue o mesmo ritmo de evolução dos outros tiers."
+				"Dica: plante junto com o diamante e colha os dois de uma vez, pra economizar viagens."
+			]
+			id: "0D6A31C45D1E1B82"
+			rewards: [
+				{
+					id: "7BED34F62863CE71"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 8
+					id: "1FC73F4A5A81F737"
+					item: "mysticalagriculture:imperium_essence"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5D5AF7CAE44B5B95"
+					item: "mysticalagriculture:supremium_essence"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1DEF3FEA77D37406"
+					item: "mysticalagriculture:emerald_seeds"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "5174D489EC5E7330"
+					item: "mysticalagriculture:emerald_essence"
+					type: "item"
+				}
+			]
+			title: "Sementes de Esmeralda"
+			x: 14.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0D6A31C45D1E1B82"]
+			description: [
+				"Ósmio do Mekanism e quartzo certus do AE2 mostram que a fazenda também atende os outros mods de tecnologia."
+				"Dica: se você já tem as máquinas desses mods, aproveite o material que elas já produzem."
+			]
+			id: "40F14F5627362A10"
+			rewards: [
+				{
+					id: "7B29BA9CE3A8760C"
+					type: "xp"
+					xp: 275
+				}
+				{
+					count: 16
+					id: "59EA1850E3FD6EA7"
+					item: "mysticalagriculture:osmium_essence"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "0DAAB5523EA9425A"
+					item: "mysticalagriculture:certus_quartz_essence"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0382E9E5D9B24865"
+					item: "mysticalagriculture:osmium_seeds"
+					type: "item"
+				}
+				{
+					id: "14FE1CBF84C55833"
+					item: "mysticalagriculture:certus_quartz_seeds"
+					type: "item"
+				}
+			]
+			title: "Sementes de Mods"
+			x: 16.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"40F14F5627362A10"
+				"5E4901FEB382CDFB"
+			]
+			description: [
+				"Netherite entra aqui como o tier 5 do nether, e é o caminho pra ferramentas que aguentam tudo."
+				"Dica: colete a essência com calma, porque são só 16 e ela custa caro em tempo de fazenda."
+			]
+			id: "560CFC49312D6610"
+			rewards: [
+				{
+					id: "19F40FC7A980C0F5"
+					type: "xp"
+					xp: 300
+				}
+				{
+					count: 16
+					id: "7F8435E3EDEE9F72"
+					item: "mysticalagriculture:supremium_essence"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "203142C70017F29A"
+					item: "mysticalagriculture:nether_essence"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0F77725D0E635602"
+					item: "mysticalagriculture:netherite_seeds"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "20B9EE59499CC8AA"
+					item: "mysticalagriculture:netherite_essence"
+					type: "item"
+				}
+			]
+			title: "Sementes de Netherite"
+			x: 18.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["560CFC49312D6610"]
+			description: [
+				"O cristal mestre é o cristal de infusão que nunca quebra, então é a melhor aposta quando o altar já está rodando."
+				"Dica: deixe ele pra depois que os cristais comuns estiverem prontos, porque o mestre pede material de tier alto."
+			]
+			id: "336DE77A630F3C15"
+			rewards: [
+				{
+					id: "100DCBBDD99A7459"
+					type: "xp"
+					xp: 325
+				}
+				{
+					count: 2
+					id: "7D744144837A96F0"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:infusion_crystal"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "06DD24E31E7A6652"
+					item: "mysticalagriculture:netherite_essence"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "306290278C211CBD"
+				item: "mysticalagriculture:master_infusion_crystal"
+				type: "item"
+			}]
+			title: "Cristal Mestre"
+			x: 20.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["642422C2C5254C1A"]
+			description: [
+				"A adaga de soulium é a primeira forma de encher jarros de alma, e sem almas nenhuma semente de mob sai."
+				"Dica: leve sempre alguns jarros vazios extras antes de sair caçando."
+			]
+			id: "29A2EE4698B3EFEC"
+			rewards: [
+				{
+					id: "53FC3536AF160C26"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "2DA9537D1A4DD6CF"
+					item: "mysticalagriculture:soulium_dust"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1E8F03061ACD5C5D"
+					item: "mysticalagriculture:soul_dust"
+					type: "item"
+				}
+			]
+			subtitle: "&7Almas"
+			tasks: [
+				{
+					id: "684BFE28993035A2"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:soulium_dagger"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "392B8CF89C94879D"
+					item: "mysticalagriculture:soul_jar"
+					type: "item"
+				}
+			]
+			title: "Adaga de Soulium"
+			x: 8.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["29A2EE4698B3EFEC"]
+			description: [
+				"O extrator de almas tira a alma de itens de mobs, e é o que transforma jarro cheio em material de verdade."
+				"Dica: alimente o extrator com os itens de mob que já estão no baú antes de caçar de novo."
+			]
+			id: "0E549BC1F94C0756"
+			rewards: [
+				{
+					id: "064040FC6FDACFF2"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 8
+					id: "59B43C69794E7F96"
+					item: "mysticalagriculture:soulstone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "18FA98C71E66BCB5"
+					item: "mysticalagriculture:soul_glass"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "58AA6980D43F9D89"
+				item: "mysticalagriculture:soul_extractor"
+				type: "item"
+			}]
+			title: "Extrator de Almas"
+			x: 10.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0E549BC1F94C0756"]
+			description: [
+				"Soulium é a base de todas as sementes de mob, e sem ele você fica preso só nas sementes de recurso."
+				"Dica: faça os oito lingotes e guarde o resto pra fazer o bloco de soulium depois."
+			]
+			id: "7CE1EBFA6D4078DE"
+			rewards: [
+				{
+					id: "6F59ECBE31F2ACC4"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3EC53F9C605F10F9"
+					item: "mysticalagriculture:soulium_block"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "04F2AFFC5F145E67"
+					item: "mysticalagriculture:soulium_gemstone"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "28062A0943340345"
+					item: "mysticalagriculture:soulium_ingot"
+					type: "item"
+				}
+				{
+					id: "1E5E9C67E241E890"
+					item: "mysticalagriculture:soulium_seed_base"
+					type: "item"
+				}
+			]
+			title: "Soulium"
+			x: 12.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7CE1EBFA6D4078DE"]
+			description: [
+				"Zumbi, esqueleto, creeper e aranha dão drops sem você precisar ficar caçando mobs o tempo todo."
+				"Dica: separe um canteiro só pra mobs, pra não misturar com as sementes de recurso."
+			]
+			id: "592CB28C78AC4136"
+			rewards: [
+				{
+					id: "37282B9859F44A6D"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 16
+					id: "4B3D3D79DD3ACDE4"
+					item: "mysticalagriculture:soulium_essence"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "397D61B304DE457E"
+					item: "mysticalagriculture:soul_dust"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0AFE5EBE7FFF4AB6"
+					item: "mysticalagriculture:zombie_seeds"
+					type: "item"
+				}
+				{
+					id: "297C3D370D3A1CF1"
+					item: "mysticalagriculture:skeleton_seeds"
+					type: "item"
+				}
+				{
+					id: "0F854AC406B05B12"
+					item: "mysticalagriculture:creeper_seeds"
+					type: "item"
+				}
+				{
+					id: "520667D4CD93233F"
+					item: "mysticalagriculture:spider_seeds"
+					type: "item"
+				}
+			]
+			title: "Sementes de Mobs"
+			x: 14.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["592CB28C78AC4136"]
+			description: [
+				"Blaze, ghast, enderman e wither skeleton são os mobs mais perigosos do nether e do fim, e as sementes deles valem o trabalho."
+				"Dica: a essência de wither skeleton é uma das mais caras, então plante devagar e colha em lote."
+			]
+			id: "1B7A4B0D045183C6"
+			rewards: [
+				{
+					id: "4D8063387BEE5CA5"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 16
+					id: "5788177F927547C9"
+					item: "mysticalagriculture:blaze_essence"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3DE0662482E4CFE6"
+					item: "mysticalagriculture:ghast_essence"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "105437C8D7AB8B6C"
+					item: "mysticalagriculture:blaze_seeds"
+					type: "item"
+				}
+				{
+					id: "05056B060E11D6C2"
+					item: "mysticalagriculture:ghast_seeds"
+					type: "item"
+				}
+				{
+					id: "56E9A0649E4B446B"
+					item: "mysticalagriculture:enderman_seeds"
+					type: "item"
+				}
+				{
+					id: "50A09FCC14434604"
+					item: "mysticalagriculture:wither_skeleton_seeds"
+					type: "item"
+				}
+			]
+			title: "Mobs Difíceis"
+			x: 16.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"1B7A4B0D045183C6"
+				"18E5B2E5DE463A3D"
+			]
+			description: [
+				"Estrela do Nether é o drop mais raro do jogo, e plantar a semente dela é o caminho pra essência de estrela."
+				"Dica: não descarte nenhuma estrela que você conseguir, porque é matéria rara."
+			]
+			id: "1D906B091E3126E5"
+			rewards: [
+				{
+					id: "4B77EF4DEE45B490"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 16
+					id: "16EB2CB4016F86FC"
+					item: "mysticalagriculture:nether_star_essence"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "20075292954D89B6"
+					item: "mysticalagriculture:nether_essence"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4609F6EC04594D25"
+				item: "mysticalagriculture:nether_star_seeds"
+				type: "item"
+			}]
+			title: "Sementes de Estrela"
+			x: 18.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["53DCBA0B3ABC6B84"]
+			description: [
+				"Terra do mesmo tier da planta funciona como bônus: a colheita rende um pouco mais."
+				"Dica: use a terra do tier que você está cultivando, senão o bônus some."
+			]
+			id: "5948F5E9336572AA"
+			rewards: [
+				{
+					id: "1D1545FD797CCF57"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "53CA50E8C0934E77"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "03DF5470653A7591"
+					item: "mysticalagriculture:prosperity_shard"
+					type: "item"
+				}
+			]
+			subtitle: "&7Máquinas e Fazenda"
+			tasks: [
+				{
+					count: 8L
+					id: "7C3384CB6CCAE1FE"
+					item: "mysticalagriculture:inferium_farmland"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5741EF552FD8EF3B"
+					item: "mysticalagriculture:prudentium_farmland"
+					type: "item"
+				}
+			]
+			title: "Terras Encantadas"
+			x: 6.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5948F5E9336572AA"]
+			description: [
+				"Aceleradores de crescimento são o jeito mais barato de adiantar a colheita, e ficam embaixo da terra."
+				"Dica: coloque um embaixo de cada canteiro de tier, que o ganho aparece cedo."
+			]
+			id: "7D00DEDB74EF24C3"
+			rewards: [
+				{
+					id: "220C2ADB51EE5454"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 4
+					id: "3AAB6984ABDF9CB1"
+					item: "mysticalagriculture:inferium_gemstone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5E3D16ACC28587BB"
+					item: "mysticalagriculture:prosperity_nugget"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "717D72285E4C57B3"
+					item: "mysticalagriculture:inferium_growth_accelerator"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4647EB1A43B508D9"
+					item: "mysticalagriculture:prudentium_growth_accelerator"
+					type: "item"
+				}
+			]
+			title: "Aceleradores de Crescimento"
+			x: 8.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7D00DEDB74EF24C3"]
+			description: [
+				"O regador faz a planta crescer mais rápido, e o regador imperium é a versão que vale a troca quando a fazenda cresce."
+				"Dica: encha o regador antes de começar uma rodada grande de colheita."
+			]
+			id: "7744FFEF3B5FA7F2"
+			rewards: [
+				{
+					id: "7CE2237F634736C4"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 16
+					id: "402F6BCEB36E3AB0"
+					item: "mysticalagriculture:tertium_essence"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0BBC4A3A9678D934"
+					item: "mysticalagriculture:imperium_gemstone"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3F0114A41314337C"
+					item: "mysticalagriculture:watering_can"
+					type: "item"
+				}
+				{
+					id: "7B6A7B686DCFEC56"
+					item: "mysticalagriculture:imperium_watering_can"
+					type: "item"
+				}
+			]
+			title: "Regadores"
+			x: 10.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7744FFEF3B5FA7F2"]
+			description: [
+				"Fornalhas de essência derretem o material da colheita mais rápido que uma fornalha comum, e isso acelera a base toda."
+				"Dica: não fique preso no inferium por muito tempo; a fornalha de imperium faz diferença."
+			]
+			id: "3FAEC407398B3804"
+			rewards: [
+				{
+					id: "4CE2B49EF17F2F73"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 4
+					id: "7CD5E641D00CC467"
+					item: "mysticalagriculture:imperium_gemstone"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7237B99C1508B985"
+					item: "mysticalagriculture:tertium_essence"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7C6D3841D5DD1383"
+					item: "mysticalagriculture:inferium_furnace"
+					type: "item"
+				}
+				{
+					id: "55CE2E6B53CBE29D"
+					item: "mysticalagriculture:imperium_furnace"
+					type: "item"
+				}
+			]
+			title: "Fornalhas de Essência"
+			x: 12.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3FAEC407398B3804"]
+			description: [
+				"O reprocessador de sementes transforma sementes em essência, e é o que faz sobrar material de verdade."
+				"Dica: passe pelo reprocessador antes de descartar qualquer semente que você não usa."
+			]
+			id: "569BA46EC9DD4D1C"
+			rewards: [
+				{
+					id: "78EEF6378348109F"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 16
+					id: "6043CF468B3317C9"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2583B2A9492C0749"
+					item: "mysticalagriculture:prosperity_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5DC736FEB7367B89"
+					item: "mysticalagriculture:machine_frame"
+					type: "item"
+				}
+				{
+					id: "0429A824AF31C62D"
+					item: "mysticalagriculture:seed_reprocessor"
+					type: "item"
+				}
+			]
+			title: "Reprocessador de Sementes"
+			x: 14.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["569BA46EC9DD4D1C"]
+			description: [
+				"A colheitadeira colhe sozinha, e é a máquina que deixa a fazenda rodar enquanto você faz outras coisas."
+				"Dica: coloque ela num canteiro já plantado, porque ela só ajuda onde há colheita pra fazer."
+			]
+			id: "24D3A3818C8E012C"
+			rewards: [
+				{
+					id: "6F6BDE03D4D6A2AD"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 2
+					id: "176C47A6DDED2FEA"
+					item: "mysticalagriculture:machine_frame"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "0028E326CF6AC2D1"
+					item: "mysticalagriculture:tertium_essence"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3E8432ACD368A4FE"
+				item: "mysticalagriculture:harvester"
+				type: "item"
+			}]
+			title: "Colheitadeira"
+			x: 16.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["24D3A3818C8E012C"]
+			description: [
+				"Mystical Adaptations traz a fornalha mais rápida do mod, uma máquina de tier alto."
+				"Dica: deixe a fornalha de imperium rodando enquanto junta o resto, porque ela é o passo anterior."
+			]
+			id: "7DB313A3F55C8083"
+			rewards: [
+				{
+					id: "2549EFD59496F982"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 4
+					id: "7FD1900CC3BC27D6"
+					item: "mysticalagriculture:imperium_ingot"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "4D832D3DE2081B52"
+					item: "mysticalagriculture:supremium_essence"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1E0BD3E07AB46C66"
+				item: "mysticaladaptations:insanium_furnace"
+				type: "item"
+			}]
+			title: "Fornalha de Insanium"
+			x: 18.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7DB313A3F55C8083"]
+			description: [
+				"O fertilizante místico faz a planta crescer na hora e é o atalho quando você está com pressa."
+				"Dica: use nas plantas de tier alto, onde a espera é maior."
+			]
+			id: "22C83C9CF3C343A0"
+			rewards: [
+				{
+					id: "13182894C743F929"
+					type: "xp"
+					xp: 275
+				}
+				{
+					count: 16
+					id: "3A3ED42C4FA4C334"
+					item: "mysticalagriculture:fertilized_essence"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "32D33D1113C2FD42"
+					item: "mysticalagriculture:prosperity_shard"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "65879AC0040E65D4"
+				item: "mysticalagriculture:mystical_fertilizer"
+				type: "item"
+			}]
+			title: "Fertilizante Místico"
+			x: 20.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["50F684B53FFCFC51"]
+			description: [
+				"Vasos de essência guardam energia elemental, e eles são a chave pro despertar."
+				"Dica: faça os quatro de uma vez, pra não parar no meio do caminho até o altar."
+			]
+			id: "1C405C3EEE9BBD38"
+			rewards: [
+				{
+					id: "027C15412F9812F6"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "2F76574DC8BAB6BD"
+					item: "mysticalagriculture:awakened_draconium_essence"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4CE758E42AE9C146"
+					item: "mysticalagriculture:supremium_ingot"
+					type: "item"
+				}
+			]
+			subtitle: "&7Despertar e Insanium"
+			tasks: [{
+				count: 4L
+				id: "38B2FDF95E04B401"
+				item: "mysticalagriculture:essence_vessel"
+				type: "item"
+			}]
+			title: "Vasos de Essência"
+			x: 10.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"1C405C3EEE9BBD38"
+				"51C2B3081DEA689B"
+			]
+			description: [
+				"O altar do despertar é onde o supremium acorda e vira outra coisa."
+				"Dica: junte material extra de supremium antes de começar, porque o despertar consome bastante."
+			]
+			id: "1C8FAE90DA6D4934"
+			rewards: [
+				{
+					id: "4D8D07EE85D8B0FC"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 16
+					id: "16A26849760C2C42"
+					item: "mysticalagriculture:supremium_essence"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4959069AB68511AD"
+					item: "mysticalagriculture:awakened_supremium_essence"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4B2D7EF4879AA82B"
+					item: "mysticalagriculture:awakening_altar"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "0DD70B010860DDBE"
+					item: "mysticalagriculture:awakening_pedestal"
+					type: "item"
+				}
+			]
+			title: "Altar do Despertar"
+			x: 12.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1C8FAE90DA6D4934"]
+			description: [
+				"Supremium desperto é o tier máximo do mod base e a porta de entrada pro Insanium."
+				"Dica: guarde os lingotes despertos, porque a armadura desperta também depende deles."
+			]
+			id: "74510CCDF1055E45"
+			rewards: [
+				{
+					id: "463FC80EAF75B42E"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 16
+					id: "3D7FA2A10E4005F5"
+					item: "mysticalagriculture:awakened_supremium_essence"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "34C3989FB5EA88AA"
+					item: "mysticalagriculture:supremium_gemstone"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1F3F81D3B54EBF23"
+					item: "mysticalagriculture:awakened_supremium_ingot"
+					type: "item"
+				}
+				{
+					id: "4900DDECD8970BF4"
+					item: "mysticalagriculture:awakened_supremium_gemstone"
+					type: "item"
+				}
+			]
+			title: "Supremium Desperto"
+			x: 14.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["74510CCDF1055E45"]
+			description: [
+				"Insanium é o tier além do supremium e vem do addon Mystical Agradditions."
+				"Dica: sem as cruxes, a plantação de estrela e de ovo não sai, então siga pro próximo passo logo."
+			]
+			id: "1DBE329CBC8C280F"
+			rewards: [
+				{
+					id: "623726EA2D7476D7"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 8
+					id: "6B551BCE24B07A89"
+					item: "mysticalagradditions:insanium_coal"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6889396642A8D760"
+					item: "mysticalagriculture:awakened_supremium_gemstone"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 64L
+					id: "29DBF43FBE2FBF72"
+					item: "mysticalagradditions:insanium_essence"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2CD14A18AD3637E8"
+					item: "mysticalagradditions:insanium_ingot"
+					type: "item"
+				}
+			]
+			title: "&5Insanium"
+			x: 16.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1DBE329CBC8C280F"]
+			description: [
+				"As cruxes são o que deixa a plantação de estrela e de ovo de dragão acontecer."
+				"Dica: posicione a crux embaixo da plantação antes de plantar a semente."
+			]
+			id: "350A228A3181260C"
+			rewards: [
+				{
+					id: "48D30724E002B296"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 8
+					id: "4D5163E3A5C866EE"
+					item: "mysticalagradditions:dragon_scale"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7DCBB120C11A2EDA"
+					item: "mysticalagradditions:insanium_coal"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0DF7ABCBC5238856"
+					item: "mysticalagradditions:nether_star_crux"
+					type: "item"
+				}
+				{
+					id: "75134B5F64DA84FF"
+					item: "mysticalagradditions:dragon_egg_crux"
+					type: "item"
+				}
+			]
+			title: "Cruxes"
+			x: 18.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["350A228A3181260C"]
+			description: [
+				"Fragmentos raros são as colheitas das cruxes, e eles aparecem em quase toda receita de insanium."
+				"Dica: não gaste os fragmentos antes de montar a armadura de insanium."
+			]
+			id: "0556ADC9D78B3667"
+			rewards: [
+				{
+					id: "7AAACFE363279426"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 2
+					id: "057DCD0D7A56CF3E"
+					item: "mysticalagradditions:insanium_coal_block"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2EDA6CEAD15C5EA2"
+					item: "mysticalagriculture:awakened_supremium_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "01FC28CF4370CDE5"
+					item: "mysticalagradditions:nether_star_shard"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1DE2D59B3F7F9858"
+					item: "mysticalagradditions:dragon_egg_chunk"
+					type: "item"
+				}
+			]
+			title: "Fragmentos Raros"
+			x: 20.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0556ADC9D78B3667"]
+			description: [
+				"As ferramentas de insanium são a primeira leva que aguenta o mod inteiro com folga."
+				"Dica: o paxel faz o trabalho de duas ferramentas, então você ganha tempo de sobra."
+			]
+			id: "1D64BB49CAC98DE6"
+			rewards: [
+				{
+					id: "2FBF87A5C22B122E"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 9
+					id: "49C4FC1BC0A59BB7"
+					item: "mysticalagradditions:insanium_nugget"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1710075F99C679AF"
+					item: "mysticalagradditions:insanium_gemstone"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7F40923DBD28DC48"
+					item: "mysticaladaptations:insanium_sword"
+					type: "item"
+				}
+				{
+					id: "031F0360EFAD7DCE"
+					item: "mysticaladaptations:insanium_pickaxe"
+					type: "item"
+				}
+				{
+					id: "70048F5A862603BE"
+					item: "mysticaladaptations:insanium_paxel"
+					type: "item"
+				}
+			]
+			title: "Equipamento de Insanium"
+			x: 22.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0059F773D64E672E"]
+			description: [
+				"As primeiras ferramentas místicas são o ponto de partida, e ainda ajudam bastante no começo."
+				"Dica: use as de inferium pra coletar o que precisa e só depois troque pelas de supremium."
+			]
+			id: "2520E7E66D75ECD1"
+			rewards: [
+				{
+					id: "3A14A9C3C8F23E60"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "7DE1A84A2D763D9C"
+					item: "mysticalagriculture:supremium_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "33F3EF566B681E4D"
+					item: "mysticalagriculture:prudentium_gemstone"
+					type: "item"
+				}
+			]
+			subtitle: "&7Equipamento"
+			tasks: [
+				{
+					id: "3812CD6249E3683A"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:inferium_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5D23937C5DEAF770"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:inferium_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2422794F04689F23"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:inferium_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Ferramentas de Inferium"
+			x: 12.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2520E7E66D75ECD1"]
+			description: [
+				"As ferramentas de supremium são a base pra encaixar aumentos e melhorar o que você já usa."
+				"Dica: encaixe o aumento logo na primeira ferramenta, pra testar antes de gastar material nas outras."
+			]
+			id: "2FCFDFF9A6E45F49"
+			rewards: [
+				{
+					id: "3E10CCBCAC823A7F"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 2
+					id: "2FC1F3BE28B13B76"
+					item: "mysticalagriculture:supremium_upgrade"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4023DB24D69C11EC"
+					item: "mysticalagriculture:supremium_gemstone"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5C7391AE7B817918"
+					item: "mysticalagriculture:supremium_sword"
+					type: "item"
+				}
+				{
+					id: "334A3EA1B7A1CD3B"
+					item: "mysticalagriculture:supremium_pickaxe"
+					type: "item"
+				}
+				{
+					id: "5A8A41529305F1D9"
+					item: "mysticalagriculture:supremium_scythe"
+					type: "item"
+				}
+			]
+			title: "Ferramentas de Supremium"
+			x: 14.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2FCFDFF9A6E45F49"]
+			description: [
+				"A mesa de ajustes é o lugar onde os aumentos entram nas ferramentas e armaduras."
+				"Dica: faça um aumento sem atributo primeiro, pra ver o efeito antes de investir nos caros."
+			]
+			id: "1C467ED7465504C0"
+			rewards: [
+				{
+					id: "55512F0BA89A8946"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "183735B7D68C5EF5"
+					item: "mysticalagriculture:strength_i_augment"
+					type: "item"
+				}
+				{
+					id: "78E84A8AFF2EDFFF"
+					item: "mysticalagriculture:speed_i_augment"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "52FCA1862BFE93EF"
+					item: "mysticalagriculture:tinkering_table"
+					type: "item"
+				}
+				{
+					id: "5BC874D0D105E3A9"
+					item: "mysticalagriculture:unattuned_augment"
+					type: "item"
+				}
+			]
+			title: "Mesa de Ajustes"
+			x: 16.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1C467ED7465504C0"]
+			description: [
+				"Armadura de supremium completa é o primeiro conjunto que faz diferença de verdade nas lutas."
+				"Dica: faça o conjunto inteiro antes de trocar qualquer peça, senão o ganho fica pela metade."
+			]
+			id: "6BE9677CDE02D5FD"
+			rewards: [
+				{
+					id: "509B88955F41E81F"
+					type: "xp"
+					xp: 175
+				}
+				{
+					id: "707B356003952036"
+					item: "mysticalagriculture:awakened_supremium_upgrade"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "26137F484BDB6406"
+					item: "mysticalagriculture:awakened_supremium_gemstone"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0B00FFE28FC1D620"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:supremium_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7368EB810D23DD82"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:supremium_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1786962DFE7A9618"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:supremium_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "719137ACF8385B0A"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:supremium_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armadura de Supremium"
+			x: 18.5d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"6BE9677CDE02D5FD"
+				"74510CCDF1055E45"
+			]
+			description: [
+				"A armadura desperta é a melhor do mod base e marca o fim da fase de equipamento."
+				"Dica: monte as peças na ordem que você tiver material, porque cada uma já conta pro conjunto."
+			]
+			id: "6411D0947369D9F6"
+			rewards: [
+				{
+					id: "6F7F26F2153B24D6"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 8
+					id: "49BC884275E58CDE"
+					item: "mysticalagradditions:insanium_gemstone"
+					type: "item"
+				}
+				{
+					count: 9
+					id: "7C4FF534F3E5C48C"
+					item: "mysticalagradditions:insanium_nugget"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1B8057D94247F898"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:awakened_supremium_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "54BD9800C5BC5A75"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:awakened_supremium_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4449727F78A3A45C"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:awakened_supremium_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2E32D7482FDBDB94"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:awakened_supremium_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&5Armadura Desperta"
+			x: 20.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1DBE329CBC8C280F"]
+			description: [
+				"Mystical Adaptations traz ferramentas além do supremium, e elas usam o insanium como base."
+				"Dica: comece pela picareta, que é a que mais vai te fazer falta na mineração."
+			]
+			id: "5C51B5AF23C28D73"
+			rewards: [
+				{
+					id: "3F3EAA0CAD43C4F8"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "56D05991D7DD7E5B"
+					item: "mysticalagradditions:insanium_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5441F476DC6BF9BF"
+					item: "mysticalagradditions:insanium_coal_block"
+					type: "item"
+				}
+			]
+			subtitle: "&7Addon: Mystical Adaptations"
+			tasks: [
+				{
+					id: "70ADFB13F145A1E9"
+					item: "mysticaladaptations:insanium_pickaxe"
+					type: "item"
+				}
+				{
+					id: "57A44CCF083AB381"
+					item: "mysticaladaptations:insanium_axe"
+					type: "item"
+				}
+				{
+					id: "408586A187E159B2"
+					item: "mysticaladaptations:insanium_shovel"
+					type: "item"
+				}
+			]
+			title: "Ferramentas de Insanium"
+			x: 18.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5C51B5AF23C28D73"]
+			description: [
+				"O reprocessador de insanium é a máquina mais rápida do tier, e as tesouras acompanham o ritmo."
+				"Dica: coloque o reprocessador perto da fazenda de insanium, pra não carregar sementes pra longe."
+			]
+			id: "3DC2D23A87FBE714"
+			rewards: [
+				{
+					id: "7831E36C5E334202"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 8
+					id: "7AE2B51E22C7D8B2"
+					item: "mysticalagradditions:insanium_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "01559B0C71CCD5AA"
+					item: "mysticalagradditions:insanium_gemstone_block"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2E8307A9FB2C081D"
+					item: "mysticaladaptations:insanium_reprocessor"
+					type: "item"
+				}
+				{
+					id: "67571C76D24D526D"
+					item: "mysticaladaptations:insanium_shears"
+					type: "item"
+				}
+			]
+			title: "Reprocessador de Insanium"
+			x: 20.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3DC2D23A87FBE714"]
+			description: [
+				"A armadura de insanium é a que vem depois do supremium, então é o salto de proteção do mod."
+				"Dica: monte as peças uma de cada vez, guardando o material das restantes."
+			]
+			id: "236948CA48F45F0B"
+			rewards: [
+				{
+					id: "61188ADA8DD4FC94"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 2
+					id: "20B2FC1E61799C2C"
+					item: "mysticalagradditions:insanium_ingot_block"
+					type: "item"
+				}
+				{
+					count: 9
+					id: "5D3691EB68ED6ED5"
+					item: "mysticalagradditions:insanium_nugget"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4D807EDC8B957D9F"
+					item: {
+						Count: 1
+						id: "mysticaladaptations:insanium_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5306A8F8707725C4"
+					item: {
+						Count: 1
+						id: "mysticaladaptations:insanium_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "43439AFFFAEC8BA6"
+					item: {
+						Count: 1
+						id: "mysticaladaptations:insanium_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6826086A06964C04"
+					item: {
+						Count: 1
+						id: "mysticaladaptations:insanium_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armadura de Insanium"
+			x: 22.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["236948CA48F45F0B"]
+			description: [
+				"Foice, arco, cajado e regador de insanium fecham o arsenal do tier e preparam o objetivo final."
+				"Dica: o arco é ótimo pra mobs à distância, principalmente nas áreas mais perigosas."
+			]
+			id: "2A9A7CDC5E8A0069"
+			rewards: [
+				{
+					id: "4EBFCADB5D6F8F14"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 8
+					id: "1C2AC696A8E07856"
+					item: "mysticalagradditions:dragon_scale"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "2F1C17EE4B84E44C"
+					item: "mysticalagradditions:insanium_gemstone"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "148B1C7CAEECA4E3"
+					item: "mysticaladaptations:insanium_scythe"
+					type: "item"
+				}
+				{
+					id: "4019934BCA0D6FF2"
+					item: "mysticaladaptations:insanium_bow"
+					type: "item"
+				}
+				{
+					id: "1DED8BA80D5EF21D"
+					item: "mysticaladaptations:insanium_staff"
+					type: "item"
+				}
+				{
+					id: "32C2543950B71814"
+					item: "mysticaladaptations:insanium_watering_can"
+					type: "item"
+				}
+			]
+			title: "Arsenal de Insanium"
+			x: 24.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"79F151D1C4B73805"
+				"336DE77A630F3C15"
+				"1D906B091E3126E5"
+				"22C83C9CF3C343A0"
+				"1D64BB49CAC98DE6"
+				"6411D0947369D9F6"
+				"2A9A7CDC5E8A0069"
+			]
+			description: [
+				"Você chegou ao topo da fazenda: insanium, desperto e a armadura pronta pra qualquer fase."
+				"Escolha abaixo a recompensa que mais vai facilitar a sua próxima base."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "3F7357687C6099B5"
+			rewards: [
+				{
+					id: "412D93A4555528FB"
+					type: "xp_levels"
+					xp_levels: 80
+				}
+				{
+					id: "6BBAA4BEDAC66127"
+					table_id: 4704662850896687637L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 2.5d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					count: 16L
+					id: "082C0B885E933708"
+					item: "mysticalagradditions:insanium_ingot_block"
+					type: "item"
+				}
+				{
+					id: "010035E12E98DE29"
+					item: "mysticalagradditions:awakened_supremium_paxel"
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "71EF020F5E197A4B"
+					item: "mysticalagradditions:nether_star_shard"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "7C738F1F2CFBB171"
+					item: "mysticalagradditions:dragon_egg_chunk"
+					type: "item"
+				}
+				{
+					id: "3F32ABAC50928FF1"
+					item: "mysticalagriculture:awakened_supremium_watering_can"
+					type: "item"
+				}
+				{
+					id: "6A20B9393A66AE4C"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:awakened_supremium_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&2&lFazendeiro Supremo"
+			x: 27.5d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Plante seus recursos — até estrelas do Nether."]
+	title: "&2Mystical Agriculture"
+}

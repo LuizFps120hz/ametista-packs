@@ -1,0 +1,268 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "powah"
+	group: ""
+	icon: "powah:reactor_nitro"
+	id: "091F443D16F9D169"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["O &eEnergizing Orb&r carrega materiais com energia vinda das hastes ao redor."]
+			icon: "powah:energizing_orb"
+			id: "175946060BE3BDB3"
+			rewards: [{
+				count: 16
+				id: "2865BB2D0D777097"
+				item: "powah:dielectric_paste"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0458D84189D52930"
+					item: "powah:energizing_orb"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5A5EEA4174736B27"
+					item: "powah:energizing_rod_starter"
+					type: "item"
+				}
+			]
+			title: "Orbe Energizante"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7680DBFF4AB047F4"
+			rewards: [{
+				count: 8
+				id: "2D21C2913E15F9D6"
+				item: "powah:steel_energized"
+				type: "item"
+			}]
+			tasks: [{
+				count: 16L
+				id: "059420857C6BC166"
+				item: "powah:steel_energized"
+				type: "item"
+			}]
+			title: "Aço Energizado"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7680DBFF4AB047F4"]
+			id: "11823A55EC9A5536"
+			rewards: [{
+				id: "3D7A59AB6AF4A2D4"
+				item: "powah:energy_cell_basic"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "7A9FAEEFB1D675C9"
+					item: "powah:furnator_basic"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "28E9B4841922F98B"
+					item: "powah:solar_panel_basic"
+					type: "item"
+				}
+			]
+			title: "Primeiros Geradores"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"7680DBFF4AB047F4"
+				"5396D146F7576136"
+			]
+			id: "181A1C80D41146D6"
+			rewards: [{
+				id: "43BAEEBEE236E23F"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				count: 16L
+				id: "75E642B052A0BBBC"
+				item: "powah:crystal_blazing"
+				type: "item"
+			}]
+			title: "Cristal Ardente"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["181A1C80D41146D6"]
+			id: "2EDA49758A060F05"
+			rewards: [{
+				id: "393012380B0671A2"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [{
+				count: 16L
+				id: "463A7C58A4C5B50D"
+				item: "powah:crystal_niotic"
+				type: "item"
+			}]
+			title: "Cristal Niótico"
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2EDA49758A060F05"]
+			id: "220FA45860EE5734"
+			rewards: [{
+				id: "2C0973286BC789CF"
+				type: "xp"
+				xp: 500
+			}]
+			tasks: [{
+				count: 16L
+				id: "3797089B41C06FF8"
+				item: "powah:crystal_spirited"
+				type: "item"
+			}]
+			title: "Cristal Espiritual"
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["18E5B2E5DE463A3D"]
+			description: ["Precisa de uma &5Estrela do Nether&r."]
+			id: "70004F753B4F93EC"
+			rewards: [{
+				id: "2D69F2C52E4E6631"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				count: 16L
+				id: "755E816EB098900D"
+				item: "powah:crystal_nitro"
+				type: "item"
+			}]
+			title: "Cristal Nitro"
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"11823A55EC9A5536"
+				"2EDA49758A060F05"
+			]
+			description: ["O reator do Powah queima Uraninite. Multibloco 3x4x3."]
+			id: "114BE01008F1F4F4"
+			rewards: [{
+				id: "6A6141B5057ED2FE"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					count: 36L
+					id: "69F515426A572197"
+					item: "powah:reactor_basic"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "105FBDE1ABEDDF9F"
+					item: "powah:uraninite"
+					type: "item"
+				}
+			]
+			title: "Reator"
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["114BE01008F1F4F4"]
+			id: "207F23951E196AE6"
+			rewards: [{
+				id: "6723F31E017B1480"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					id: "2F56A6ABD3072133"
+					item: "powah:ender_cell_spirited"
+					type: "item"
+				}
+				{
+					id: "23760EB801BD6600"
+					item: "powah:player_transmitter_spirited"
+					type: "item"
+				}
+			]
+			title: "Rede Ender"
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["207F23951E196AE6"]
+			description: [
+				"&eOBJETIVO FINAL POWAH&r"
+				"Um reator Nitro completo (36 blocos), 4 células nitro, 8 painéis nitro, transmissor nitro e 16 blocos de cristal nitro."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "7D71887EA1DB2BC9"
+			rewards: [{
+				id: "63FE7367475F10F0"
+				type: "xp_levels"
+				xp_levels: 80
+			}]
+			shape: "octagon"
+			size: 2.0d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					count: 36L
+					id: "4233120F1F68FD36"
+					item: "powah:reactor_nitro"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1C3F6E8032CAEC56"
+					item: "powah:energy_cell_nitro"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "3C1A5BA665709006"
+					item: "powah:solar_panel_nitro"
+					type: "item"
+				}
+				{
+					id: "5C4ABC355F77BA87"
+					item: "powah:player_transmitter_nitro"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "1838C4451804229B"
+					item: "powah:nitro_crystal_block"
+					type: "item"
+				}
+			]
+			title: "&e&lPotência Nitro"
+			x: 13.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Energia em escala absurda."]
+	title: "&ePowah"
+}

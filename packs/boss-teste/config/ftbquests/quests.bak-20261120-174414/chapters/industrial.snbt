@@ -1,0 +1,1011 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "industrial"
+	group: "7CB65E0817012991"
+	icon: "industrialforegoing:machine_frame_supreme"
+	id: "64704FEDC5681277"
+	order_index: 3
+	quest_links: [{
+		id: "04FECBF8C8FE8830"
+		linked_quest: "471EFB23B852DB61"
+		shape: "rsquare"
+		x: -3.0d
+		y: 0.0d
+	}]
+	quests: [
+		{
+			dependencies: ["471EFB23B852DB61"]
+			description: [
+				"Extratores de fluido tiram &clátex&r de árvores; a unidade de processamento transforma em borracha seca."
+				"Asse a borracha para obter &cplástico&r — o material base do mod."
+			]
+			id: "584A67CF474A48EE"
+			rewards: [{
+				count: 16
+				id: "20333299331CBBFF"
+				item: "industrialforegoing:plastic"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "6B9A79F4AEB0042A"
+					item: "industrialforegoing:latex_processing_unit"
+					type: "item"
+				}
+				{
+					id: "3044F859EBC374BA"
+					item: "industrialforegoing:fluid_extractor"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "485E83C95244DA0C"
+					item: "industrialforegoing:plastic"
+					type: "item"
+				}
+			]
+			title: "Látex e Plástico"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["584A67CF474A48EE"]
+			description: ["A primeira moldura de máquina."]
+			id: "422DF1E84235E4C2"
+			rewards: [{
+				id: "72D08F72F84DAD61"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Molduras e Energia"
+			tasks: [{
+				id: "616CEFE0442441E4"
+				item: "industrialforegoing:machine_frame_pity"
+				type: "item"
+			}]
+			title: "Moldura Pity"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["422DF1E84235E4C2"]
+			description: ["Queima combustível. Lamentável, mas funciona."]
+			id: "26A98FA7512319EB"
+			rewards: [{
+				id: "55A7FB572A199E8C"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				id: "71043F87860DF127"
+				item: "industrialforegoing:pitiful_generator"
+				type: "item"
+			}]
+			title: "Gerador Lamentável"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["26A98FA7512319EB"]
+			description: ["Tier 2."]
+			id: "133F5369F5DC2BD5"
+			rewards: [{
+				id: "6BB2FF4E0430E2DA"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "129FFD4E8CBF2AD7"
+				item: "industrialforegoing:machine_frame_simple"
+				type: "item"
+			}]
+			title: "Moldura Simples"
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["133F5369F5DC2BD5"]
+			description: ["Plantas → biocombustível → energia."]
+			id: "6D0C4FC1F76330E2"
+			rewards: [{
+				id: "2398E214F1094346"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					id: "5FBCAB7390CDB47C"
+					item: "industrialforegoing:bioreactor"
+					type: "item"
+				}
+				{
+					id: "01746BB3B99E0720"
+					item: "industrialforegoing:biofuel_generator"
+					type: "item"
+				}
+			]
+			title: "Bioreator e Biocombustível"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6D0C4FC1F76330E2"]
+			description: ["Tier 3."]
+			id: "7011D500BE7D81E0"
+			rewards: [{
+				id: "17C9185B98722D64"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "4C4715CAA0183AB7"
+				item: "industrialforegoing:machine_frame_advanced"
+				type: "item"
+			}]
+			title: "Moldura Avançada"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7011D500BE7D81E0"]
+			description: ["Componentes das máquinas de tier alto."]
+			id: "1B89C733C90AB364"
+			rewards: [{
+				id: "2B74BC51F140BA6E"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					id: "41898F7CCA5B9AB0"
+					item: "industrialforegoing:iron_gear"
+					type: "item"
+				}
+				{
+					id: "16ECF6FBFAA7CEFC"
+					item: "industrialforegoing:gold_gear"
+					type: "item"
+				}
+				{
+					id: "6B36FBF7A173DE98"
+					item: "industrialforegoing:diamond_gear"
+					type: "item"
+				}
+			]
+			title: "Engrenagens"
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1B89C733C90AB364"]
+			description: ["Tier 4."]
+			id: "183246DC537B8906"
+			rewards: [{
+				id: "3EBE08B65750975C"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "330B216BB8227E0E"
+				item: "industrialforegoing:machine_frame_supreme"
+				type: "item"
+			}]
+			title: "Moldura Suprema"
+			x: 14.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["183246DC537B8906"]
+			description: ["Cada um gera energia de um jeito diferente."]
+			id: "26A87CA273DE5278"
+			rewards: [{
+				id: "146249A08BBE8F1A"
+				type: "xp"
+				xp: 275
+			}]
+			tasks: [
+				{
+					id: "153CD6103720D9EE"
+					item: "industrialforegoing:mycelial_furnace"
+					type: "item"
+				}
+				{
+					id: "1DD3FEDE495C99C3"
+					item: "industrialforegoing:mycelial_slimey"
+					type: "item"
+				}
+				{
+					id: "0186249C9A26D640"
+					item: "industrialforegoing:mycelial_culinary"
+					type: "item"
+				}
+			]
+			title: "Geradores Miceliais"
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["584A67CF474A48EE"]
+			description: ["Fazenda 100% automática."]
+			id: "4B4848D582AA5FBF"
+			rewards: [{
+				id: "1565E474309E54FD"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Agricultura"
+			tasks: [
+				{
+					id: "569F40DE1797B1AE"
+					item: "industrialforegoing:plant_sower"
+					type: "item"
+				}
+				{
+					id: "1062059175C3CB66"
+					item: "industrialforegoing:plant_gatherer"
+					type: "item"
+				}
+			]
+			title: "Plantador e Colhedor"
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4B4848D582AA5FBF"]
+			description: ["Acelera o crescimento."]
+			id: "4E642573601FF44F"
+			rewards: [{
+				id: "1A9A357D960162B1"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [
+				{
+					id: "11B61ACD413F9C4A"
+					item: "industrialforegoing:plant_fertilizer"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "27FC3FD21A0A0F59"
+					item: "industrialforegoing:fertilizer"
+					type: "item"
+				}
+			]
+			title: "Fertilizante"
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4E642573601FF44F"]
+			description: ["Cresce plantas sem terra."]
+			id: "77D9F262C4C2FF0E"
+			rewards: [{
+				id: "15CC3D87EE40B388"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				count: 4L
+				id: "581BAC5BAA81FBC3"
+				item: "industrialforegoing:hydroponic_bed"
+				type: "item"
+			}]
+			title: "Cama Hidropônica"
+			x: 6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["77D9F262C4C2FF0E"]
+			description: ["Alimenta, ordenha, tosquia e separa filhotes."]
+			id: "496EBB6CEC1B675F"
+			rewards: [{
+				id: "37522CF874699343"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					id: "717355C3E84C6464"
+					item: "industrialforegoing:animal_feeder"
+					type: "item"
+				}
+				{
+					id: "4526C2F753F0AA30"
+					item: "industrialforegoing:animal_rancher"
+					type: "item"
+				}
+				{
+					id: "3E54CFB417D7FE1B"
+					item: "industrialforegoing:animal_baby_separator"
+					type: "item"
+				}
+			]
+			title: "Rancheiro"
+			x: 8.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["496EBB6CEC1B675F"]
+			description: ["Simula colheitas sem plantar de verdade."]
+			id: "40C3107BBBEA1ED6"
+			rewards: [{
+				id: "26A025FEE5DC9D79"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "4F5202A0A5726E5D"
+					item: "industrialforegoing:simulated_hydroponic_bed"
+					type: "item"
+				}
+				{
+					id: "6C9517DE7D7AB90B"
+					item: "industrialforegoing:hydroponic_simulation_processor"
+					type: "item"
+				}
+			]
+			title: "Hidroponia Simulada"
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["40C3107BBBEA1ED6"]
+			description: ["Esterco de animais vira fertilizante."]
+			id: "04142C8EBED0AA52"
+			rewards: [{
+				id: "741187F279AEE8FA"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					id: "7BB42FBA53A9431F"
+					item: "industrialforegoing:sewer"
+					type: "item"
+				}
+				{
+					id: "5BEEDACA4CA1A135"
+					item: "industrialforegoing:sewage_composter"
+					type: "item"
+				}
+			]
+			title: "Esgoto e Composto"
+			x: 12.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["04142C8EBED0AA52"]
+			description: ["Pesca sozinho."]
+			id: "6BFBDBB04C76E261"
+			rewards: [{
+				id: "33DFC3B5AF875CF3"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [{
+				id: "4C34FC0DAC7591D4"
+				item: "industrialforegoing:marine_fisher"
+				type: "item"
+			}]
+			title: "Pescador Marinho"
+			x: 14.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7011D500BE7D81E0"]
+			description: ["Capture mobs num item."]
+			id: "378AAD6623B53645"
+			rewards: [{
+				id: "610FF3BF7C580038"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Mobs"
+			tasks: [{
+				id: "1AF61903ED465724"
+				item: "industrialforegoing:mob_imprisonment_tool"
+				type: "item"
+			}]
+			title: "Prisão de Mobs"
+			x: 12.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["378AAD6623B53645"]
+			description: ["Mata mobs e coleta XP líquido."]
+			id: "71EAC790D40C79B9"
+			rewards: [{
+				id: "746B3FAB12DEC0BF"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				id: "175205E3C69B312E"
+				item: "industrialforegoing:mob_crusher"
+				type: "item"
+			}]
+			title: "Triturador de Mobs"
+			x: 14.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["71EAC790D40C79B9"]
+			description: ["Clona o mob preso usando essência."]
+			id: "18EB970AC4381638"
+			rewards: [{
+				id: "7D89318D9EAD5567"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "5B422B5DCE6FBDD5"
+				item: "industrialforegoing:mob_duplicator"
+				type: "item"
+			}]
+			title: "Duplicador de Mobs"
+			x: 16.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["18EB970AC4381638"]
+			description: ["Mobs → carne e slime rosa."]
+			id: "6ACFBD84DB8C351A"
+			rewards: [{
+				id: "39E977FA85BBA085"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [{
+				id: "14483CA22A10C373"
+				item: "industrialforegoing:mob_slaughter_factory"
+				type: "item"
+			}]
+			title: "Fábrica de Abate"
+			x: 18.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6ACFBD84DB8C351A"]
+			description: ["Material de máquinas tier 3."]
+			id: "5B805E886D7DE13C"
+			rewards: [{
+				id: "3D9DADD9D491B2AB"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "45937339BB8D0D82"
+					item: "industrialforegoing:pink_slime_ingot"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "498A991912AA63E8"
+					item: "industrialforegoing:pink_slime"
+					type: "item"
+				}
+			]
+			title: "Slime Rosa"
+			x: 20.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5B805E886D7DE13C"]
+			description: ["Congela mobs no lugar."]
+			id: "36E48FDFE4392D44"
+			rewards: [{
+				id: "53BD50BF5AE4CAFB"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [{
+				id: "0B6DC0FA31F2D037"
+				item: "industrialforegoing:stasis_chamber"
+				type: "item"
+			}]
+			title: "Câmara de Estase"
+			x: 22.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"36E48FDFE4392D44"
+				"18E5B2E5DE463A3D"
+			]
+			description: ["Constrói Withers sozinho. Cuidado."]
+			id: "1B6C6BDC14DCD4AF"
+			rewards: [{
+				id: "7C3E6420C8E2FCBA"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [{
+				id: "2650DB96791C44E1"
+				item: "industrialforegoing:wither_builder"
+				type: "item"
+			}]
+			title: "Construtor de Wither"
+			x: 24.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["133F5369F5DC2BD5"]
+			description: ["Receitas com fluidos. Essencial para tiers altos."]
+			id: "6B8B11BD1A4C789A"
+			rewards: [{
+				id: "069597B55DC2C462"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Recursos"
+			tasks: [{
+				id: "6E949ADC5537EF3E"
+				item: "industrialforegoing:dissolution_chamber"
+				type: "item"
+			}]
+			title: "Câmara de Dissolução"
+			x: 8.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6B8B11BD1A4C789A"]
+			description: ["A perfuratriz que minera minério do nada."]
+			id: "51FBB69E69E0CBAB"
+			rewards: [{
+				id: "2BD5FEE92EBA5E34"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				id: "0A0872038F85213E"
+				item: "industrialforegoing:ore_laser_base"
+				type: "item"
+			}]
+			title: "Base de Laser"
+			x: 10.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["51FBB69E69E0CBAB"]
+			description: ["Coloque ao redor da base, apontando para ela."]
+			id: "39C210DD687D94FD"
+			rewards: [{
+				id: "30ECEA76514CEBC8"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				count: 4L
+				id: "329C2CEF881DCFB5"
+				item: "industrialforegoing:laser_drill"
+				type: "item"
+			}]
+			title: "Perfuratrizes"
+			x: 12.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["39C210DD687D94FD"]
+			description: ["Extrai fluidos (como óleo) do subsolo."]
+			id: "09B013A21500E923"
+			rewards: [{
+				id: "1D3EE7337E1C658D"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [{
+				id: "3A59588BEE9BD11C"
+				item: "industrialforegoing:fluid_laser_base"
+				type: "item"
+			}]
+			title: "Laser de Fluidos"
+			x: 14.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["09B013A21500E923"]
+			description: ["Pedra, cascalho, areia... infinitos."]
+			id: "6BBE5C6CD2B2E8AF"
+			rewards: [{
+				id: "1A8DDB1A02687869"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "63C673220CE3761D"
+				item: "industrialforegoing:material_stonework_factory"
+				type: "item"
+			}]
+			title: "Fábrica de Pedra"
+			x: 16.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6BBE5C6CD2B2E8AF"]
+			description: ["A linha de minério carnoso — triplica minérios."]
+			id: "0326E6C30B55F7DC"
+			rewards: [{
+				id: "76E0B2BBB7EAC781"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					id: "164D075F615F503E"
+					item: "industrialforegoing:washing_factory"
+					type: "item"
+				}
+				{
+					id: "33CE3FFC0E451950"
+					item: "industrialforegoing:fermentation_station"
+					type: "item"
+				}
+				{
+					id: "275FB9FC2A27C4B9"
+					item: "industrialforegoing:fluid_sieving_machine"
+					type: "item"
+				}
+			]
+			title: "Fábrica de Lavagem"
+			x: 18.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["0326E6C30B55F7DC"]
+			description: ["Funde e gera XP líquido."]
+			id: "3D8CF3065A89A023"
+			rewards: [{
+				id: "7896E31AD3947F14"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [{
+				id: "2E4EDBA23ED48476"
+				item: "industrialforegoing:resourceful_furnace"
+				type: "item"
+			}]
+			title: "Forno Engenhoso"
+			x: 20.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6B8B11BD1A4C789A"]
+			description: ["Retira encantamentos dos itens."]
+			id: "6C4F41D30351A92F"
+			rewards: [{
+				id: "395E5F89F53F9F02"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Encantamento e Armazenamento"
+			tasks: [{
+				id: "4A761E531D249566"
+				item: "industrialforegoing:enchantment_extractor"
+				type: "item"
+			}]
+			title: "Extrator de Encantamentos"
+			x: 10.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6C4F41D30351A92F"]
+			description: ["Encante com XP líquido."]
+			id: "5810E4CB812F1AC6"
+			rewards: [{
+				id: "447509ECC1519DF1"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [
+				{
+					id: "4A38C673037AD861"
+					item: "industrialforegoing:enchantment_applicator"
+					type: "item"
+				}
+				{
+					id: "2BD532DFA3AB1330"
+					item: "industrialforegoing:enchantment_factory"
+					type: "item"
+				}
+				{
+					id: "5DF80C277A1AA95D"
+					item: "industrialforegoing:enchantment_sorter"
+					type: "item"
+				}
+			]
+			title: "Aplicador e Fábrica"
+			x: 12.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5810E4CB812F1AC6"]
+			description: ["Guarda MUITO de um só item."]
+			id: "3752798BAF7938F1"
+			rewards: [{
+				id: "51929ED8D1359C43"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "1D48258DD00DD785"
+				item: "industrialforegoing:simple_black_hole_unit"
+				type: "item"
+			}]
+			title: "Unidade de Buraco Negro"
+			x: 14.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3752798BAF7938F1"]
+			description: ["O mesmo, para fluidos."]
+			id: "6A5092F84705B42A"
+			rewards: [{
+				id: "1F13BD8010FE134D"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [{
+				id: "5374F9D872EAF48C"
+				item: "industrialforegoing:simple_black_hole_tank"
+				type: "item"
+			}]
+			title: "Tanque de Buraco Negro"
+			x: 16.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6A5092F84705B42A"]
+			description: ["Tier 3."]
+			id: "7F2772879244EB33"
+			rewards: [{
+				id: "7DB8C54147B765E1"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "560B1D328CEB1402"
+					item: "industrialforegoing:advanced_black_hole_unit"
+					type: "item"
+				}
+				{
+					id: "0FED44F365D4665A"
+					item: "industrialforegoing:advanced_black_hole_tank"
+					type: "item"
+				}
+			]
+			title: "Buracos Negros Avançados"
+			x: 18.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7F2772879244EB33"]
+			description: ["Acessa várias unidades de uma vez."]
+			id: "6AC128844462670A"
+			rewards: [{
+				id: "51AEECF263C53679"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [{
+				id: "6CE12A16C91DC983"
+				item: "industrialforegoing:black_hole_controller"
+				type: "item"
+			}]
+			title: "Controlador de Buraco Negro"
+			x: 20.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"6AC128844462670A"
+				"183246DC537B8906"
+			]
+			description: ["Tier 4."]
+			id: "3C1B12F1FC0A2C31"
+			rewards: [{
+				id: "79AE4EAB0FBC6121"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [
+				{
+					id: "13BBDDACC91811A7"
+					item: "industrialforegoing:supreme_black_hole_unit"
+					type: "item"
+				}
+				{
+					id: "12EA5F5DD31A62D7"
+					item: "industrialforegoing:supreme_black_hole_tank"
+					type: "item"
+				}
+			]
+			title: "Buraco Negro Supremo"
+			x: 22.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["183246DC537B8906"]
+			description: ["Carrega as ferramentas Infinity."]
+			id: "3DC240C1D206CF5E"
+			rewards: [{
+				id: "330A22BEDF7750D9"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Infinity"
+			tasks: [{
+				id: "72387A0864102301"
+				item: "industrialforegoing:infinity_charger"
+				type: "item"
+			}]
+			title: "Carregador Infinity"
+			x: 16.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3DC240C1D206CF5E"]
+			description: ["Minera áreas enormes — sobe de tier com energia."]
+			id: "32B670F5CD762D9E"
+			rewards: [{
+				id: "60B77E3CEDF5BAB1"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				id: "09170AD9F07B77C7"
+				item: "industrialforegoing:infinity_drill"
+				type: "item"
+			}]
+			title: "Broca Infinity"
+			x: 18.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["32B670F5CD762D9E"]
+			description: ["Derruba árvores inteiras."]
+			id: "254C535F11B8332E"
+			rewards: [{
+				id: "589BB0B8C0D83C51"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "485D24A602C66D12"
+				item: "industrialforegoing:infinity_saw"
+				type: "item"
+			}]
+			title: "Serra Infinity"
+			x: 20.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["254C535F11B8332E"]
+			description: ["Uma arma que fica mais forte com o uso."]
+			id: "7345AB522C4D21A8"
+			rewards: [{
+				id: "7B6A091B3C563AF1"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [{
+				id: "0C3F619361B8F0B6"
+				item: "industrialforegoing:infinity_hammer"
+				type: "item"
+			}]
+			title: "Martelo Infinity"
+			x: 22.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7345AB522C4D21A8"]
+			description: ["Um tridente energizado."]
+			id: "12DEFAF8B7D73371"
+			rewards: [{
+				id: "3407B44A4A141F90"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "601E27C64F24BC65"
+				item: "industrialforegoing:infinity_trident"
+				type: "item"
+			}]
+			title: "Tridente Infinity"
+			x: 24.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["12DEFAF8B7D73371"]
+			description: ["Uma mochila com espaço absurdo."]
+			id: "309C2231E34B48A7"
+			rewards: [{
+				id: "5CC8F74F17D5939D"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [{
+				id: "3D4AB88F52E625E5"
+				item: "industrialforegoing:infinity_backpack"
+				type: "item"
+			}]
+			title: "Mochila Infinity"
+			x: 26.5d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"26A87CA273DE5278"
+				"6BFBDBB04C76E261"
+				"1B6C6BDC14DCD4AF"
+				"3D8CF3065A89A023"
+				"3C1B12F1FC0A2C31"
+				"309C2231E34B48A7"
+			]
+			description: [
+				"&cOBJETIVO FINAL INDUSTRIAL FOREGOING&r"
+				"Todas as ferramentas Infinity — inclusive o Lançador e a &4Nuke&r."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "65A8F7A161CF4ACB"
+			rewards: [{
+				id: "1E1CF62F3C35A9D4"
+				type: "xp_levels"
+				xp_levels: 80
+			}]
+			shape: "octagon"
+			size: 2.5d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					id: "7B373DDF56F8ECDB"
+					item: "industrialforegoing:infinity_drill"
+					type: "item"
+				}
+				{
+					id: "626CCF92BF1D795F"
+					item: "industrialforegoing:infinity_saw"
+					type: "item"
+				}
+				{
+					id: "16ABE9AB49B62D3A"
+					item: "industrialforegoing:infinity_hammer"
+					type: "item"
+				}
+				{
+					id: "0A5D4EF4ABC9836C"
+					item: "industrialforegoing:infinity_trident"
+					type: "item"
+				}
+				{
+					id: "0E137EA803A6181C"
+					item: "industrialforegoing:infinity_backpack"
+					type: "item"
+				}
+				{
+					id: "3A279866A295C845"
+					item: "industrialforegoing:infinity_launcher"
+					type: "item"
+				}
+				{
+					id: "7EE0BC1405264901"
+					item: "industrialforegoing:infinity_nuke"
+					type: "item"
+				}
+			]
+			title: "&c&lPoder Infinito"
+			x: 29.5d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Plástico, fazendas automáticas e ferramentas Infinity."]
+	title: "&cIndustrial Foregoing"
+}

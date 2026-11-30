@@ -1,0 +1,303 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "industrial"
+	group: ""
+	icon: "industrialforegoing:machine_frame_supreme"
+	id: "64704FEDC5681277"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Extraia látex de árvores e transforme em &cplástico&r."]
+			icon: "industrialforegoing:plastic"
+			id: "584A67CF474A48EE"
+			rewards: [{
+				count: 16
+				id: "20333299331CBBFF"
+				item: "industrialforegoing:plastic"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0E887EC4A72CA74F"
+					item: "industrialforegoing:latex_processing_unit"
+					type: "item"
+				}
+				{
+					id: "3044F859EBC374BA"
+					item: "industrialforegoing:fluid_extractor"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "485E83C95244DA0C"
+					item: "industrialforegoing:plastic"
+					type: "item"
+				}
+			]
+			title: "Látex e Plástico"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["584A67CF474A48EE"]
+			id: "5F29E5C8F5C8ABD7"
+			rewards: [{
+				id: "72D08F72F84DAD61"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "616CEFE0442441E4"
+				item: "industrialforegoing:machine_frame_pity"
+				type: "item"
+			}]
+			title: "Moldura Pity"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "133F5369F5DC2BD5"
+			rewards: [{
+				id: "575BB29BF5BF41F7"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "129FFD4E8CBF2AD7"
+				item: "industrialforegoing:machine_frame_simple"
+				type: "item"
+			}]
+			title: "Moldura Simples"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["133F5369F5DC2BD5"]
+			id: "6166CAB5E6C9871C"
+			rewards: [{
+				count: 16
+				id: "3D9DADD9D491B2AB"
+				item: "industrialforegoing:pink_slime"
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "45937339BB8D0D82"
+				item: "industrialforegoing:pink_slime_ingot"
+				type: "item"
+			}]
+			title: "Slime Rosa"
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["133F5369F5DC2BD5"]
+			id: "7011D500BE7D81E0"
+			rewards: [{
+				id: "17C9185B98722D64"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "4C4715CAA0183AB7"
+				item: "industrialforegoing:machine_frame_advanced"
+				type: "item"
+			}]
+			title: "Moldura Avançada"
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7011D500BE7D81E0"]
+			id: "1BE67603BC2868B7"
+			rewards: [{
+				id: "3DD73098AB2550EF"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					id: "2A70DD4676010082"
+					item: "industrialforegoing:mob_crusher"
+					type: "item"
+				}
+				{
+					id: "6B89D1652C05E780"
+					item: "industrialforegoing:mob_duplicator"
+					type: "item"
+				}
+				{
+					id: "2FA942D2DD9D9FD4"
+					item: "industrialforegoing:mob_imprisonment_tool"
+					type: "item"
+				}
+			]
+			title: "Fazenda de Mobs"
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7011D500BE7D81E0"]
+			id: "1B76C5A76DDD7908"
+			rewards: [{
+				id: "77FDE5455EAAD2DD"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					id: "7C5B9B6CBFE0FCCD"
+					item: "industrialforegoing:ore_laser_base"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "266C6BB8CD9F5060"
+					item: "industrialforegoing:laser_drill"
+					type: "item"
+				}
+			]
+			title: "Perfuratriz Laser"
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"1B76C5A76DDD7908"
+				"1BE67603BC2868B7"
+			]
+			id: "69FB7F70B40FE124"
+			rewards: [{
+				id: "3EBE08B65750975C"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "33E8A99A35E13452"
+				item: "industrialforegoing:machine_frame_supreme"
+				type: "item"
+			}]
+			title: "Moldura Suprema"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			id: "6CE1CFF370DDE958"
+			rewards: [{
+				id: "08F008DDBCDFA77F"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [
+				{
+					id: "693E83E03777B159"
+					item: "industrialforegoing:supreme_black_hole_unit"
+					type: "item"
+				}
+				{
+					id: "431DEC3A21B12C99"
+					item: "industrialforegoing:supreme_black_hole_tank"
+					type: "item"
+				}
+			]
+			title: "Buraco Negro"
+			x: 12.0d
+			y: -1.0d
+		}
+		{
+			id: "6DEB575F58FA113C"
+			rewards: [{
+				id: "0741391F5713348A"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [
+				{
+					id: "05B7A234922883F3"
+					item: "industrialforegoing:infinity_charger"
+					type: "item"
+				}
+				{
+					id: "1AF0D9C1F129A0C3"
+					item: "industrialforegoing:infinity_drill"
+					type: "item"
+				}
+				{
+					id: "625BEF68FD76015C"
+					item: "industrialforegoing:infinity_saw"
+					type: "item"
+				}
+			]
+			title: "Ferramentas Infinity"
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"6DEB575F58FA113C"
+				"6CE1CFF370DDE958"
+			]
+			description: [
+				"&cOBJETIVO FINAL INDUSTRIAL FOREGOING&r"
+				"Todas as ferramentas Infinity — inclusive a &4Nuke&r."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "65A8F7A161CF4ACB"
+			rewards: [{
+				id: "1E1CF62F3C35A9D4"
+				type: "xp_levels"
+				xp_levels: 80
+			}]
+			shape: "octagon"
+			size: 2.0d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					id: "0F26CFB11393A04E"
+					item: "industrialforegoing:infinity_drill"
+					type: "item"
+				}
+				{
+					id: "626CCF92BF1D795F"
+					item: "industrialforegoing:infinity_saw"
+					type: "item"
+				}
+				{
+					id: "4BED74B78A3A2A9A"
+					item: "industrialforegoing:infinity_hammer"
+					type: "item"
+				}
+				{
+					id: "0A5D4EF4ABC9836C"
+					item: "industrialforegoing:infinity_trident"
+					type: "item"
+				}
+				{
+					id: "0E137EA803A6181C"
+					item: "industrialforegoing:infinity_backpack"
+					type: "item"
+				}
+				{
+					id: "10E7C728CCBCF393"
+					item: "industrialforegoing:infinity_launcher"
+					type: "item"
+				}
+				{
+					id: "614E25CFE7380B33"
+					item: "industrialforegoing:infinity_nuke"
+					type: "item"
+				}
+			]
+			title: "&c&lPoder Infinito"
+			x: 15.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Plástico, fazendas de mob e ferramentas Infinity."]
+	title: "&cIndustrial Foregoing"
+}

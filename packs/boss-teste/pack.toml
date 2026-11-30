@@ -1,0 +1,12 @@
+name = "Boss Teste"
+version = "0.7.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "4ad0db4674439cd76d688203267a1b65aefe8d616dda0a49a0071c76102a31d6"
+
+[versions]
+forge = "47.4.28"
+minecraft = "1.20.1"

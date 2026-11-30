@@ -1,0 +1,13 @@
+#Percent chance that a key roll landing on a fruit gives the Frutto dell'Oltretomba instead
+#Range: 0 ~ 100
+gachaChance = 10
+#Percent chance that a key roll landing on a fruit gives the Frutto del Tempo instead
+#Range: 0 ~ 100
+tempoChance = 10
+#Percent chance that a key roll landing on a fruit gives the Frutto dell'Istinto instead
+#Range: 0 ~ 100
+istintoChance = 10
+#Percent chance that a key roll landing on a fruit gives the Frutto della Distruzione instead
+#Range: 0 ~ 100
+distruzioneChance = 10
+

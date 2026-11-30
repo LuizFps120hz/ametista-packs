@@ -1,0 +1,379 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "irons"
+	group: ""
+	icon: "irons_spellbooks:netherite_spell_book"
+	id: "7CDCDB7177F0A53B"
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0DB831C1C72F3378"]
+			description: ["Desmanche pergaminhos e equipamentos mágicos para conseguir &5Arcane Essence&r."]
+			icon: "irons_spellbooks:arcane_essence"
+			id: "256B84D5F6C85C5F"
+			rewards: [{
+				count: 4
+				id: "112815EB6D3F16D7"
+				item: "irons_spellbooks:common_ink"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				count: 16L
+				id: "1E9B56D12FBCA164"
+				item: "irons_spellbooks:arcane_essence"
+				type: "item"
+			}]
+			title: "Essência Arcana"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["256B84D5F6C85C5F"]
+			id: "50EF6EAC2332F5AE"
+			rewards: [{
+				count: 2
+				id: "3A795B85642D1623"
+				item: "irons_spellbooks:scroll"
+				type: "item"
+			}]
+			tasks: [{
+				id: "41AF63960E619745"
+				item: "irons_spellbooks:iron_spell_book"
+				type: "item"
+			}]
+			title: "Primeiro Grimório"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["256B84D5F6C85C5F"]
+			id: "19947D4BC21D78FE"
+			rewards: [{
+				count: 4
+				id: "68B833E6C4FD6091"
+				item: "irons_spellbooks:uncommon_ink"
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "338B63E50D4B9348"
+				item: "irons_spellbooks:rare_ink"
+				type: "item"
+			}]
+			title: "Tinta Rara"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["19947D4BC21D78FE"]
+			id: "177D85B2F21724A6"
+			rewards: [{
+				id: "1209D0C229F9DCD7"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					id: "3D1CA450F9C8F091"
+					item: "irons_spellbooks:fire_rune"
+					type: "item"
+				}
+				{
+					id: "1B024EC50544F04C"
+					item: "irons_spellbooks:ice_rune"
+					type: "item"
+				}
+				{
+					id: "6275E9E89ECA57F9"
+					item: "irons_spellbooks:lightning_rune"
+					type: "item"
+				}
+				{
+					id: "635AEDA28B3EFE9D"
+					item: "irons_spellbooks:holy_rune"
+					type: "item"
+				}
+				{
+					id: "2ADA1F6D96FBE8D7"
+					item: "irons_spellbooks:ender_rune"
+					type: "item"
+				}
+				{
+					id: "75895D501F44CFD9"
+					item: "irons_spellbooks:blood_rune"
+					type: "item"
+				}
+				{
+					id: "0183BE3086D11DCF"
+					item: "irons_spellbooks:evocation_rune"
+					type: "item"
+				}
+				{
+					id: "74819053B72C175F"
+					item: "irons_spellbooks:nature_rune"
+					type: "item"
+				}
+			]
+			title: "Runas"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["19947D4BC21D78FE"]
+			description: ["Minério raro, bem fundo. Também cai de inimigos fortes."]
+			id: "7177CB2416423BF3"
+			rewards: [{
+				count: 4
+				id: "52CD0B5C588E17ED"
+				item: "irons_spellbooks:mithril_scrap"
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "7412463C301583B5"
+				item: "irons_spellbooks:mithril_ingot"
+				type: "item"
+			}]
+			title: "Mithril"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			description: ["Qualquer peça de cada escola — a quest pede os peitorais."]
+			id: "3AD11EE66A5FDB2A"
+			rewards: [{
+				id: "2F4B3C8EE735176D"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					id: "74BBE02784323D30"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:pyromancer_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3D297B312468E7B4"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:cryomancer_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4C4CCBEC64A8D4CE"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:electromancer_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Vestes de Mago"
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			id: "706BED9A89052275"
+			rewards: [{
+				id: "072F2E41CD0886E3"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				count: 4L
+				id: "141FA7C026E6F9F6"
+				item: "irons_spellbooks:upgrade_orb"
+				type: "item"
+			}]
+			title: "Orbes de Melhoria"
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			id: "395E96645E974261"
+			rewards: [{
+				id: "3A1E3B9747827432"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				count: 2L
+				id: "4BB317833F1AD2F4"
+				item: "irons_spellbooks:legendary_ink"
+				type: "item"
+			}]
+			title: "Tinta Lendária"
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			id: "2A0D1D13D02B1610"
+			rewards: [{
+				id: "708173246C16A494"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "irons_spellbooks:archevoker"
+				icon: {
+					Count: 1
+					id: "irons_spellbooks:archevoker_helmet"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "7CE0DAF037767B81"
+				type: "kill"
+				value: 1L
+			}]
+			title: "O Arquievocador"
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2A0D1D13D02B1610"]
+			description: ["O chefe da &4Catedral Amaldiçoada&r. Leve poções e escudo mágico."]
+			id: "7937906A5762CAC8"
+			rewards: [{
+				id: "2623274335427027"
+				type: "xp_levels"
+				xp_levels: 30
+			}]
+			shape: "gear"
+			size: 1.25d
+			tasks: [{
+				entity: "irons_spellbooks:dead_king"
+				icon: "irons_spellbooks:tarnished_crown"
+				id: "4C966971991A7B06"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&4O Rei Morto"
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["395E96645E974261"]
+			id: "0B2E4A2F4C15C16E"
+			rewards: [{
+				id: "1DA8072BF16CE42B"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				id: "5FB5B16CEEA89EB5"
+				item: "irons_spellbooks:netherite_spell_book"
+				type: "item"
+			}]
+			title: "Grimório de Netherite"
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"0B2E4A2F4C15C16E"
+				"7937906A5762CAC8"
+			]
+			description: [
+				"&5OBJETIVO FINAL IRON'S SPELLS&r"
+				"Grimório de netherite, armadura de mago de netherite completa, 8 tintas lendárias e o filactério do Rei Morto."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "43C2D5943974293E"
+			rewards: [{
+				id: "36EF05F0B4CD8DFE"
+				type: "xp_levels"
+				xp_levels: 80
+			}]
+			shape: "octagon"
+			size: 2.0d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					id: "62F0750252E59FD4"
+					item: "irons_spellbooks:netherite_spell_book"
+					type: "item"
+				}
+				{
+					id: "5CEE8F223F5C4B8D"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:netherite_mage_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "19792DA3376C6FE6"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:netherite_mage_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "30034B79449B8966"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:netherite_mage_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5AD709A500001A6C"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:netherite_mage_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4D93D9C4D272767B"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					id: "1363808EC2380B5F"
+					item: "irons_spellbooks:dead_king_phylactery"
+					type: "item"
+				}
+			]
+			title: "&5&lArquimago Iron"
+			x: 13.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Pergaminhos, runas e chefes arcanos."]
+	title: "&5Iron's Spells 'n Spellbooks"
+}

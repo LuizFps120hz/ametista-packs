@@ -1,0 +1,70 @@
+
+#Multiblock sizes: how many parallel operations a structure can run at most and its base operation time in ticks.
+[structure]
+	#3x3x3 capacity
+	#Range: 1 ~ 256
+	capacitySmall = 26
+	#5x5x5 capacity
+	#Range: 1 ~ 256
+	capacityLarge = 124
+	#3x3x3 base ticks per operation
+	#Range: 1 ~ 4000
+	baseTicksSmall = 140
+	#5x5x5 base ticks per operation
+	#Range: 1 ~ 4000
+	baseTicksLarge = 120
+
+#Crafting storage core tiers: base parallelism and per-operation time bonus (larger core = more/faster).
+[coreTiers]
+
+	[coreTiers.baseOps]
+		#Range: 0 ~ 256
+		oneK = 8
+		#Range: 0 ~ 256
+		fourK = 16
+		#Range: 0 ~ 256
+		sixteenK = 32
+		#Range: 0 ~ 256
+		sixtyFourK = 64
+		#Range: 0 ~ 256
+		twoFiftySixK = 124
+
+	[coreTiers.tickBonus]
+		#Range: -1000 ~ 0
+		oneK = 0
+		#Range: -1000 ~ 0
+		fourK = -10
+		#Range: -1000 ~ 0
+		sixteenK = -20
+		#Range: -1000 ~ 0
+		sixtyFourK = -30
+		#Range: -1000 ~ 0
+		twoFiftySixK = -40
+
+[processing]
+	#Extra parallel operations per installed Speed Card.
+	#Range: 0 ~ 64
+	opsPerCard = 7
+	#Lower bound for the per-operation time.
+	#Range: 1 ~ 1000
+	minTicks = 6
+
+[energy]
+	#Internal FE buffer size.
+	#Range: > 1000
+	capacity = 1000000
+	#FE consumed per active operation per tick.
+	#Range: 0 ~ 10000
+	perOpTick = 8
+	#FE gained per AE pulled from the ME network.
+	#Range: 0.0 ~ 1000.0
+	fePerAe = 2.0
+	#Maximum AE drawn from the network per tick.
+	#Range: 1.0 ~ 100000.0
+	maxAePerTick = 2048.0
+	#Idle AE/t used by the Quantum Port grid node.
+	#Range: 0.0 ~ 1000.0
+	portIdlePower = 8.0
+	#Automatically push finished results from the output buffer into the ME network.
+	autoExport = true
+

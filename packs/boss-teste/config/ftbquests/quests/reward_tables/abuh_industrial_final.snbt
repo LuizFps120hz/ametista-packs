@@ -1,0 +1,12 @@
+{
+	id: "2A474305C0630139"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{ item: "industrialforegoing:supreme_black_hole_unit" }
+		{ item: "industrialforegoing:black_hole_controller" }
+		{ item: "industrialforegoing:infinity_charger" }
+		{ count: 4, item: "industrialforegoing:machine_frame_supreme" }
+	]
+	title: "Escolha uma recompensa"
+}

@@ -1,0 +1,400 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chefes"
+	group: ""
+	icon: "mowziesmobs:wrought_helmet"
+	id: "14960E80B334EC28"
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["18B97EA127514771"]
+			description: [
+				"Este pack tem &cmuitos&r mods de chefes: Mowzie's Mobs, Bosses of Mass Destruction, Aquamirae, Block Factory's Bosses e Born in Chaos."
+				"Cada fileira é um mod."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "410FCCF52B401FE1"
+			rewards: [{
+				count: 4
+				id: "31F86F94AEF713DA"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7A3144BD3D9C7053"
+				type: "checkmark"
+			}]
+			title: "Caçada"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["410FCCF52B401FE1"]
+			id: "6F98A59015B45EC3"
+			rewards: [{
+				id: "4E87A31FE5789598"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "mowziesmobs:ferrous_wroughtnaut"
+				id: "707961462410D46C"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Ferrous Wroughtnaut"
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6F98A59015B45EC3"]
+			id: "0AEF065285991776"
+			rewards: [{
+				id: "3B426787ABF37350"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "mowziesmobs:frostmaw"
+				id: "49E176F8B27308F0"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Frostmaw"
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			id: "4FF3D91B39B270E6"
+			rewards: [{
+				id: "3EBA764AFD16B0D3"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "mowziesmobs:umvuthi"
+				id: "4BCA6394468724E8"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Umvuthi"
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4FF3D91B39B270E6"]
+			id: "4A3B91251579C42C"
+			rewards: [{
+				id: "4839DE0C5DEED80B"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "mowziesmobs:sculptor"
+				id: "54179D1CB892A759"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Sculptor"
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["410FCCF52B401FE1"]
+			id: "4090E3C22E8B9483"
+			rewards: [{
+				id: "2136E1ACE9AAF98E"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:lich"
+				id: "3E7EFD66304481E8"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Night Lich"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			id: "28CAF25D4F15D9A3"
+			rewards: [{
+				id: "35546E18A8508342"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:obsidilith"
+				id: "60F3BEF2C78702CD"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Obsidilith"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["28CAF25D4F15D9A3"]
+			id: "6FC53B44CA67A0DA"
+			rewards: [{
+				id: "67C0C0BC739E0D6B"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:gauntlet"
+				id: "7C832925857DAD16"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Nether Gauntlet"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			id: "322FCEB531B1CC0B"
+			rewards: [{
+				id: "5F682800B16779CF"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:void_blossom"
+				id: "56636B501D26D379"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Void Blossom"
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["410FCCF52B401FE1"]
+			id: "329A9E5BF12526CB"
+			rewards: [{
+				id: "0E19E7864ABAF1CD"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "aquamirae:maw"
+				id: "02591CE97944A41D"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Maw"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["329A9E5BF12526CB"]
+			id: "129ECD09A3E6220F"
+			rewards: [{
+				id: "6708EF20B5257521"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "aquamirae:maze_mother"
+				id: "0BCE2CB574C2BA1C"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Maze Mother"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["129ECD09A3E6220F"]
+			description: ["A capitã do navio fantasma no &bIce Maze&r."]
+			id: "08A05B45626E7A4E"
+			rewards: [{
+				id: "0DACF9105CBC5D56"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "aquamirae:captain_cornelia"
+				id: "525CC062F4BA3362"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Capitã Cornelia"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["410FCCF52B401FE1"]
+			id: "673C8F78A87C23AE"
+			rewards: [{
+				id: "1C7D0BE62BF0803A"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "block_factorys_bosses:yeti"
+				id: "0FB7D3184BC88436"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Yeti"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["673C8F78A87C23AE"]
+			id: "75226C589BCDE505"
+			rewards: [{
+				id: "0F75A9EAC1F75A21"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "block_factorys_bosses:sandworm"
+				id: "32EB6F1A0C744564"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Sandworm"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "1A30C133159E7C7A"
+			rewards: [{
+				id: "483046360235B062"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "block_factorys_bosses:kraken"
+				id: "654E951E9332F001"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Kraken"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			id: "5019A74312B6E386"
+			rewards: [{
+				id: "5F440B593A3CE144"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "block_factorys_bosses:infernal_dragon"
+				id: "05A721DD6ED9B3F7"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Dragão Infernal"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["410FCCF52B401FE1"]
+			id: "7586D061BB5ACB3D"
+			rewards: [{
+				id: "5E231E675F18FF3C"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "born_in_chaos_v1:supreme_bonescaller"
+				id: "4A862D0AC650DA5F"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Supreme Bonescaller"
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7586D061BB5ACB3D"]
+			id: "4AE3E1B13A3AF571"
+			rewards: [{
+				id: "756811041E76A19C"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "born_in_chaos_v1:lord_pumpkinhead"
+				id: "33D4B06563A89DE8"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Lord Pumpkinhead"
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"4A3B91251579C42C"
+				"08A05B45626E7A4E"
+				"4AE3E1B13A3AF571"
+			]
+			description: [
+				"&cOBJETIVO FINAL BESTIÁRIO&r"
+				"Derrote o último chefe de cada fileira para liberar esta quest."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "11E41EC5172C4C25"
+			rewards: [
+				{
+					id: "59A8BF95015989DA"
+					type: "xp_levels"
+					xp_levels: 100
+				}
+				{
+					count: 2
+					id: "7626E94320A01FF8"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			subtitle: "Objetivo final"
+			tasks: [{
+				id: "18326FA3EBD26473"
+				type: "checkmark"
+			}]
+			title: "&c&lExterminador"
+			x: 11.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Os chefes dos outros mods de aventura."]
+	title: "&cBestiário"
+}

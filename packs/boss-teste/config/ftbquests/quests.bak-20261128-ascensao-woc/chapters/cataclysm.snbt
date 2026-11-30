@@ -1,0 +1,1679 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cataclysm"
+	group: "486134B48CA6D75C"
+	icon: "cataclysm:ignitium_ingot"
+	id: "1B43247ADAE7E6DC"
+	order_index: 0
+	quest_links: [{
+		id: "1A8FCBA502878AAA"
+		linked_quest: "16FE7DCADBE828D3"
+		shape: "rsquare"
+		x: -3.0d
+		y: 0.0d
+	}]
+	quests: [
+		{
+			dependencies: ["16FE7DCADBE828D3"]
+			description: [
+				"Antes de sair para o deserto, leve comida de sobra e uma armadura decente: os chefes do &4Cataclysm&r batem forte."
+				"Use a bússola para achar cada estrutura e não aceite a primeira luta sem estar com a vida cheia."
+			]
+			id: "74A9B07624C987CD"
+			rewards: [
+				{
+					count: 4
+					id: "17F98C243F831722"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "1ED53654F6E1A57C"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "506A45130F494888"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "4661BCB41F2BE391"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "0794292B29789240"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			title: "Preparação"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["74A9B07624C987CD"]
+			description: [
+				"Os esqueletos do deserto são a porta de entrada da pirâmide e o primeiro teste da trilha."
+				"Leve flechas de sobra, porque eles costumam vir em grupo e você não quer ficar sem munição no meio da areia."
+			]
+			id: "19B30F19D8A1E121"
+			rewards: [
+				{
+					id: "352302EEA2046619"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 32
+					id: "52EE50993A70D2A6"
+					item: "minecraft:arrow"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "&7Deserto: Ancient Remnant"
+			tasks: [{
+				entity: "cataclysm:koboleton"
+				id: "35424A4C85985412"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Kobolds"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["19B30F19D8A1E121"]
+			description: [
+				"O gladiador kobold é o teste de espada do deserto, então leve uma arma que você domine."
+				"Um escudo ajuda a segurar os golpes diretos; não fique parado na frente dele."
+			]
+			icon: "cataclysm:kobolediator_skull"
+			id: "3C7920931B2AE3FA"
+			rewards: [
+				{
+					id: "2EACC883B356F63C"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 8
+					id: "12BD4D892057FA4C"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2D578572926671F4"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				entity: "cataclysm:kobolediator"
+				icon: "cataclysm:kobolediator_skull"
+				id: "75570E4B5B985506"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Kobolediator"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C7920931B2AE3FA"]
+			description: [
+				"A serpente da pirâmide é uma luta longa, e um corredor apertado é o pior lugar para ficar preso."
+				"Leve um totem de imortalidade como seguro antes de entrar."
+			]
+			id: "498F5924F872B829"
+			rewards: [
+				{
+					id: "3D53B301D2F5D1BD"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "556702080220867B"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				entity: "cataclysm:wadjet"
+				id: "568A34C599B1A465"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Wadjet"
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["498F5924F872B829"]
+			description: [
+				"O faraó da Cursed Pyramid é o chefe que abre a trilha de metal antigo."
+				"Derrote-o com vida cheia e comida na barra; o espólio dele vai sustentar boa parte da próxima etapa."
+			]
+			icon: "cataclysm:desert_eye"
+			id: "616044A6D74EFE2C"
+			rewards: [
+				{
+					id: "021B7707E4FDE355"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 4
+					id: "057D0A04CF1870B6"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "10730A9A07341E4D"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				entity: "cataclysm:ancient_remnant"
+				icon: "cataclysm:desert_eye"
+				id: "7709DD9B147B8153"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&eAncient Remnant"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["616044A6D74EFE2C"]
+			description: [
+				"Oito lingotes de metal antigo e o crânio do Remnant: junte tudo antes de ir atrás do colar e da tempestade engarrafada."
+				"Faça as ferramentas em lote, assim sobra material para a armadura depois."
+			]
+			id: "37FE9798CD0DC01F"
+			rewards: [
+				{
+					id: "2D398755042951FB"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 16
+					id: "468575B589AEAB52"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1A3858513F2585CF"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "7E6E9501DD2075BC"
+					item: "cataclysm:ancient_metal_ingot"
+					type: "item"
+				}
+				{
+					id: "3794947BAFF2D73F"
+					item: "cataclysm:remnant_skull"
+					type: "item"
+				}
+			]
+			title: "Metal Antigo"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["37FE9798CD0DC01F"]
+			description: [
+				"Colar e tempestade engarrafada fecham o deserto antes de você seguir para o Nether."
+				"Antes de subir, prepare poções de fogo: lá embaixo o calor cobra caro."
+			]
+			id: "3272D2693D3735CD"
+			rewards: [
+				{
+					id: "7F0D25E9D5A023A3"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 8
+					id: "03779DF1705D3992"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7E8D58764CEC1DC7"
+					item: "minecraft:magma_cream"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0D057F5BD701E1D0"
+					item: "cataclysm:necklace_of_the_desert"
+					type: "item"
+				}
+				{
+					id: "768FCB209E823FEC"
+					item: "cataclysm:sandstorm_in_a_bottle"
+					type: "item"
+				}
+			]
+			title: "Relíquias do Deserto"
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"74A9B07624C987CD"
+				"49AA5E586DFFC394"
+			]
+			description: [
+				"Os guerreiros flamejantes são o primeiro aviso do Nether: eles pegam fogo e atacam de perto."
+				"Use armadura com boa proteção e cuidado com a lava no chão; um passo errado pesa mais aqui."
+			]
+			id: "70594C9CFA47B518"
+			rewards: [
+				{
+					id: "550488610AC8BA01"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "779D79567C6432E1"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "69555CA3381B9B06"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "&7Nether: Monstrosity e Ignis"
+			tasks: [{
+				entity: "cataclysm:ignited_revenant"
+				id: "49FE55C4BA8BB433"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Revenants"
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["70594C9CFA47B518"]
+			description: [
+				"A Netherite Monstrosity é a luta mais pesada até aqui e fica na Soul Black Smith."
+				"Leve armadura de netherite se tiver, e pelo menos um totem de imortalidade para o caso de a luta sair do controle."
+			]
+			icon: "cataclysm:monstrous_eye"
+			id: "3BD2B5B1EF452E19"
+			rewards: [
+				{
+					id: "4D71918474D4DA49"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 4
+					id: "3492B73D4F0377BD"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "55FD250CAC8C9234"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				entity: "cataclysm:netherite_monstrosity"
+				icon: "cataclysm:monstrous_eye"
+				id: "7FBBBC54848C30BD"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&cNetherite Monstrosity"
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3BD2B5B1EF452E19"]
+			description: [
+				"Os despojos da Monstrosity são as peças que você vai usar nos combates que vêm a seguir."
+				"Equipe o elmo antes de enfrentar os guardas da forja."
+			]
+			id: "166E5CFAD4B51CE0"
+			rewards: [
+				{
+					id: "045F1EB6A8D0CF78"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "0936923139F5B044"
+					item: {
+						Count: 1
+						id: "minecraft:shield"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5A3AE6252A405B38"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "19A01242E9CC8316"
+					item: {
+						Count: 1
+						id: "cataclysm:monstrous_helm"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "38D5978ECAEA4D87"
+					item: "cataclysm:monstrous_horn"
+					type: "item"
+				}
+			]
+			title: "Elmo Monstruoso"
+			x: 6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["166E5CFAD4B51CE0"]
+			description: [
+				"Os berserkers são guardas da forja infernal e costumam vir em grupo."
+				"Ataque um de cada vez e não se deixe cercar; o escudo ajuda a ganhar tempo."
+			]
+			id: "750ACE7ACCFC82F6"
+			rewards: [
+				{
+					id: "34354328D4E73E2F"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 8
+					id: "3A6CE43B313F6E1D"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				entity: "cataclysm:ignited_berserker"
+				id: "0C94102869BDCD28"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Berserkers"
+			x: 8.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["750ACE7ACCFC82F6"]
+			description: [
+				"O cavaleiro de fogo fecha a trilha do Nether, então chegue com resistência ao fogo e comida de sobra."
+				"Quando ele cair, o metal ignitium vira a base da armadura que vem depois."
+			]
+			icon: "cataclysm:flame_eye"
+			id: "087C51290A82D487"
+			rewards: [
+				{
+					id: "4DA4D3E28F250D35"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					count: 4
+					id: "5005FF53129E8297"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "14862105006EC311"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				entity: "cataclysm:ignis"
+				icon: "cataclysm:flame_eye"
+				id: "7B0304ADB747CE97"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&cIgnis"
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["087C51290A82D487"]
+			description: [
+				"O metal do Ignis é a base da próxima armadura: junte os oito lingotes e o molde de forja antes de mexer na bigorna."
+				"Faça o molde só depois de ter os lingotes, para não ficar com material parado."
+			]
+			id: "79033A51F4E7B595"
+			rewards: [
+				{
+					id: "466078AA532FA872"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 4
+					id: "0C8B901E7E807FC7"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "64559D90692ED4B3"
+					item: "cataclysm:ignitium_ingot"
+					type: "item"
+				}
+				{
+					id: "7C1A64B09AAE406E"
+					item: "cataclysm:ignitium_upgrade_smithing_template"
+					type: "item"
+				}
+			]
+			title: "Ignitium"
+			x: 12.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["79033A51F4E7B595"]
+			description: [
+				"Esta é a armadura de fogo do Nether, feita para as lutas que vêm depois do Ignis."
+				"Monte o conjunto inteiro de uma vez para não ficar com meia proteção no meio da expedição."
+			]
+			id: "5089CC713550A93F"
+			rewards: [
+				{
+					id: "2BE5C86D5F12B5DA"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 16
+					id: "120C6AC6CE8C0784"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7F3804110499CFEE"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "29159DA7A26CAD58"
+					item: "cataclysm:ignitium_helmet"
+					type: "item"
+				}
+				{
+					id: "59CFCB2923E18F5D"
+					item: "cataclysm:ignitium_chestplate"
+					type: "item"
+				}
+				{
+					id: "3B57E282B5D2A7C0"
+					item: "cataclysm:ignitium_leggings"
+					type: "item"
+				}
+				{
+					id: "5B30A5EAB1D9103B"
+					item: "cataclysm:ignitium_boots"
+					type: "item"
+				}
+			]
+			title: "Armadura de Ignitium"
+			x: 14.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5089CC713550A93F"]
+			description: [
+				"O Baluarte da Chama e o incinerador fecham o Nether e são a base para as lutas do Fim."
+				"Antes de ir para a cidadela, faça comida e pérolas de ender em quantidade."
+			]
+			id: "18CAF5E36D49F4E3"
+			rewards: [
+				{
+					id: "5F342D79A1C5CDCC"
+					type: "xp"
+					xp: 275
+				}
+				{
+					count: 8
+					id: "1787F6F24A3A9E7F"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "1D4ADBA625838781"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "09192D596626D28F"
+					item: "cataclysm:bulwark_of_the_flame"
+					type: "item"
+				}
+				{
+					id: "1B7FF3C2D71ACB82"
+					item: "cataclysm:the_incinerator"
+					type: "item"
+				}
+			]
+			title: "Baluarte da Chama"
+			x: 16.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"3BD2B5B1EF452E19"
+				"09321221C1122A0E"
+			]
+			description: [
+				"O Ender Golem guarda a entrada da cidadela e é o primeiro teste da trilha do Fim."
+				"Fique longe das bordas da plataforma e lute com a vida cheia."
+			]
+			id: "3E2865AEAA3DFB30"
+			rewards: [
+				{
+					id: "7FD1156D7231D663"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "4905E603A9C07751"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0AD0EEBF03C9FBA6"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "&7Fim: Ender Guardian"
+			tasks: [{
+				entity: "cataclysm:ender_golem"
+				id: "3576E6CE6F91CC04"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Ender Golem"
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3E2865AEAA3DFB30"]
+			description: [
+				"O Ender Guardian fica na Ruined Citadel e é o chefe mais forte desta trilha."
+				"Leve comida, armadura boa e paciência; a luta é longa e o inventário precisa estar organizado para pegar o que ele largar."
+			]
+			icon: "cataclysm:void_eye"
+			id: "03D68180E86980AA"
+			rewards: [
+				{
+					id: "7E69B71237716D8F"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 4
+					id: "001B134D7804C6CE"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0A1BCD0DEAE5A939"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				entity: "cataclysm:ender_guardian"
+				icon: "cataclysm:void_eye"
+				id: "0FCC774565EE5C6B"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&5Ender Guardian"
+			x: 8.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["03D68180E86980AA"]
+			description: [
+				"A Manopla da Guarda é o prêmio da luta com o Ender Guardian, então use-a para testar seu estilo de combate."
+				"Antes de gastar material em outras armas, veja como esta se comporta na prática."
+			]
+			id: "6A7B4F2411189F3A"
+			rewards: [
+				{
+					id: "09B19C6694E139DC"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 8
+					id: "1EEAD403A40C914B"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "023903CF474FB5D0"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3A3F08AB26289073"
+				item: "cataclysm:gauntlet_of_guard"
+				type: "item"
+			}]
+			title: "Manopla da Guarda"
+			x: 10.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6A7B4F2411189F3A"]
+			description: [
+				"O Núcleo do Vazio é energia concentrada e insumo raro para a Forja do Vazio."
+				"Guarde-o bem, porque ele aparece de novo no objetivo final."
+			]
+			id: "39001E79F0797533"
+			rewards: [
+				{
+					id: "1062047292328254"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 8
+					id: "004813521D026CC8"
+					item: "minecraft:ender_eye"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "102BD39A4423D945"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "63247A407445EFAD"
+				item: "cataclysm:void_core"
+				type: "item"
+			}]
+			title: "Núcleo do Vazio"
+			x: 12.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["39001E79F0797533"]
+			description: [
+				"A Forja do Vazio e a arma de ombro saem das mesmas peças do vazio, e são bem poderosas."
+				"Monte a forja antes de mexer no resto do equipamento do Fim."
+			]
+			id: "17D62ACF6C4FC15E"
+			rewards: [
+				{
+					id: "0D67E5BA3BF07808"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 4
+					id: "280272A747C9B458"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "65EA09FBD96E2F02"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "61BB585536C7005F"
+					item: "cataclysm:void_forge"
+					type: "item"
+				}
+				{
+					id: "0A4096AD1D752611"
+					item: "cataclysm:void_assault_shoulder_weapon"
+					type: "item"
+				}
+			]
+			title: "Forja do Vazio"
+			x: 14.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["17D62ACF6C4FC15E"]
+			description: [
+				"Enderite é o metal raro do Fim e fecha esta trilha."
+				"Junte os quatro lingotes e siga para o Wither com comida e armadura de sobra."
+			]
+			id: "4B81A81E22C9CEDE"
+			rewards: [
+				{
+					id: "61E850D139CBA670"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 16
+					id: "02A9F151F5604876"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "65A8E5AC4179A449"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "0D847D0123B58084"
+				item: "cataclysm:enderite_ingot"
+				type: "item"
+			}]
+			title: "Enderite"
+			x: 16.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"087C51290A82D487"
+				"18E5B2E5DE463A3D"
+			]
+			description: [
+				"O Harbinger é uma máquina de guerra Wither e aplica efeito de wither, então leve comida de sobra."
+				"Use armadura com boa proteção e tenha um totem de imortalidade à mão."
+			]
+			icon: "cataclysm:mech_eye"
+			id: "4536D5D5D3BF9BE2"
+			rewards: [
+				{
+					id: "5B592DA9DD4CA06B"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					count: 4
+					id: "3025E831CB37C8C6"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "104873C9D9D479BC"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.3d
+			subtitle: "&7Wither: The Harbinger"
+			tasks: [{
+				entity: "cataclysm:the_harbinger"
+				icon: "cataclysm:mech_eye"
+				id: "1ECEE25E52A182C3"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&8The Harbinger"
+			x: 12.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4536D5D5D3BF9BE2"]
+			description: [
+				"O metal do Harbinger é o witherite, que vai para o Gatling Laser e para a Bigorna de Fusão."
+				"Faça os oito lingotes antes de partir para a arma."
+			]
+			id: "4E1A4D3FE34A266E"
+			rewards: [
+				{
+					id: "44F7405D633EA5AC"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 8
+					id: "1559D4BFA074B42E"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "55B5CEC47B8D1E85"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "5C1244A48E570F23"
+				item: "cataclysm:witherite_ingot"
+				type: "item"
+			}]
+			title: "Witherite"
+			x: 14.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4E1A4D3FE34A266E"]
+			description: [
+				"A arma de laser e a célula de lava andam juntas: monte as duas antes de ir para a bigorna."
+				"Confira a receita no JEI, porque ela pede peças que vão além dos lingotes."
+			]
+			id: "748790745FB3C31B"
+			rewards: [
+				{
+					id: "302BBAD8B0329C08"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 16
+					id: "40DA7FD5B34B561D"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "66EF20912511501A"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2296B6D18F5C9474"
+					item: {
+						Count: 1
+						id: "cataclysm:laser_gatling"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "24F637F4C7D7A506"
+					item: "cataclysm:lava_power_cell"
+					type: "item"
+				}
+			]
+			title: "Gatling Laser"
+			x: 16.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["748790745FB3C31B"]
+			description: [
+				"A Bigorna de Fusão combina armas e armaduras, então ela une tudo o que você coletou até aqui."
+				"Coloque-a num lugar de fácil acesso, porque você vai voltar nela várias vezes."
+			]
+			id: "2BE2C16A6F69F4F2"
+			rewards: [
+				{
+					id: "3E8319DFEE18B0E1"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 2
+					id: "75E1666F5B7E79A6"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "72A0678F3CC01E91"
+					item: "minecraft:iron_block"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0ECBD58C859E6E03"
+				item: "cataclysm:mechanical_fusion_anvil"
+				type: "item"
+			}]
+			title: "Bigorna de Fusão"
+			x: 18.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2BE2C16A6F69F4F2"]
+			description: [
+				"A Efígie de Netherite é o troféu sinistro do Wither e fecha esta trilha."
+				"Guarde-a como lembrança da vitória sobre o Harbinger."
+			]
+			id: "6ACF941E33D8673E"
+			rewards: [
+				{
+					id: "2811CDB9D813C396"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 8
+					id: "4586688FC0D15E89"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "308D1EA2BE541BC9"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6DB2E4EE83C0D79C"
+				item: "cataclysm:netherite_effigy"
+				type: "item"
+			}]
+			title: "Efígie de Netherite"
+			x: 20.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["616044A6D74EFE2C"]
+			description: [
+				"Os deeplings são os habitantes da Sunken City e vivem na água, atacando em grupo."
+				"Respiração aquática é quase obrigatória, então prepare um jeito de respirar antes de descer."
+			]
+			id: "74A757ED944F208B"
+			rewards: [
+				{
+					id: "57837431200FA738"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "7A5A347356CE79A1"
+					item: "minecraft:prismarine_crystals"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5EBE5BF0C1F9563F"
+					item: "minecraft:cooked_porkchop"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "&7Abismo: The Leviathan"
+			tasks: [{
+				entity: "cataclysm:deepling"
+				id: "117199F241E9C8E3"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Deeplings"
+			x: 10.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["74A757ED944F208B"]
+			description: [
+				"O golem de coral aguenta bastante dano, então leve armadura e comida para uma luta longa."
+				"Respire entre um ataque e outro se a água estiver apertando."
+			]
+			id: "7AB33679E8F992FD"
+			rewards: [
+				{
+					id: "676482B327FE16DF"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 8
+					id: "667C63B56EEE82C7"
+					item: "minecraft:prismarine_crystals"
+					type: "item"
+				}
+				{
+					id: "2415F5B940304E43"
+					item: "minecraft:heart_of_the_sea"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				entity: "cataclysm:coralssus"
+				id: "54E89BD67602DA6B"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Coralssus"
+			x: 12.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7AB33679E8F992FD"]
+			description: [
+				"O Leviathan é o monstro do fundo e a respiração aquática é obrigatória: sem ela a luta acaba rápido."
+				"Leve comida de sobra e volte à superfície para respirar antes que o fôlego acabe."
+			]
+			icon: "cataclysm:abyss_eye"
+			id: "65395D14D670A02E"
+			rewards: [
+				{
+					id: "4E89249D34BCCB12"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "56F1CBD296158E4F"
+					item: "minecraft:heart_of_the_sea"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "51C6D47CBE5610DC"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				entity: "cataclysm:the_leviathan"
+				icon: "cataclysm:abyss_eye"
+				id: "55B7E05BCCD16009"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&1The Leviathan"
+			x: 14.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["65395D14D670A02E"]
+			description: [
+				"As Garras da Maré e o ovo abissal são despojos do Leviathan."
+				"Guarde os dois, porque as armas de coral pedem materiais parecidos."
+			]
+			id: "15EB004D270E9343"
+			rewards: [
+				{
+					id: "3C3B5A75DFE7F7D5"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 8
+					id: "0F3FF09FB95698B8"
+					item: "minecraft:prismarine_crystals"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "58180A2B8D924CDA"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3B5AE9DF8D13FA6D"
+					item: "cataclysm:tidal_claws"
+					type: "item"
+				}
+				{
+					id: "52D438FF424342B0"
+					item: "cataclysm:abyssal_egg"
+					type: "item"
+				}
+			]
+			title: "Garras da Maré"
+			x: 16.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["15EB004D270E9343"]
+			description: [
+				"As armas de coral cristalizado são lanças fortes para o combate dentro da água."
+				"Teste as duas antes de escolher a que vai usar no resto do abismo."
+			]
+			id: "558DE9C161DBB57B"
+			rewards: [
+				{
+					id: "470D232F02814268"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 8
+					id: "03E3EF7440ABCDA4"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "01EB89B281D86A77"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "334D4CE0118C9735"
+					item: {
+						Count: 1
+						id: "cataclysm:coral_spear"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "30114550D79C6A01"
+					item: {
+						Count: 1
+						id: "cataclysm:coral_bardiche"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armas de Coral"
+			x: 18.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["558DE9C161DBB57B"]
+			description: [
+				"O sacrifício abissal é um item ritual e fecha a trilha do fundo do mar."
+				"Ele é o último passo antes da tempestade, então guarde o que sobrou do abismo."
+			]
+			id: "01B0A6506714BAAA"
+			rewards: [
+				{
+					id: "1A177FAEA83D0AB6"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 2
+					id: "5B37D568E53DF405"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "30B466BA96CCB684"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "01A00FE68EAAFD6B"
+				item: "cataclysm:abyssal_sacrifice"
+				type: "item"
+			}]
+			title: "Sacrifício Abissal"
+			x: 20.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["65395D14D670A02E"]
+			description: [
+				"Os draugrs são mortos-vivos nórdicos e aparecem em grupo, então mantenha a espada afiada."
+				"Coma entre uma onda e outra para não perder a vantagem."
+			]
+			id: "296971BAA23921D7"
+			rewards: [
+				{
+					id: "19CBB22580DFB8F3"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "13263E58C421582A"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1B423536C3509DE5"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "&7Gelo e Tempestade"
+			tasks: [{
+				entity: "cataclysm:draugr"
+				id: "5EA35DD5E268AB3B"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Draugrs"
+			x: 16.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["296971BAA23921D7"]
+			description: [
+				"O draugr real é a elite morta-viva: é mais forte que os comuns e não deve ser enfrentado sozinho em campo aberto."
+				"Leve comida e um escudo para segurar os golpes."
+			]
+			icon: "cataclysm:draugr_head"
+			id: "3BB2353DEED19F10"
+			rewards: [
+				{
+					id: "77FC90DD34DE7C06"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 4
+					id: "61BDC9C2AFD426A9"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4559013466F2B176"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				entity: "cataclysm:royal_draugr"
+				icon: "cataclysm:draugr_head"
+				id: "2A84D0C520250848"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Draugr Real"
+			x: 18.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3BB2353DEED19F10"]
+			description: [
+				"O guerreiro amaldiçoado é uma luta longa; mantenha a vida cheia e não deixe a barra de comida cair."
+				"Coma antes de entrar e leve um totem de imortalidade como seguro."
+			]
+			icon: "cataclysm:cursed_eye"
+			id: "4DCA0ED080A8AD77"
+			rewards: [
+				{
+					id: "39F482AA89F6BD5F"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					count: 2
+					id: "4B3D3BEEC848B09D"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "344B8374EB72C928"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				entity: "cataclysm:maledictus"
+				icon: "cataclysm:cursed_eye"
+				id: "6F8D71FD4E69282A"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&3Maledictus"
+			x: 20.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["4DCA0ED080A8AD77"]
+			description: [
+				"A armadura de cursium é amaldiçoada, mas é uma das melhores peças da trilha do gelo."
+				"Monte o conjunto inteiro e lembre que o metal cursium também aparece no objetivo final."
+			]
+			id: "5219925353665B8D"
+			rewards: [
+				{
+					id: "108653F0AE61C960"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 16
+					id: "309B898E1A406C7E"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5C3A98E0791FEAE9"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2C1091663050746C"
+					item: "cataclysm:cursium_helmet"
+					type: "item"
+				}
+				{
+					id: "5607CEC2F1EFD2D5"
+					item: "cataclysm:cursium_chestplate"
+					type: "item"
+				}
+				{
+					id: "1C854BCF290DFE74"
+					item: "cataclysm:cursium_leggings"
+					type: "item"
+				}
+				{
+					id: "37DCF0A4E880ACC3"
+					item: "cataclysm:cursium_boots"
+					type: "item"
+				}
+			]
+			title: "Armadura de Cursium"
+			x: 22.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["5219925353665B8D"]
+			description: [
+				"Hipocampos e clawdians guardam o caminho de Scylla e atacam da água."
+				"Derrote-os com a vida cheia antes de seguir para a deusa."
+			]
+			id: "509BD8C205F2BACD"
+			rewards: [
+				{
+					id: "78F5923DEF4C2015"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 8
+					id: "5E8D5AA46055C377"
+					item: "minecraft:prismarine_crystals"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3C8A3939B42730E7"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:hippocamtus"
+					id: "6B6A72C7548975CF"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "cataclysm:clawdian"
+					id: "197038641F48B895"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Guardas da Tempestade"
+			x: 24.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["509BD8C205F2BACD"]
+			description: [
+				"Scylla é a deusa da tempestade e o chefe da trilha do gelo."
+				"Leve comida, armadura e um totem de imortalidade, porque é uma luta longa."
+			]
+			icon: "cataclysm:storm_eye"
+			id: "1C8B59A2E6C633E6"
+			rewards: [
+				{
+					id: "14F43A8264A114C7"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+				{
+					count: 8
+					id: "702C31A60FC3C6F1"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "10303BE3CDE4E2AE"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				entity: "cataclysm:scylla"
+				icon: "cataclysm:storm_eye"
+				id: "230B1718E18E6BFD"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&bScylla"
+			x: 26.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1C8B59A2E6C633E6"]
+			description: [
+				"Essência da tempestade, astrape e ceraunus são armas de raio e as mais valiosas desta trilha."
+				"Guarde pelo menos quatro essências, porque o objetivo final pede esse material."
+			]
+			id: "7DB6CB3837474EA5"
+			rewards: [
+				{
+					id: "789C66D64821B18D"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 8
+					id: "19FD15CAC34604BD"
+					item: "minecraft:copper_block"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "69DD993C95E81AA2"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3AC6108883D55654"
+					item: "cataclysm:essence_of_the_storm"
+					type: "item"
+				}
+				{
+					id: "124F63764D0179FA"
+					item: "cataclysm:astrape"
+					type: "item"
+				}
+				{
+					id: "796DB5572A00A24D"
+					item: "cataclysm:ceraunus"
+					type: "item"
+				}
+			]
+			title: "Armas da Tempestade"
+			x: 28.5d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"3272D2693D3735CD"
+				"18CAF5E36D49F4E3"
+				"4B81A81E22C9CEDE"
+				"6ACF941E33D8673E"
+				"01B0A6506714BAAA"
+				"7DB6CB3837474EA5"
+			]
+			description: [
+				"Este é o último passo do Cataclysm: junte os lingotes de cada chefe e leve o Void Core e a Manopla do Maelstrom."
+				"Escolha a recompensa com cuidado, porque ela define o que você leva para o próximo capítulo."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "77B5F3401779B45A"
+			rewards: [
+				{
+					id: "166C022432A38F05"
+					type: "xp_levels"
+					xp_levels: 100
+				}
+				{
+					id: "642768500C058920"
+					table_id: 483017575242331806L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 2.5d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					count: 8L
+					id: "2463997E443843F7"
+					item: "cataclysm:ignitium_ingot"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "72505FEE670E798E"
+					item: "cataclysm:cursium_ingot"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "52AEA569A8D80669"
+					item: "cataclysm:witherite_ingot"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "65973F2D29759ECF"
+					item: "cataclysm:ancient_metal_ingot"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "41FC68E2FCC025BE"
+					item: "cataclysm:essence_of_the_storm"
+					type: "item"
+				}
+				{
+					id: "4FE05CD8D1414C98"
+					item: "cataclysm:void_core"
+					type: "item"
+				}
+				{
+					id: "0DFB3803133FC765"
+					item: "cataclysm:gauntlet_of_maelstrom"
+					type: "item"
+				}
+			]
+			title: "&4&lCaçador de Cataclismos"
+			x: 31.5d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Os chefes mais difíceis do pack, um por estrutura."]
+	title: "&4L'Ender's Cataclysm"
+}

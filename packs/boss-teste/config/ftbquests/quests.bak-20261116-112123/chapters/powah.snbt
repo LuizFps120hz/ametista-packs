@@ -1,0 +1,877 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "powah"
+	group: "7CB65E0817012991"
+	icon: "powah:reactor_nitro"
+	id: "091F443D16F9D169"
+	order_index: 2
+	quest_links: [{
+		id: "3D411E078CEE4D7C"
+		linked_quest: "471EFB23B852DB61"
+		shape: "rsquare"
+		x: -3.0d
+		y: 0.0d
+	}]
+	quests: [
+		{
+			dependencies: ["471EFB23B852DB61"]
+			description: [
+				"O &eEnergizing Orb&r carrega materiais com a energia das hastes ao redor."
+				"Quase tudo no Powah tem 7 tiers: Starter → Basic → Hardened → Blazing → Niotic → Spirited → Nitro."
+			]
+			id: "79B04ECB6AED9423"
+			rewards: [{
+				count: 16
+				id: "2865BB2D0D777097"
+				item: "powah:dielectric_paste"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "74DAFAA7C79CB5F0"
+					item: "powah:energizing_orb"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4D08AB5EC7C46314"
+					item: "powah:energizing_rod_starter"
+					type: "item"
+				}
+			]
+			title: "Orbe Energizante"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["79B04ECB6AED9423"]
+			description: ["Carvão + argila + lava."]
+			id: "247B80AD2247BBEF"
+			rewards: [{
+				id: "27EAE5D1A80C6644"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Materiais"
+			tasks: [{
+				count: 32L
+				id: "0AC04BFEF873827C"
+				item: "powah:dielectric_paste"
+				type: "item"
+			}]
+			title: "Pasta Dielétrica"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["247B80AD2247BBEF"]
+			description: ["A carcaça das máquinas."]
+			id: "17593C608A35FF1B"
+			rewards: [{
+				id: "104C28A3F74D94F0"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				count: 8L
+				id: "20ABD7211D93DBC4"
+				item: "powah:dielectric_casing"
+				type: "item"
+			}]
+			title: "Carcaça Dielétrica"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["17593C608A35FF1B"]
+			description: ["Ferro + ouro no orbe."]
+			id: "7680DBFF4AB047F4"
+			rewards: [{
+				count: 8
+				id: "6EDFE33FF153684F"
+				item: "powah:steel_energized"
+				type: "item"
+			}]
+			tasks: [{
+				count: 16L
+				id: "71F9F7247D8B96D1"
+				item: "powah:steel_energized"
+				type: "item"
+			}]
+			title: "Aço Energizado"
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7680DBFF4AB047F4"]
+			description: ["Componentes de todas as máquinas."]
+			id: "37A2A760F19BB169"
+			rewards: [{
+				id: "627148605E0CA484"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "64562A1ECC292035"
+					item: "powah:capacitor_basic_tiny"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2E38C2183FAAD122"
+					item: "powah:capacitor_basic"
+					type: "item"
+				}
+			]
+			title: "Capacitores Básicos"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["37A2A760F19BB169"]
+			description: ["Tier 3."]
+			id: "1DF5F4DC20A955BD"
+			rewards: [{
+				id: "0C26B11AD310E416"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				count: 4L
+				id: "69EC39A6B5E5F859"
+				item: "powah:capacitor_hardened"
+				type: "item"
+			}]
+			title: "Capacitor Endurecido"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1DF5F4DC20A955BD"]
+			description: ["Tier 4."]
+			id: "2B74311486D967EC"
+			rewards: [{
+				id: "70CB2E07326DC531"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [{
+				count: 4L
+				id: "2511C11B11BC2194"
+				item: "powah:capacitor_blazing"
+				type: "item"
+			}]
+			title: "Capacitor Ardente"
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B74311486D967EC"]
+			description: ["Tier 5."]
+			id: "2381D49931B9792D"
+			rewards: [{
+				id: "656CF22A12D565D4"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [{
+				count: 4L
+				id: "1D7B58DC0256CBDC"
+				item: "powah:capacitor_niotic"
+				type: "item"
+			}]
+			title: "Capacitor Niótico"
+			x: 14.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2381D49931B9792D"]
+			description: ["Tier 6."]
+			id: "31500D126F7E1E80"
+			rewards: [{
+				id: "7726C32C8CCCF6A5"
+				type: "xp"
+				xp: 275
+			}]
+			tasks: [{
+				count: 4L
+				id: "7C5C6132AE37514E"
+				item: "powah:capacitor_spirited"
+				type: "item"
+			}]
+			title: "Capacitor Espiritual"
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7680DBFF4AB047F4"
+				"5396D146F7576136"
+			]
+			description: ["Bastão de blaze no orbe."]
+			id: "181A1C80D41146D6"
+			rewards: [{
+				id: "43BAEEBEE236E23F"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Cristais"
+			tasks: [{
+				count: 16L
+				id: "0CE68335F65D8F42"
+				item: "powah:crystal_blazing"
+				type: "item"
+			}]
+			title: "Cristal Ardente"
+			x: 8.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["181A1C80D41146D6"]
+			description: ["Diamante no orbe."]
+			id: "2EDA49758A060F05"
+			rewards: [{
+				id: "52A129C73BBEFC9C"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				count: 16L
+				id: "463A7C58A4C5B50D"
+				item: "powah:crystal_niotic"
+				type: "item"
+			}]
+			title: "Cristal Niótico"
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2EDA49758A060F05"]
+			description: ["Esmeralda no orbe."]
+			id: "6259524E587B52F1"
+			rewards: [{
+				id: "23FFBD3CDB17690D"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				count: 16L
+				id: "545F35DFF5F7B93D"
+				item: "powah:crystal_spirited"
+				type: "item"
+			}]
+			title: "Cristal Espiritual"
+			x: 12.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"6259524E587B52F1"
+				"18E5B2E5DE463A3D"
+			]
+			description: ["Precisa de uma &5Estrela do Nether&r."]
+			id: "79CCDC404D921F4F"
+			rewards: [{
+				id: "01DDE3FD1E0D2595"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				count: 16L
+				id: "755E816EB098900D"
+				item: "powah:crystal_nitro"
+				type: "item"
+			}]
+			title: "Cristal Nitro"
+			x: 14.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["79CCDC404D921F4F"]
+			description: ["Guarde em blocos."]
+			id: "3019DA44E6EBF785"
+			rewards: [{
+				id: "3C8CD4B7A85CABE1"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "354B7018C68480D0"
+					item: "powah:blazing_crystal_block"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "0457AEB26114FE35"
+					item: "powah:niotic_crystal_block"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "29BBBBA253686EED"
+					item: "powah:spirited_crystal_block"
+					type: "item"
+				}
+			]
+			title: "Blocos de Cristal"
+			x: 16.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3019DA44E6EBF785"]
+			description: ["Hastes melhores = orbe mais rápido."]
+			id: "6C149DFBD6FEE7FE"
+			rewards: [{
+				id: "24A9CF4EE99A7255"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "4D10DE4E9E0C529C"
+					item: "powah:energizing_rod_niotic"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "49C7EC630763D0D6"
+					item: "powah:energizing_rod_spirited"
+					type: "item"
+				}
+			]
+			title: "Hastes Energizantes"
+			x: 18.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["79B04ECB6AED9423"]
+			description: ["Queima combustível sólido."]
+			id: "1055A62F75434466"
+			rewards: [{
+				id: "6B8BB7A56750E687"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Geradores"
+			tasks: [
+				{
+					id: "23A1FCD9EA1A9F5C"
+					item: "powah:furnator_starter"
+					type: "item"
+				}
+				{
+					id: "2A10E0F548806AC6"
+					item: "powah:furnator_basic"
+					type: "item"
+				}
+			]
+			title: "Furnator"
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1055A62F75434466"]
+			description: ["Gera energia com lava."]
+			id: "4A0A4602E1D67FA6"
+			rewards: [{
+				id: "7317BD1938D8C4E0"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				id: "533FBE2D035B2E49"
+				item: "powah:magmator_basic"
+				type: "item"
+			}]
+			title: "Magmator"
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4A0A4602E1D67FA6"]
+			description: ["Calor embaixo, gelo/água em volta."]
+			id: "7A2EBBDD73378335"
+			rewards: [{
+				id: "279821A81FD34DFB"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					id: "57A0E583E804E282"
+					item: "powah:thermo_generator_basic"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3A8BAF6976282070"
+					item: "powah:thermoelectric_plate"
+					type: "item"
+				}
+			]
+			title: "Gerador Termoelétrico"
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7A2EBBDD73378335"]
+			description: ["Energia limpa."]
+			id: "130208CD8808AA18"
+			rewards: [{
+				id: "68A6BC0BDEF2B25A"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [{
+				count: 4L
+				id: "44DAADC9A46A7203"
+				item: "powah:solar_panel_basic"
+				type: "item"
+			}]
+			title: "Painéis Solares"
+			x: 8.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["130208CD8808AA18"]
+			description: ["Mais FE por tick."]
+			id: "66057F7F2241AA4F"
+			rewards: [{
+				id: "6EBCF790FF09E837"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				count: 4L
+				id: "2E3037A803532F79"
+				item: "powah:solar_panel_hardened"
+				type: "item"
+			}]
+			title: "Solares Endurecidos"
+			x: 10.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["66057F7F2241AA4F"]
+			description: ["Tier 4."]
+			id: "2D804D0325088779"
+			rewards: [{
+				id: "51D6E5BA9587B99B"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [{
+				count: 4L
+				id: "26805C7616DC26B2"
+				item: "powah:solar_panel_blazing"
+				type: "item"
+			}]
+			title: "Solares Ardentes"
+			x: 12.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2D804D0325088779"]
+			description: ["Tier 5."]
+			id: "44BD2BA321848C94"
+			rewards: [{
+				id: "064BB1459B9907D5"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [
+				{
+					id: "673E25D5DC7F2667"
+					item: "powah:furnator_niotic"
+					type: "item"
+				}
+				{
+					id: "7685D37D0E5BD447"
+					item: "powah:magmator_niotic"
+					type: "item"
+				}
+			]
+			title: "Geradores Nióticos"
+			x: 14.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["44BD2BA321848C94"]
+			description: ["Tier 6."]
+			id: "367F4A78E6FBB3AA"
+			rewards: [{
+				id: "728063D15DDCC9D6"
+				type: "xp"
+				xp: 275
+			}]
+			tasks: [{
+				count: 4L
+				id: "61531E7409938255"
+				item: "powah:solar_panel_spirited"
+				type: "item"
+			}]
+			title: "Solares Espirituais"
+			x: 16.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7680DBFF4AB047F4"]
+			description: ["Minério radioativo — use picareta de ferro ou melhor."]
+			id: "7F8DCC6141992D6C"
+			rewards: [{
+				id: "71491ED270DA8CE8"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Reator"
+			tasks: [
+				{
+					count: 16L
+					id: "7976935C802A6B07"
+					item: "powah:uraninite_raw"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "65B2CD18EC3CEF37"
+					item: "powah:uraninite"
+					type: "item"
+				}
+			]
+			title: "Uraninite"
+			x: 8.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7F8DCC6141992D6C"]
+			description: ["Multibloco 3x4x3. Queima uraninite."]
+			id: "18941FA0140EEE71"
+			rewards: [{
+				count: 16
+				id: "35D2685CA847DED9"
+				item: "powah:uraninite"
+				type: "item"
+			}]
+			tasks: [{
+				count: 36L
+				id: "665206267DDE7BE1"
+				item: "powah:reactor_basic"
+				type: "item"
+			}]
+			title: "Reator Básico"
+			x: 10.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["18941FA0140EEE71"]
+			description: ["Mais energia, mais calor."]
+			id: "4E1F272583A6D860"
+			rewards: [{
+				id: "6F8D4BF33BCAF378"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				count: 36L
+				id: "4325EF3939D9C6A7"
+				item: "powah:reactor_hardened"
+				type: "item"
+			}]
+			title: "Reator Endurecido"
+			x: 12.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4E1F272583A6D860"]
+			description: ["Resfrie com gelo ou neve."]
+			id: "6FBBCA6438235611"
+			rewards: [{
+				id: "7733712337351B32"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [{
+				count: 36L
+				id: "02F2CFAE68975FC3"
+				item: "powah:reactor_blazing"
+				type: "item"
+			}]
+			title: "Reator Ardente"
+			x: 14.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6FBBCA6438235611"]
+			description: ["Tier 5."]
+			id: "30AE7DACAB52CEF2"
+			rewards: [{
+				id: "6D3155279A6C71C4"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				count: 36L
+				id: "1A6A144D26705A3C"
+				item: "powah:reactor_niotic"
+				type: "item"
+			}]
+			title: "Reator Niótico"
+			x: 16.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["30AE7DACAB52CEF2"]
+			description: ["Tier 6."]
+			id: "4A4F734276776041"
+			rewards: [{
+				id: "1B5B9B5B4EF9C1BB"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				count: 36L
+				id: "63D4AEC1D1245706"
+				item: "powah:reactor_spirited"
+				type: "item"
+			}]
+			title: "Reator Espiritual"
+			x: 18.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["17593C608A35FF1B"]
+			description: ["Bateria simples."]
+			id: "3061622B257E52E7"
+			rewards: [{
+				id: "59A65FBFE098F105"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Armazenamento e Transmissão"
+			tasks: [
+				{
+					id: "0F33AC816FD1D2D5"
+					item: "powah:energy_cell_starter"
+					type: "item"
+				}
+				{
+					id: "2491280E19624D15"
+					item: "powah:energy_cell_basic"
+					type: "item"
+				}
+			]
+			title: "Célula de Energia"
+			x: 6.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3061622B257E52E7"]
+			description: ["Tier 3 e 4."]
+			id: "7AA93988842F56BD"
+			rewards: [{
+				id: "5D2531DE77800846"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [
+				{
+					id: "19E6C7924DBE1C3C"
+					item: "powah:energy_cell_hardened"
+					type: "item"
+				}
+				{
+					id: "381D9D6F7ED60B80"
+					item: "powah:energy_cell_blazing"
+					type: "item"
+				}
+			]
+			title: "Células Melhores"
+			x: 8.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7AA93988842F56BD"]
+			description: ["Energia compartilhada entre canais, em qualquer lugar."]
+			id: "207F23951E196AE6"
+			rewards: [{
+				id: "6723F31E017B1480"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					id: "2F56A6ABD3072133"
+					item: "powah:ender_cell_basic"
+					type: "item"
+				}
+				{
+					id: "52D5C82A2B5DC469"
+					item: "powah:ender_cell_hardened"
+					type: "item"
+				}
+			]
+			title: "Células do Ender"
+			x: 10.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["207F23951E196AE6"]
+			description: ["Carrega os itens do seu inventário sem fio."]
+			id: "53A757C80D9B89D5"
+			rewards: [{
+				id: "6A7B41C0CBC11F14"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [{
+				id: "33A5AB937D470F6C"
+				item: "powah:player_transmitter_basic"
+				type: "item"
+			}]
+			title: "Transmissor de Jogador"
+			x: 12.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["53A757C80D9B89D5"]
+			description: ["Tier 5 e 6."]
+			id: "3535E7161F208C10"
+			rewards: [{
+				id: "265D08BD63913DB8"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "0D23CFA9FD9A8DF3"
+					item: "powah:energy_cell_niotic"
+					type: "item"
+				}
+				{
+					id: "0582D40F57693523"
+					item: "powah:energy_cell_spirited"
+					type: "item"
+				}
+			]
+			title: "Células Espirituais"
+			x: 14.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3535E7161F208C10"]
+			description: ["Vincula o transmissor a você."]
+			id: "41F80A80CE74F120"
+			rewards: [{
+				id: "25EAF9604B59D747"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [{
+				id: "00DCB712896E2D0A"
+				item: "powah:player_aerial_pearl"
+				type: "item"
+			}]
+			title: "Pérola Aérea"
+			x: 16.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["41F80A80CE74F120"]
+			description: ["Arremesse raios. Sério."]
+			id: "74CD1E358BF34D6A"
+			rewards: [{
+				id: "5CE9AD39387408F0"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [{
+				count: 8L
+				id: "358914B9100FE2ED"
+				item: "powah:charged_snowball"
+				type: "item"
+			}]
+			title: "Bola de Neve Carregada"
+			x: 18.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"31500D126F7E1E80"
+				"6C149DFBD6FEE7FE"
+				"367F4A78E6FBB3AA"
+				"4A4F734276776041"
+				"74CD1E358BF34D6A"
+			]
+			description: [
+				"&eOBJETIVO FINAL POWAH&r"
+				"Reator Nitro completo, 4 células nitro, 8 solares nitro, transmissor e célula ender nitro, 8 hastes nitro e 16 blocos de cristal nitro."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "21818E5E5F799E4A"
+			rewards: [{
+				id: "63FE7367475F10F0"
+				type: "xp_levels"
+				xp_levels: 80
+			}]
+			shape: "octagon"
+			size: 2.5d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					count: 36L
+					id: "1DF14E2AB82365A9"
+					item: "powah:reactor_nitro"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1C3F6E8032CAEC56"
+					item: "powah:energy_cell_nitro"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1430C8EA66F831C9"
+					item: "powah:solar_panel_nitro"
+					type: "item"
+				}
+				{
+					id: "5C4ABC355F77BA87"
+					item: "powah:player_transmitter_nitro"
+					type: "item"
+				}
+				{
+					id: "7863988B06508313"
+					item: "powah:ender_cell_nitro"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2BC3C5A0D225F089"
+					item: "powah:energizing_rod_nitro"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "2604B2C7E5881AF6"
+					item: "powah:nitro_crystal_block"
+					type: "item"
+				}
+			]
+			title: "&e&lPotência Nitro"
+			x: 21.5d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Energia em escala absurda, tier por tier."]
+	title: "&ePowah"
+}

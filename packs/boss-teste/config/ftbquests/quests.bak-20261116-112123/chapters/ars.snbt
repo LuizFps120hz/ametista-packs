@@ -1,0 +1,2076 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ars"
+	group: "5EAE308D346065D4"
+	icon: "ars_nouveau:archmage_spell_book"
+	id: "0772A1F000AC15F1"
+	order_index: 0
+	quest_links: [{
+		id: "11050E67A1382FFF"
+		linked_quest: "0DB831C1C72F3378"
+		shape: "rsquare"
+		x: -3.0d
+		y: 0.0d
+	}]
+	quests: [
+		{
+			dependencies: ["0DB831C1C72F3378"]
+			description: [
+				"No Ars Nouveau você monta feitiços combinando &dglifos&r: uma &dforma&r (Projétil, Toque, Si mesmo) + &defeitos&r + &daumentos&r."
+				"O &dWorn Notebook&r é a documentação completa do mod — leia!"
+			]
+			id: "08F56423E839B0A7"
+			rewards: [{
+				count: 8
+				id: "43BB1DF0A7062C50"
+				item: "ars_nouveau:source_gem"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "295569EA49373A3E"
+					item: "ars_nouveau:novice_spell_book"
+					type: "item"
+				}
+				{
+					id: "086375D73E36EE51"
+					item: "ars_nouveau:worn_notebook"
+					type: "item"
+				}
+			]
+			title: "Livro de Feitiços"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["08F56423E839B0A7"]
+			description: ["Lápis ou ametista viram Source Gems na Imbuement Chamber."]
+			id: "74FF1FAD3F8686F1"
+			rewards: [{
+				id: "1FE1D638ABC6C821"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Primeiros Feitiços"
+			tasks: [{
+				count: 16L
+				id: "1561A757256552B2"
+				item: "ars_nouveau:source_gem"
+				type: "item"
+			}]
+			title: "Gemas de Fonte"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["74FF1FAD3F8686F1"]
+			description: ["Aprenda glifos novos aqui."]
+			id: "0E8A81B6594D1C7F"
+			rewards: [{
+				id: "5F0BFCA441F50589"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				id: "4E86209FDAB6D244"
+				item: "ars_nouveau:scribes_table"
+				type: "item"
+			}]
+			title: "Mesa do Escriba"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0E8A81B6594D1C7F"]
+			description: ["As três formas básicas de feitiço."]
+			id: "1E1FCC6989B50D37"
+			rewards: [{
+				id: "02D231D114BCB657"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					id: "328F0C22A1422A0D"
+					item: "ars_nouveau:glyph_projectile"
+					type: "item"
+				}
+				{
+					id: "3E863225759E99E3"
+					item: "ars_nouveau:glyph_touch"
+					type: "item"
+				}
+				{
+					id: "4E6BD67D4C3B87E3"
+					item: "ars_nouveau:glyph_self"
+					type: "item"
+				}
+			]
+			title: "Formas"
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1E1FCC6989B50D37"]
+			description: ["Quebrar, ferir e iluminar."]
+			id: "59BAAB306135B46E"
+			rewards: [{
+				id: "7933636354F0BE4C"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					id: "340B34B706987300"
+					item: "ars_nouveau:glyph_break"
+					type: "item"
+				}
+				{
+					id: "718503DA73A74735"
+					item: "ars_nouveau:glyph_harm"
+					type: "item"
+				}
+				{
+					id: "574956DCE21831DC"
+					item: "ars_nouveau:glyph_light"
+					type: "item"
+				}
+			]
+			title: "Efeitos Básicos"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["59BAAB306135B46E"]
+			description: ["Deixe feitiços mais fortes, maiores e mais longos."]
+			id: "08CB1F54E3569D50"
+			rewards: [{
+				id: "2F0C6CE2DE5C14C0"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "08FF863B9E9405E2"
+					item: "ars_nouveau:glyph_amplify"
+					type: "item"
+				}
+				{
+					id: "441AA379E085A60D"
+					item: "ars_nouveau:glyph_aoe"
+					type: "item"
+				}
+				{
+					id: "5201D1CDE03C7E8E"
+					item: "ars_nouveau:glyph_extend_time"
+					type: "item"
+				}
+			]
+			title: "Aumentos"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["08CB1F54E3569D50"]
+			description: ["Guarde feitiços para usar em máquinas."]
+			id: "2AD728B01DB18E10"
+			rewards: [{
+				id: "649C25EDAAF055E7"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "5563A300A9EF2C8C"
+					item: "ars_nouveau:blank_parchment"
+					type: "item"
+				}
+				{
+					id: "0DCDAB2596698092"
+					item: "ars_nouveau:spell_parchment"
+					type: "item"
+				}
+			]
+			title: "Pergaminhos"
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2AD728B01DB18E10"]
+			description: ["Cria essências e gemas com Source."]
+			id: "66DAE3C04698CA0F"
+			rewards: [{
+				id: "04348C70155AB6B7"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [
+				{
+					id: "087DD79DF43673D3"
+					item: "ars_nouveau:imbuement_chamber"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4701CDC087A57888"
+					item: "ars_nouveau:arcane_pedestal"
+					type: "item"
+				}
+			]
+			title: "Câmara de Imbuição"
+			x: 14.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["66DAE3C04698CA0F"]
+			description: ["Outras formas de lançar feitiços."]
+			id: "265A8AF7B9C3F849"
+			rewards: [{
+				id: "28C8580E892684A2"
+				type: "xp"
+				xp: 275
+			}]
+			tasks: [
+				{
+					id: "575CEC9C486E9623"
+					item: "ars_nouveau:wand"
+					type: "item"
+				}
+				{
+					id: "415D99598B3556B8"
+					item: "ars_nouveau:caster_tome"
+					type: "item"
+				}
+			]
+			title: "Varinha e Tomo"
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["08F56423E839B0A7"]
+			description: ["A energia mágica do mod."]
+			id: "40EBC4D6782F0DAF"
+			rewards: [{
+				id: "1B4434CA09692CD6"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Fonte (Source)"
+			tasks: [{
+				count: 4L
+				id: "257C9D553E0F013E"
+				item: "ars_nouveau:source_jar"
+				type: "item"
+			}]
+			title: "Jarras de Fonte"
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["40EBC4D6782F0DAF"]
+			description: ["Queime combustível para gerar Source."]
+			id: "2A81DD113C5133DA"
+			rewards: [{
+				id: "620388784C60AECE"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				id: "318FDB3CA01CB9BD"
+				item: "ars_nouveau:volcanic_sourcelink"
+				type: "item"
+			}]
+			title: "Sourcelink Vulcânico"
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2A81DD113C5133DA"]
+			description: ["Plantas crescendo por perto geram Source."]
+			id: "485AB465B7F30F03"
+			rewards: [{
+				id: "09654C8AD082015C"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "2F50E3831A763093"
+				item: "ars_nouveau:agronomic_sourcelink"
+				type: "item"
+			}]
+			title: "Sourcelink Agronômico"
+			x: 6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["485AB465B7F30F03"]
+			description: ["Coma comidas... digo, jogue comida dentro."]
+			id: "41A85E58ED84FC01"
+			rewards: [{
+				id: "221491EF2460C261"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [{
+				id: "0DB7D7E6EFC59CA0"
+				item: "ars_nouveau:mycelial_sourcelink"
+				type: "item"
+			}]
+			title: "Sourcelink Micelial"
+			x: 8.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["41A85E58ED84FC01"]
+			description: ["Mobs morrendo por perto geram Source."]
+			id: "4E848BD5DB42FE5E"
+			rewards: [{
+				id: "5D5424C49343E27F"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "5CEF6D2C1B519F4E"
+				item: "ars_nouveau:vitalic_sourcelink"
+				type: "item"
+			}]
+			title: "Sourcelink Vital"
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4E848BD5DB42FE5E"]
+			description: ["Poções viram Source."]
+			id: "0164C450A1086BCF"
+			rewards: [{
+				id: "1D80C031B9AA8F0C"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [{
+				id: "446E740AD0F9EA30"
+				item: "ars_nouveau:alchemical_sourcelink"
+				type: "item"
+			}]
+			title: "Sourcelink Alquímico"
+			x: 12.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0164C450A1086BCF"]
+			description: ["Transporte Source sem fios."]
+			id: "13D2843AA2AA243D"
+			rewards: [{
+				id: "511FFE47F95CBFED"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [
+				{
+					id: "20C665FE56C98D78"
+					item: "ars_nouveau:relay"
+					type: "item"
+				}
+				{
+					id: "13DE5C425B87645A"
+					item: "ars_nouveau:relay_splitter"
+					type: "item"
+				}
+				{
+					id: "03CE42E5D89214A8"
+					item: "ars_nouveau:relay_collector"
+					type: "item"
+				}
+				{
+					id: "781DD098853D4CF9"
+					item: "ars_nouveau:relay_deposit"
+					type: "item"
+				}
+			]
+			title: "Relés"
+			x: 14.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["13D2843AA2AA243D"]
+			description: ["Muita Source guardada."]
+			id: "4335D363538310A7"
+			rewards: [{
+				count: 4
+				id: "47391A8BC479ADF5"
+				item: "ars_nouveau:source_gem_block"
+				type: "item"
+			}]
+			tasks: [{
+				count: 16L
+				id: "25DD34AD34C0A0B9"
+				item: "ars_nouveau:source_gem_block"
+				type: "item"
+			}]
+			title: "Reserva Mágica"
+			x: 16.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["66DAE3C04698CA0F"]
+			description: ["Os quatro elementos."]
+			id: "4A4DCC3656EEAF7F"
+			rewards: [{
+				id: "3B64C29336EC46B8"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Essências e Aparato"
+			tasks: [
+				{
+					id: "3264F8D0428B1A14"
+					item: "ars_nouveau:fire_essence"
+					type: "item"
+				}
+				{
+					id: "70088B1913CB6937"
+					item: "ars_nouveau:water_essence"
+					type: "item"
+				}
+				{
+					id: "7D7456BD98221BE7"
+					item: "ars_nouveau:earth_essence"
+					type: "item"
+				}
+				{
+					id: "238FE8CA87FC91C2"
+					item: "ars_nouveau:air_essence"
+					type: "item"
+				}
+			]
+			title: "Essências Elementais"
+			x: 16.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4A4DCC3656EEAF7F"]
+			description: ["Abjuração, conjuração e manipulação."]
+			id: "2BB9A68E86F21260"
+			rewards: [{
+				id: "49496FFFB246B852"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [
+				{
+					id: "055598BB65136636"
+					item: "ars_nouveau:abjuration_essence"
+					type: "item"
+				}
+				{
+					id: "70A26293C6B326B3"
+					item: "ars_nouveau:conjuration_essence"
+					type: "item"
+				}
+				{
+					id: "31AB40FA5B03282B"
+					item: "ars_nouveau:manipulation_essence"
+					type: "item"
+				}
+			]
+			title: "Essências de Escola"
+			x: 18.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2BB9A68E86F21260"]
+			description: ["Aparato sobre o Arcane Core com pedestais ao redor."]
+			id: "092C95128702F711"
+			rewards: [{
+				id: "2E0285C7B9D17438"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.3d
+			tasks: [
+				{
+					id: "7AFFD0EFB2549116"
+					item: "ars_nouveau:enchanting_apparatus"
+					type: "item"
+				}
+				{
+					id: "2966E7855A9960F3"
+					item: "ars_nouveau:arcane_core"
+					type: "item"
+				}
+			]
+			title: "Aparato de Encantamento"
+			x: 20.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["092C95128702F711"]
+			description: ["Libera glifos de tier 2."]
+			id: "49C5ECFBF595F22C"
+			rewards: [{
+				count: 8
+				id: "2491CF810EBC6A51"
+				item: "ars_nouveau:blank_glyph"
+				type: "item"
+			}]
+			tasks: [{
+				id: "77310479E51A2DD7"
+				item: "ars_nouveau:apprentice_spell_book"
+				type: "item"
+			}]
+			title: "Livro do Mago"
+			x: 22.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["49C5ECFBF595F22C"]
+			description: ["Feitiços mais baratos."]
+			id: "2EAE0BB02E6F81EF"
+			rewards: [{
+				id: "55F772F8A9395DE1"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "76E0A63DEA73069A"
+					item: "ars_nouveau:ring_of_lesser_discount"
+					type: "item"
+				}
+				{
+					id: "612A074684F9D37C"
+					item: "ars_nouveau:ring_of_greater_discount"
+					type: "item"
+				}
+			]
+			title: "Anéis de Desconto"
+			x: 24.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2EAE0BB02E6F81EF"]
+			description: ["Mais mana e regeneração."]
+			id: "5BFCC00894EDCCB4"
+			rewards: [{
+				id: "066AFC36C616D236"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					id: "4063CCF9654C6140"
+					item: "ars_nouveau:amulet_of_mana_boost"
+					type: "item"
+				}
+				{
+					id: "087376386594D8BF"
+					item: "ars_nouveau:amulet_of_mana_regen"
+					type: "item"
+				}
+			]
+			title: "Amuletos de Mana"
+			x: 26.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"5BFCC00894EDCCB4"
+				"18E5B2E5DE463A3D"
+			]
+			description: ["Precisa de uma Estrela do Nether. Libera glifos de tier 3."]
+			id: "6DEF44A18D4BF394"
+			rewards: [{
+				id: "0E3671794CD4E351"
+				type: "xp_levels"
+				xp_levels: 30
+			}]
+			size: 1.3d
+			tasks: [{
+				id: "4BB623A6D3A38300"
+				item: "ars_nouveau:archmage_spell_book"
+				type: "item"
+			}]
+			title: "&5Livro do Arquimago"
+			x: 28.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["092C95128702F711"]
+			description: ["Carrega itens entre baús."]
+			id: "6A4F89B3E231E03B"
+			rewards: [{
+				id: "27A3A9475248043E"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Ajudantes Mágicos"
+			tasks: [{
+				id: "10F6293BDEFA041E"
+				item: "ars_nouveau:starbuncle_charm"
+				type: "item"
+			}]
+			title: "Starbuncle"
+			x: 22.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6A4F89B3E231E03B"]
+			description: ["Crafta itens e poções sozinha."]
+			id: "2E52F408186593C5"
+			rewards: [{
+				id: "531E218D463E093F"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [
+				{
+					id: "46F15A19588A7384"
+					item: "ars_nouveau:wixie_charm"
+					type: "item"
+				}
+				{
+					id: "2D069167B481B2BB"
+					item: "ars_nouveau:wixie_cauldron"
+					type: "item"
+				}
+			]
+			title: "Wixie"
+			x: 24.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2E52F408186593C5"]
+			description: ["Coleta drops de mobs sem matar."]
+			id: "282B2E71D9FCB887"
+			rewards: [{
+				id: "23C7D3B3615BD69C"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					id: "53450B451A044587"
+					item: "ars_nouveau:drygmy_charm"
+					type: "item"
+				}
+				{
+					id: "46B35C532F1A2873"
+					item: "ars_nouveau:drygmy_stone"
+					type: "item"
+				}
+			]
+			title: "Drygmy"
+			x: 26.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["282B2E71D9FCB887"]
+			description: ["Faz plantas crescerem e gera Source."]
+			id: "62F9164B65417992"
+			rewards: [{
+				id: "6CC51E6E7DFF1F60"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					id: "6C45A69902D7E231"
+					item: "ars_nouveau:whirlisprig_charm"
+					type: "item"
+				}
+				{
+					id: "2926D96F03EC1341"
+					item: "ars_nouveau:whirlisprig_flower"
+					type: "item"
+				}
+			]
+			title: "Whirlisprig"
+			x: 28.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["62F9164B65417992"]
+			description: ["Colhe ametista sozinho."]
+			id: "4F41D7386A3AA259"
+			rewards: [{
+				id: "7E7B786EBA1861EF"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "7A91D911970BBB1F"
+				item: "ars_nouveau:amethyst_golem_charm"
+				type: "item"
+			}]
+			title: "Golem de Ametista"
+			x: 30.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4F41D7386A3AA259"]
+			description: ["Um sistema de armazenamento mágico."]
+			id: "5022BAD7F4509243"
+			rewards: [{
+				id: "1A7AB5F5C544A1DE"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					id: "302FDBF1E0EA6367"
+					item: "ars_nouveau:bookwyrm_charm"
+					type: "item"
+				}
+				{
+					id: "1BA6F6E0D972708A"
+					item: "ars_nouveau:storage_lectern"
+					type: "item"
+				}
+			]
+			title: "Bookwyrm"
+			x: 32.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5022BAD7F4509243"]
+			description: ["Vincule ajudantes e relés."]
+			id: "57756B1CFF48C066"
+			rewards: [{
+				id: "59FCB9F0782E3AA6"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [
+				{
+					id: "71934B88473DFB3F"
+					item: "ars_nouveau:dominion_wand"
+					type: "item"
+				}
+				{
+					id: "294F13B3C984C43F"
+					item: "ars_additions:advanced_dominion_wand"
+					type: "item"
+				}
+			]
+			title: "Varinha do Domínio"
+			x: 34.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["49C5ECFBF595F22C"]
+			description: ["Lance feitiços com redstone."]
+			id: "348EB170CFE77729"
+			rewards: [{
+				id: "255DE3EDFDFC3652"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Arcano Aplicado"
+			tasks: [
+				{
+					id: "51978BBF9A51B55B"
+					item: "ars_nouveau:basic_spell_turret"
+					type: "item"
+				}
+				{
+					id: "2630257F12407309"
+					item: "ars_nouveau:spell_turret"
+					type: "item"
+				}
+			]
+			title: "Torres de Feitiço"
+			x: 24.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["348EB170CFE77729"]
+			description: ["Mire e cronometre."]
+			id: "39F60D7CBAADFD2D"
+			rewards: [{
+				id: "294EC99B2166FF13"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [
+				{
+					id: "27E10685E6DB6BF8"
+					item: "ars_nouveau:rotating_spell_turret"
+					type: "item"
+				}
+				{
+					id: "3D7C37E4C6B7ED08"
+					item: "ars_nouveau:timer_spell_turret"
+					type: "item"
+				}
+			]
+			title: "Torres Avançadas"
+			x: 26.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["39F60D7CBAADFD2D"]
+			description: ["Teleporte para um ponto marcado."]
+			id: "62A7493C9122E010"
+			rewards: [{
+				id: "394B0A5AAB7BE85C"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					id: "159DF47E2605D0BA"
+					item: "ars_nouveau:warp_scroll"
+					type: "item"
+				}
+				{
+					id: "2D2D5B64DE165E62"
+					item: "ars_nouveau:stable_warp_scroll"
+					type: "item"
+				}
+			]
+			title: "Pergaminhos de Teleporte"
+			x: 28.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["62A7493C9122E010"]
+			description: ["Um portal permanente entre bases."]
+			id: "65485B8FF19C1A5B"
+			rewards: [{
+				id: "222AEA6D25093806"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [{
+				count: 4L
+				id: "02775431C83D795F"
+				item: "ars_nouveau:portal"
+				type: "item"
+			}]
+			title: "Portal de Warp"
+			x: 30.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["65485B8FF19C1A5B"]
+			description: ["Veja à distância."]
+			id: "1E54365C690F97BB"
+			rewards: [{
+				id: "33800C183BD0CFF0"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "33F8D66D0B185144"
+					item: "ars_nouveau:scryers_oculus"
+					type: "item"
+				}
+				{
+					id: "15A7E2EB5DFD989E"
+					item: "ars_nouveau:scryers_crystal"
+					type: "item"
+				}
+				{
+					id: "766D6AC36CADC3BA"
+					item: "ars_nouveau:scryer_scroll"
+					type: "item"
+				}
+			]
+			title: "Vidência"
+			x: 32.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1E54365C690F97BB"]
+			description: ["Misture e espalhe poções."]
+			id: "2980DF33E9CEDF4D"
+			rewards: [{
+				id: "45FACF9ED15D675E"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					id: "629489640ADAA05E"
+					item: "ars_nouveau:potion_jar"
+					type: "item"
+				}
+				{
+					id: "4A75247B180E48B3"
+					item: "ars_nouveau:potion_melder"
+					type: "item"
+				}
+				{
+					id: "7BB4E87482288874"
+					item: "ars_nouveau:potion_diffuser"
+					type: "item"
+				}
+			]
+			title: "Poções Mágicas"
+			x: 34.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2980DF33E9CEDF4D"]
+			description: ["Armas que lançam feitiços."]
+			id: "4D996981638B5ED1"
+			rewards: [{
+				id: "499F26B658A6D298"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [
+				{
+					id: "7DC821118C9F478E"
+					item: {
+						Count: 1
+						id: "ars_nouveau:enchanters_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "72106A7D10A13C49"
+					item: "ars_nouveau:spell_bow"
+					type: "item"
+				}
+				{
+					id: "2B96EA5C44404E16"
+					item: {
+						Count: 1
+						id: "ars_nouveau:enchanters_shield"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armas Encantadas"
+			x: 36.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["092C95128702F711"]
+			description: ["Coloque um tablet de ritual nele."]
+			id: "2C7221168F01A52A"
+			rewards: [{
+				id: "3134B17CBDCD099E"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Rituais e a Quimera"
+			tasks: [{
+				id: "3E72486AE71C9402"
+				item: "ars_nouveau:ritual_brazier"
+				type: "item"
+			}]
+			title: "Braseiro Ritual"
+			x: 22.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2C7221168F01A52A"]
+			description: ["Pule a noite."]
+			id: "13D3BE6DE6776FB0"
+			rewards: [{
+				id: "06782DB78EC17B56"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				id: "65EFAF2C44FD43D1"
+				item: "ars_nouveau:ritual_sunrise"
+				type: "item"
+			}]
+			title: "Ritual do Amanhecer"
+			x: 24.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["13D3BE6DE6776FB0"]
+			description: ["Mude o clima."]
+			id: "62E1B9210E41ACB3"
+			rewards: [{
+				id: "76B9F1A6E31F6135"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "333C474AD0B3FA1A"
+				item: "ars_nouveau:ritual_cloudshaping"
+				type: "item"
+			}]
+			title: "Ritual das Nuvens"
+			x: 26.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["62E1B9210E41ACB3"]
+			description: ["Voo criativo na área!"]
+			id: "0A6AA13201631390"
+			rewards: [{
+				id: "2DEE34C70138B8A5"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "34800898A7764409"
+				item: "ars_nouveau:ritual_flight"
+				type: "item"
+			}]
+			title: "Ritual do Voo"
+			x: 28.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0A6AA13201631390"]
+			description: ["Fazendas mágicas."]
+			id: "4AD889EA490FE53C"
+			rewards: [{
+				id: "20DC30B889186FEF"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "0957001A3AABD037"
+					item: "ars_nouveau:ritual_fertility"
+					type: "item"
+				}
+				{
+					id: "07A49084BF9189E4"
+					item: "ars_nouveau:ritual_harvest"
+					type: "item"
+				}
+				{
+					id: "0A079802AD10CE25"
+					item: "ars_nouveau:ritual_overgrowth"
+					type: "item"
+				}
+			]
+			title: "Rituais da Natureza"
+			x: 30.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["4AD889EA490FE53C"]
+			description: ["Wildens vivem em florestas de &dArchwood&r."]
+			id: "0AEB4D1DDAB1D650"
+			rewards: [{
+				id: "3B59F21A62D99225"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					id: "40FC66B3FD121C21"
+					item: "ars_nouveau:wilden_horn"
+					type: "item"
+				}
+				{
+					id: "19ED22A91BCD1E45"
+					item: "ars_nouveau:wilden_spike"
+					type: "item"
+				}
+				{
+					id: "1F2BE54A5F20B2B9"
+					item: "ars_nouveau:wilden_wing"
+					type: "item"
+				}
+			]
+			title: "Partes de Wilden"
+			x: 32.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0AEB4D1DDAB1D650"]
+			description: ["Invoca o chefe do mod."]
+			id: "61414C547C81D1CE"
+			rewards: [{
+				id: "7CCAA099D431AE1D"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [{
+				id: "113F4C1632644C07"
+				item: "ars_nouveau:ritual_wilden_summon"
+				type: "item"
+			}]
+			title: "Ritual da Quimera"
+			x: 34.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["61414C547C81D1CE"]
+			description: ["Derrote a Quimera Wilden."]
+			icon: "ars_nouveau:wilden_tribute"
+			id: "461AE55F61F84F82"
+			rewards: [{
+				id: "3A3D02F62BA9EA39"
+				type: "xp_levels"
+				xp_levels: 30
+			}]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				entity: "ars_nouveau:wilden_boss"
+				icon: "ars_nouveau:wilden_tribute"
+				id: "19DAE6DA41BFA17A"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&cA Quimera Wilden"
+			x: 36.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["461AE55F61F84F82"]
+			description: ["O troféu da Quimera."]
+			id: "54537187730F71FC"
+			rewards: [{
+				id: "3DFFB83A92D9772E"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "6ED5008A92D65224"
+				item: "ars_nouveau:wilden_tribute"
+				type: "item"
+			}]
+			title: "Tributo Wilden"
+			x: 38.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2BB9A68E86F21260"]
+			description: ["Armadura focada em mana."]
+			id: "2B83B30B344FE916"
+			rewards: [{
+				id: "3A7B1AFE54C2C742"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Vestes e Addons"
+			tasks: [
+				{
+					id: "22627CBB1E8A4E12"
+					item: {
+						Count: 1
+						id: "ars_nouveau:sorcerer_hood"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "63E3A8F4A10A9F9D"
+					item: {
+						Count: 1
+						id: "ars_nouveau:sorcerer_robes"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4F582ABCA6C6F984"
+					item: {
+						Count: 1
+						id: "ars_nouveau:sorcerer_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6A9944BBEDA776C5"
+					item: {
+						Count: 1
+						id: "ars_nouveau:sorcerer_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Vestes de Feiticeiro"
+			x: 20.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2B83B30B344FE916"]
+			description: ["Equilíbrio entre mana e defesa."]
+			id: "371405C23BEE9B32"
+			rewards: [{
+				id: "53B7B69E1A76DCD3"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [
+				{
+					id: "157D072FB4F1C252"
+					item: {
+						Count: 1
+						id: "ars_nouveau:arcanist_hood"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0FA89F107976C102"
+					item: {
+						Count: 1
+						id: "ars_nouveau:arcanist_robes"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "64269B0451E7E9B1"
+					item: {
+						Count: 1
+						id: "ars_nouveau:arcanist_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7BE2C293D5EE1FE1"
+					item: {
+						Count: 1
+						id: "ars_nouveau:arcanist_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Vestes de Arcanista"
+			x: 22.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["371405C23BEE9B32"]
+			description: ["Para quem luta na linha de frente."]
+			id: "56669487C95BDC45"
+			rewards: [{
+				id: "466557EA4091C38E"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					id: "22A9B612736F8DA3"
+					item: {
+						Count: 1
+						id: "ars_nouveau:battlemage_hood"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2F8F84E43F03EF23"
+					item: {
+						Count: 1
+						id: "ars_nouveau:battlemage_robes"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "22FC757FEAF86385"
+					item: {
+						Count: 1
+						id: "ars_nouveau:battlemage_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "117F89E7817425C4"
+					item: {
+						Count: 1
+						id: "ars_nouveau:battlemage_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Vestes de Mago de Batalha"
+			x: 24.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["56669487C95BDC45"]
+			description: ["Encaixe linhas nas vestes na Alteration Table."]
+			id: "63D40899E2B16DC4"
+			rewards: [{
+				id: "220BE4CF0EBF8039"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					id: "494AC596C15BF404"
+					item: "ars_nouveau:alteration_table"
+					type: "item"
+				}
+				{
+					id: "4FF3BC1D35160CC7"
+					item: "ars_nouveau:thread_spellpower"
+					type: "item"
+				}
+				{
+					id: "229DEE3F7E43A2CA"
+					item: "ars_nouveau:thread_magic_capacity"
+					type: "item"
+				}
+			]
+			title: "Linhas Mágicas"
+			x: 26.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["63D40899E2B16DC4"]
+			description: ["&dArs Elemental&r: turbinam uma escola de magia."]
+			id: "6DFBFF908CA9E715"
+			rewards: [{
+				id: "1B3F961CA6C3518A"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "7F7F5AEB92F76BB9"
+					item: "ars_elemental:fire_focus"
+					type: "item"
+				}
+				{
+					id: "1CA28C4C37397CB0"
+					item: "ars_elemental:water_focus"
+					type: "item"
+				}
+				{
+					id: "77DC3ED389E193DC"
+					item: "ars_elemental:earth_focus"
+					type: "item"
+				}
+				{
+					id: "0559AA2FE24C867B"
+					item: "ars_elemental:air_focus"
+					type: "item"
+				}
+			]
+			title: "Focos Elementais"
+			x: 28.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6DFBFF908CA9E715"]
+			description: ["Material avançado do Ars Elemental."]
+			id: "53E7823E82E285AC"
+			rewards: [{
+				id: "4F85C1FDF8AD7791"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [{
+				id: "0D055C7C20852E6E"
+				item: "ars_elemental:mark_of_mastery"
+				type: "item"
+			}]
+			title: "Marca da Maestria"
+			x: 30.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["53E7823E82E285AC"]
+			description: ["&dArs Additions&r: proteções de uso único."]
+			id: "53CDBD830D07AD6C"
+			rewards: [{
+				id: "5A62794566EF3065"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [
+				{
+					id: "2A4ED870FFFA214D"
+					item: "ars_additions:undying_charm"
+					type: "item"
+				}
+				{
+					id: "233EE3F96912A4D1"
+					item: "ars_additions:fall_prevention_charm"
+					type: "item"
+				}
+				{
+					id: "203F2A18CBEF2D57"
+					item: "ars_additions:fire_resistance_charm"
+					type: "item"
+				}
+			]
+			title: "Amuletos Protetores"
+			x: 32.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["53CDBD830D07AD6C"]
+			description: ["Uma central de teletransporte."]
+			id: "062FF5AD649D9E71"
+			rewards: [{
+				id: "7F2E1AC600CB5D5C"
+				type: "xp"
+				xp: 275
+			}]
+			tasks: [
+				{
+					id: "06281D2569B4CE60"
+					item: "ars_additions:warp_index"
+					type: "item"
+				}
+				{
+					id: "685D8FDBCF72595A"
+					item: "ars_additions:nexus_warp_scroll"
+					type: "item"
+				}
+			]
+			title: "Nexus de Warp"
+			x: 34.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["49C5ECFBF595F22C"]
+			description: ["&dArs Technica&r: magia com engrenagens do Create."]
+			id: "04ACC08F25EA98B3"
+			rewards: [{
+				id: "2AA7B42AC89EDFFD"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Addons: Ars Technica e Extended Glyphs"
+			tasks: [
+				{
+					id: "69A3CA744B8698F0"
+					item: "ars_technica:source_engine"
+					type: "item"
+				}
+				{
+					id: "1B1F1688CE746809"
+					item: "ars_technica:arcane_gear"
+					type: "item"
+				}
+			]
+			title: "Motor de Fonte"
+			x: 24.5d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"04ACC08F25EA98B3"
+				"54EC6DA527F680D8"
+			]
+			description: ["Mecanismo de precisão encantado."]
+			id: "11A20B736A3F4AC8"
+			rewards: [{
+				id: "766D56EDBF2E61EB"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [
+				{
+					id: "27E74EAE0ABF1E79"
+					item: "ars_technica:calibrated_precision_mechanism"
+					type: "item"
+				}
+				{
+					id: "2FB457C1A5ED7450"
+					item: "ars_technica:runic_spanner"
+					type: "item"
+				}
+			]
+			title: "Mecanismo Calibrado"
+			x: 26.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["11A20B736A3F4AC8"]
+			description: ["Feitiços que prensam, polem, aquecem e centrifugam."]
+			id: "575F58AE1EE08E78"
+			rewards: [{
+				id: "79EC431505795BCF"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					id: "0A106BCD927A6AE4"
+					item: "ars_technica:glyph_press"
+					type: "item"
+				}
+				{
+					id: "56E7FF47977C8E21"
+					item: "ars_technica:glyph_polish"
+					type: "item"
+				}
+				{
+					id: "056CE52FBB457096"
+					item: "ars_technica:glyph_superheat"
+					type: "item"
+				}
+				{
+					id: "71E72708D8D2DCB8"
+					item: "ars_technica:glyph_whirl"
+					type: "item"
+				}
+			]
+			title: "Glifos Industriais"
+			x: 28.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["575F58AE1EE08E78"]
+			description: ["Armadura tecno-mágica."]
+			id: "01FB42AF1D03C400"
+			rewards: [{
+				id: "08D2BF87B5D4EFF9"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					id: "71598E37B96B8050"
+					item: {
+						Count: 1
+						id: "ars_technica:technomancer_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "624FCD57A37B549C"
+					item: {
+						Count: 1
+						id: "ars_technica:technomancer_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "782CA70D5A0453D1"
+					item: {
+						Count: 1
+						id: "ars_technica:technomancer_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3AF60809A9044597"
+					item: {
+						Count: 1
+						id: "ars_technica:technomancer_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Tecnomante"
+			x: 30.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["01FB42AF1D03C400"]
+			description: ["Transmute itens e carregue uma fábrica no bolso."]
+			id: "6132AB3938AEFD6F"
+			rewards: [{
+				id: "65D75AF825D7ABFA"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "0B536CA42AF95150"
+					item: "ars_technica:transmutation_focus"
+					type: "item"
+				}
+				{
+					id: "553ACB134108F125"
+					item: "ars_technica:pocket_factory_disc"
+					type: "item"
+				}
+			]
+			title: "Foco de Transmutação"
+			x: 32.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["6132AB3938AEFD6F"]
+			description: ["&dArs Extended Glyphs&r: tábuas de poder elemental."]
+			id: "2BB53ECB3EAE764E"
+			rewards: [{
+				id: "05ED3525A765F27E"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					id: "7F3E7720C3A9E9E7"
+					item: "ars_extended_glyphs:blank_tablet"
+					type: "item"
+				}
+				{
+					id: "511C3B0062562918"
+					item: "ars_extended_glyphs:fire_tablet"
+					type: "item"
+				}
+				{
+					id: "2F0BB493FF8292BE"
+					item: "ars_extended_glyphs:water_tablet"
+					type: "item"
+				}
+				{
+					id: "50558BAB8103F212"
+					item: "ars_extended_glyphs:earth_tablet"
+					type: "item"
+				}
+				{
+					id: "7BA87EC60EB1CE5B"
+					item: "ars_extended_glyphs:air_tablet"
+					type: "item"
+				}
+			]
+			title: "Tábuas Elementais"
+			x: 34.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["2BB53ECB3EAE764E"]
+			description: ["Marque casa e volte com um feitiço."]
+			id: "0079FA7EE6284344"
+			rewards: [{
+				id: "1FC9FE7824A05687"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [
+				{
+					id: "3B274164D1396B85"
+					item: "ars_extended_glyphs:glyph_sethome"
+					type: "item"
+				}
+				{
+					id: "227E53E50E2C063F"
+					item: "ars_extended_glyphs:glyph_returnhome"
+					type: "item"
+				}
+				{
+					id: "03435F3D5CB3E0FC"
+					item: "ars_extended_glyphs:glyph_above"
+					type: "item"
+				}
+			]
+			title: "Glifos de Viagem"
+			x: 36.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["0079FA7EE6284344"]
+			description: ["Pedra mágica refinada."]
+			id: "33769ABD933A45EF"
+			rewards: [{
+				id: "4402AB2AA727C58F"
+				type: "xp"
+				xp: 275
+			}]
+			tasks: [
+				{
+					id: "6F5BCFB74255D4ED"
+					item: "ars_extended_glyphs:magestone"
+					type: "item"
+				}
+				{
+					id: "7C89698E1170DF62"
+					item: "ars_extended_glyphs:refined_magestone"
+					type: "item"
+				}
+			]
+			title: "Magestone"
+			x: 38.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["33769ABD933A45EF"]
+			description: ["O melhor anel de desconto e o amuleto de mana maior."]
+			id: "24883A02C6EB0C7F"
+			rewards: [{
+				id: "44BB7451EA3D6607"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [
+				{
+					id: "156A2DECB088FE1A"
+					item: "ars_extended_glyphs:ring_of_greatest_discount"
+					type: "item"
+				}
+				{
+					id: "511FAEC69345D0B9"
+					item: "ars_extended_glyphs:amulet_of_greater_mana_power"
+					type: "item"
+				}
+			]
+			title: "Desconto Supremo"
+			x: 40.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["24883A02C6EB0C7F"]
+			description: ["&dArs Conflux&r: feitiços que afetam aliados próximos."]
+			id: "0C5A283A5B130C78"
+			rewards: [{
+				id: "228CDA46B9C4396C"
+				type: "xp"
+				xp: 325
+			}]
+			tasks: [
+				{
+					id: "38556A5346764BF9"
+					item: "ars_conflux:glyph_nearby_allies"
+					type: "item"
+				}
+				{
+					id: "4F841505C8D92DF1"
+					item: "ars_conflux:glyph_propagate_nearby_allies"
+					type: "item"
+				}
+			]
+			title: "Feitiços de Grupo"
+			x: 42.5d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"6DEF44A18D4BF394"
+				"4FF3D91B39B270E6"
+			]
+			description: ["&dMowzie's Nouveau&r: os poderes do Umvuthi como glifos."]
+			id: "0CB59FB865359CE1"
+			rewards: [{
+				id: "6263D9D6998272DF"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Addons: Glifos dos Chefes"
+			tasks: [
+				{
+					id: "54A19C2001DDCB02"
+					item: "mowzies_nouveau:glyph_solar_beam"
+					type: "item"
+				}
+				{
+					id: "6D5C73C258498728"
+					item: "mowzies_nouveau:glyph_sunstrike"
+					type: "item"
+				}
+				{
+					id: "643D3F28110047CA"
+					item: "mowzies_nouveau:glyph_supernova"
+					type: "item"
+				}
+			]
+			title: "Glifos do Sol"
+			x: 30.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"0CB59FB865359CE1"
+				"0B5B38FF6A5DFB39"
+			]
+			description: ["Poderes do Frostmaw e do Sculptor."]
+			id: "3AFD777CD806F522"
+			rewards: [{
+				id: "399A39753572ED19"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [
+				{
+					id: "3A354D35BA60DFD1"
+					item: "mowzies_nouveau:glyph_ice_breath"
+					type: "item"
+				}
+				{
+					id: "544C9BE765F335C7"
+					item: "mowzies_nouveau:glyph_ice_ball"
+					type: "item"
+				}
+				{
+					id: "343C3B41E4071B18"
+					item: "mowzies_nouveau:glyph_rock_sling"
+					type: "item"
+				}
+				{
+					id: "7E1CB74010E52B2B"
+					item: "mowzies_nouveau:glyph_pillar_rise"
+					type: "item"
+				}
+			]
+			title: "Glifos do Gelo e da Terra"
+			x: 32.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"3AFD777CD806F522"
+				"3C84233E3C6C8EDD"
+			]
+			description: ["&dBOMD Nouveau&r: os ataques do Night Lich."]
+			id: "39F2C58C9EB5150D"
+			rewards: [{
+				id: "5D41888D48D7CA23"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					id: "34C20F619690DE7F"
+					item: "bomd_nouveau:glyph_lich_comet"
+					type: "item"
+				}
+				{
+					id: "1417A0FEEB93AC61"
+					item: "bomd_nouveau:glyph_lich_missile"
+					type: "item"
+				}
+			]
+			title: "Glifos do Lich"
+			x: 34.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"39F2C58C9EB5150D"
+				"28CAF25D4F15D9A3"
+			]
+			description: ["Obsidilith e Gauntlet."]
+			id: "6D8A4ACADD8381ED"
+			rewards: [{
+				id: "674F775352BB27B3"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					id: "7739608C4345DEC9"
+					item: "bomd_nouveau:glyph_obsidian_spikes"
+					type: "item"
+				}
+				{
+					id: "24B1DDC55294319A"
+					item: "bomd_nouveau:glyph_obsidian_burst"
+					type: "item"
+				}
+				{
+					id: "7F764A10FD1A21A7"
+					item: "bomd_nouveau:glyph_gauntlet_laser"
+					type: "item"
+				}
+			]
+			title: "Glifos da Obsidiana"
+			x: 36.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"6D8A4ACADD8381ED"
+				"75E8868B8F5FB579"
+			]
+			description: ["Os ataques da Void Blossom."]
+			id: "6F9F73882D0A8B8F"
+			rewards: [{
+				id: "1E8AE26BED6DD845"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "034C9F3FD7A6B794"
+					item: "bomd_nouveau:glyph_petal_blade"
+					type: "item"
+				}
+				{
+					id: "6B0BF9CDB5252D30"
+					item: "bomd_nouveau:glyph_spore_ball"
+					type: "item"
+				}
+			]
+			title: "Glifos da Flor do Vazio"
+			x: 38.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"6F9F73882D0A8B8F"
+				"129ECD09A3E6220F"
+			]
+			description: ["&dAquamirae Nouveau&r: magia do Ice Maze."]
+			id: "03BC659133600D4D"
+			rewards: [{
+				id: "67ABB73DD16890B9"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					id: "6DF267B5C018D4C1"
+					item: "aquamirae_nouveau:glyph_maze_rose"
+					type: "item"
+				}
+				{
+					id: "45696C8F44823DB4"
+					item: "aquamirae_nouveau:glyph_terrible_chakram"
+					type: "item"
+				}
+				{
+					id: "6B2EE8EFDA884649"
+					item: "aquamirae_nouveau:glyph_eel_bite"
+					type: "item"
+				}
+			]
+			title: "Glifos das Profundezas"
+			x: 40.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"03BC659133600D4D"
+				"08A05B45626E7A4E"
+			]
+			description: ["O poder da capitã."]
+			id: "55CB7F0AD939819C"
+			rewards: [{
+				id: "22A6186090BCC734"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [
+				{
+					id: "714BA7DB481E60EC"
+					item: "aquamirae_nouveau:glyph_cornelia_vortex"
+					type: "item"
+				}
+				{
+					id: "060B4BA6BA51E3C5"
+					item: "aquamirae_nouveau:glyph_fury_of_the_depths"
+					type: "item"
+				}
+			]
+			title: "Vórtice de Cornelia"
+			x: 42.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"265A8AF7B9C3F849"
+				"4335D363538310A7"
+				"6DEF44A18D4BF394"
+				"57756B1CFF48C066"
+				"4D996981638B5ED1"
+				"54537187730F71FC"
+				"062FF5AD649D9E71"
+				"0C5A283A5B130C78"
+				"55CB7F0AD939819C"
+			]
+			description: [
+				"&dOBJETIVO FINAL ARS NOUVEAU&r"
+				"Livro do Arquimago, 2 tributos da Quimera, 64 blocos de source gem, anel de desconto maior, cinto de presentes instáveis e a Marca da Maestria."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "0CAF0D0C175AA61A"
+			rewards: [{
+				id: "2CD75A4EAD1F905F"
+				type: "xp_levels"
+				xp_levels: 80
+			}]
+			shape: "octagon"
+			size: 2.5d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					id: "2FE3B1ED21078449"
+					item: "ars_nouveau:archmage_spell_book"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7C499E233CCB151D"
+					item: "ars_nouveau:wilden_tribute"
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "5F658FD7215E57FB"
+					item: "ars_nouveau:source_gem_block"
+					type: "item"
+				}
+				{
+					id: "01C8661A1433697F"
+					item: "ars_nouveau:ring_of_greater_discount"
+					type: "item"
+				}
+				{
+					id: "6CCBAEE91E4811F0"
+					item: "ars_nouveau:belt_of_unstable_gifts"
+					type: "item"
+				}
+				{
+					id: "3B7BB566D28A837A"
+					item: "ars_elemental:mark_of_mastery"
+					type: "item"
+				}
+			]
+			title: "&d&lArquimago Supremo"
+			x: 45.5d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Monte seus próprios feitiços com glifos."]
+	title: "&dArs Nouveau"
+}

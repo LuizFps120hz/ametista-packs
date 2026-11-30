@@ -1,0 +1,767 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "dificuldade"
+	group: "5F91526D4C36ACB0"
+	icon: "minecraft:wither_skeleton_skull"
+	id: "2F60394686D67904"
+	order_index: 1
+	quest_links: [{
+		id: "409462F8E8972233"
+		linked_quest: "18B97EA127514771"
+		shape: "rsquare"
+		x: -3.0d
+		y: 0.0d
+	}]
+	quests: [
+		{
+			dependencies: ["18B97EA127514771"]
+			description: [
+				"Neste mundo, todo mob tem &cnível&r. Perto do spawn eles são nível 1; a cada &e~125 blocos&r de distância sobem um nível, e cavernas fundas somam mais um pouco."
+				"Cada nível dá &c+4% de vida&r e &c+2,5% de dano&r. Chefes têm um nível mínimo próprio e crescem mais devagar."
+				"Este capítulo é opcional: cada conquista libera um &4desafio&r. Resgatar a recompensa de nível sobe o nível de &ltodos&r os mobs do mundo — em troca, recompensas melhores."
+				""
+				"&7Olhe para um mob para ver o nível dele. O nível atual do mundo: /autoleveling level get"
+			]
+			icon: "minecraft:wither_skeleton_skull"
+			id: "20781AA114A4102B"
+			rewards: [{
+				id: "21C5353392D3CBB6"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "5D8DE0AC55D1A88E"
+				type: "checkmark"
+			}]
+			title: "O Mundo Reage"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"20781AA114A4102B"
+				"49AA5E586DFFC394"
+			]
+			description: [
+				"Você abriu o Nether. Os mobs sentiram."
+				"&cResgatar a recompensa de nível é permanente e vale para o mundo inteiro.&r Só clique quando o grupo estiver pronto."
+			]
+			icon: "minecraft:netherrack"
+			id: "27D1E4F3D2626619"
+			rewards: [
+				{
+					command: "/autoleveling level add 15"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:wither_skeleton_skull"
+					id: "58E44715C336D408"
+					silent: true
+					team_reward: true
+					title: "&c+15 níveis em todos os mobs"
+					type: "command"
+				}
+				{
+					command: "/tellraw @a [\"\",{\"text\":\"☠ \",\"color\":\"dark_red\"},{\"text\":\"{p}\",\"color\":\"gold\"},{\"text\":\" aceitou o desafio: Fogo e Enxofre (+15 níveis nos mobs)\",\"color\":\"red\"}]"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:bell"
+					id: "72DDCFD35336632F"
+					silent: true
+					team_reward: true
+					title: "&7Anúncio no chat"
+					type: "command"
+				}
+				{
+					count: 4
+					id: "26904C6C98670F4F"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "322F45557485C1A2"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "&7Primeiros Desafios"
+			tasks: [{
+				id: "4126FDEBB71C16F3"
+				type: "checkmark"
+			}]
+			title: "Fogo e Enxofre"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"27D1E4F3D2626619"
+				"51C2B3081DEA689B"
+			]
+			description: [
+				"O dragão caiu e o mundo inteiro ficou mais atento a você."
+				"&cResgatar a recompensa de nível é permanente e vale para o mundo inteiro.&r Só clique quando o grupo estiver pronto."
+			]
+			icon: "minecraft:dragon_head"
+			id: "6606D49A0C20970F"
+			rewards: [
+				{
+					command: "/autoleveling level add 30"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:wither_skeleton_skull"
+					id: "0D6BA548C8E7BB40"
+					silent: true
+					team_reward: true
+					title: "&c+30 níveis em todos os mobs"
+					type: "command"
+				}
+				{
+					command: "/tellraw @a [\"\",{\"text\":\"☠ \",\"color\":\"dark_red\"},{\"text\":\"{p}\",\"color\":\"gold\"},{\"text\":\" aceitou o desafio: A Queda do Dragão (+30 níveis nos mobs)\",\"color\":\"red\"}]"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:bell"
+					id: "1B1A199227C3102A"
+					silent: true
+					team_reward: true
+					title: "&7Anúncio no chat"
+					type: "command"
+				}
+				{
+					count: 4
+					id: "58E1D34FF761539A"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "0D5E2A09DB0CC9C4"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [{
+				id: "5BB8E73BB0FC1725"
+				type: "checkmark"
+			}]
+			title: "A Queda do Dragão"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6606D49A0C20970F"
+				"18E5B2E5DE463A3D"
+			]
+			description: [
+				"O Wither era uma ameaça. Agora ele é a régua."
+				"&cResgatar a recompensa de nível é permanente e vale para o mundo inteiro.&r Só clique quando o grupo estiver pronto."
+			]
+			icon: "minecraft:wither_rose"
+			id: "34947D60A17B3C8F"
+			rewards: [
+				{
+					command: "/autoleveling level add 30"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:wither_skeleton_skull"
+					id: "634C1520A43BC964"
+					silent: true
+					team_reward: true
+					title: "&c+30 níveis em todos os mobs"
+					type: "command"
+				}
+				{
+					command: "/tellraw @a [\"\",{\"text\":\"☠ \",\"color\":\"dark_red\"},{\"text\":\"{p}\",\"color\":\"gold\"},{\"text\":\" aceitou o desafio: Sombra do Wither (+30 níveis nos mobs)\",\"color\":\"red\"}]"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:bell"
+					id: "30F17C844195D19B"
+					silent: true
+					team_reward: true
+					title: "&7Anúncio no chat"
+					type: "command"
+				}
+				{
+					id: "74E1A4ADD270AC4D"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					id: "5F34D26DA849E2EE"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [{
+				id: "401371247202EB3B"
+				type: "checkmark"
+			}]
+			title: "Sombra do Wither"
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"34947D60A17B3C8F"
+				"1D4AB1A8EC18CE60"
+			]
+			description: [
+				"Você derrubou o Warden. As profundezas não perdoam quem volta."
+				"&cResgatar a recompensa de nível é permanente e vale para o mundo inteiro.&r Só clique quando o grupo estiver pronto."
+			]
+			icon: "minecraft:sculk_shrieker"
+			id: "1806E51147B85C35"
+			rewards: [
+				{
+					command: "/autoleveling level add 30"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:wither_skeleton_skull"
+					id: "3E9924BCD3FAF406"
+					silent: true
+					team_reward: true
+					title: "&c+30 níveis em todos os mobs"
+					type: "command"
+				}
+				{
+					command: "/tellraw @a [\"\",{\"text\":\"☠ \",\"color\":\"dark_red\"},{\"text\":\"{p}\",\"color\":\"gold\"},{\"text\":\" aceitou o desafio: Silêncio Profundo (+30 níveis nos mobs)\",\"color\":\"red\"}]"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:bell"
+					id: "32D269E3F1E1C281"
+					silent: true
+					team_reward: true
+					title: "&7Anúncio no chat"
+					type: "command"
+				}
+				{
+					count: 8
+					id: "30369FDADF32BD74"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+				{
+					id: "1D640D0D619C5A68"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [{
+				id: "2F2E5A385300365F"
+				type: "checkmark"
+			}]
+			title: "Silêncio Profundo"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"20781AA114A4102B"
+				"616044A6D74EFE2C"
+			]
+			description: [
+				"O faraó caiu. Os desertos agora mandam coisa pior."
+				"&cResgatar a recompensa de nível é permanente e vale para o mundo inteiro.&r Só clique quando o grupo estiver pronto."
+			]
+			icon: "cataclysm:desert_eye"
+			id: "72AC3060F0DAF10F"
+			rewards: [
+				{
+					command: "/autoleveling level add 30"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:wither_skeleton_skull"
+					id: "71A61D9D65A1E9CD"
+					silent: true
+					team_reward: true
+					title: "&c+30 níveis em todos os mobs"
+					type: "command"
+				}
+				{
+					command: "/tellraw @a [\"\",{\"text\":\"☠ \",\"color\":\"dark_red\"},{\"text\":\"{p}\",\"color\":\"gold\"},{\"text\":\" aceitou o desafio: Areias Amaldiçoadas (+30 níveis nos mobs)\",\"color\":\"red\"}]"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:bell"
+					id: "63C0CEBC8C13FC92"
+					silent: true
+					team_reward: true
+					title: "&7Anúncio no chat"
+					type: "command"
+				}
+				{
+					count: 4
+					id: "293168709DA64EE0"
+					item: "cataclysm:ancient_metal_ingot"
+					type: "item"
+				}
+				{
+					id: "5F8CAFFB82E3AAC5"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			subtitle: "&7Caçador de Chefes"
+			tasks: [{
+				id: "32FD8BBB62E277BE"
+				type: "checkmark"
+			}]
+			title: "Areias Amaldiçoadas"
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"72AC3060F0DAF10F"
+				"087C51290A82D487"
+			]
+			description: [
+				"Ignis apagou — e o mundo acendeu em volta de você."
+				"&cResgatar a recompensa de nível é permanente e vale para o mundo inteiro.&r Só clique quando o grupo estiver pronto."
+			]
+			icon: "cataclysm:flame_eye"
+			id: "5EE48E7923C7D61D"
+			rewards: [
+				{
+					command: "/autoleveling level add 45"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:wither_skeleton_skull"
+					id: "78D4E04BFD98DBAC"
+					silent: true
+					team_reward: true
+					title: "&c+45 níveis em todos os mobs"
+					type: "command"
+				}
+				{
+					command: "/tellraw @a [\"\",{\"text\":\"☠ \",\"color\":\"dark_red\"},{\"text\":\"{p}\",\"color\":\"gold\"},{\"text\":\" aceitou o desafio: Chama Eterna (+45 níveis nos mobs)\",\"color\":\"red\"}]"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:bell"
+					id: "5CEF0EA6E3124037"
+					silent: true
+					team_reward: true
+					title: "&7Anúncio no chat"
+					type: "command"
+				}
+				{
+					count: 4
+					id: "61D215E06603F4D1"
+					item: "cataclysm:ignitium_ingot"
+					type: "item"
+				}
+				{
+					id: "23EB9FE7A8762186"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			tasks: [{
+				id: "653E3A6AFE329321"
+				type: "checkmark"
+			}]
+			title: "Chama Eterna"
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"5EE48E7923C7D61D"
+				"11E41EC5172C4C25"
+			]
+			description: [
+				"Um troféu de cada mod de chefes. Os mobs comuns começam a se organizar."
+				"&cResgatar a recompensa de nível é permanente e vale para o mundo inteiro.&r Só clique quando o grupo estiver pronto."
+			]
+			icon: "mowziesmobs:sol_visage"
+			id: "53DD9950BA6F2D7C"
+			rewards: [
+				{
+					command: "/autoleveling level add 45"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:wither_skeleton_skull"
+					id: "3BCD2DC8ECC879E9"
+					silent: true
+					team_reward: true
+					title: "&c+45 níveis em todos os mobs"
+					type: "command"
+				}
+				{
+					command: "/tellraw @a [\"\",{\"text\":\"☠ \",\"color\":\"dark_red\"},{\"text\":\"{p}\",\"color\":\"gold\"},{\"text\":\" aceitou o desafio: Exterminador (+45 níveis nos mobs)\",\"color\":\"red\"}]"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:bell"
+					id: "383364C39671053E"
+					silent: true
+					team_reward: true
+					title: "&7Anúncio no chat"
+					type: "command"
+				}
+				{
+					count: 2
+					id: "50E21580EF4CF33E"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					id: "5EFA392785237D13"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			tasks: [{
+				id: "1EFF1975152B97F2"
+				type: "checkmark"
+			}]
+			title: "Exterminador"
+			x: 6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"53DD9950BA6F2D7C"
+				"1C8B59A2E6C633E6"
+			]
+			description: [
+				"Scylla caiu. Nenhum chefe do Cataclysm resta de pé."
+				"&cResgatar a recompensa de nível é permanente e vale para o mundo inteiro.&r Só clique quando o grupo estiver pronto."
+			]
+			icon: "cataclysm:storm_eye"
+			id: "3CDE24C25483BB57"
+			rewards: [
+				{
+					command: "/autoleveling level add 60"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:wither_skeleton_skull"
+					id: "1F96ED607254146B"
+					silent: true
+					team_reward: true
+					title: "&c+60 níveis em todos os mobs"
+					type: "command"
+				}
+				{
+					command: "/tellraw @a [\"\",{\"text\":\"☠ \",\"color\":\"dark_red\"},{\"text\":\"{p}\",\"color\":\"gold\"},{\"text\":\" aceitou o desafio: Olho da Tempestade (+60 níveis nos mobs)\",\"color\":\"red\"}]"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:bell"
+					id: "55B0E28B7A95A97C"
+					silent: true
+					team_reward: true
+					title: "&7Anúncio no chat"
+					type: "command"
+				}
+				{
+					count: 2
+					id: "5A3D42A45B31D4A8"
+					item: "cataclysm:essence_of_the_storm"
+					type: "item"
+				}
+				{
+					id: "1316F089A342559F"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			tasks: [{
+				id: "63CB7CB740031E09"
+				type: "checkmark"
+			}]
+			title: "Olho da Tempestade"
+			x: 8.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"3CDE24C25483BB57"
+				"1F87FD2C6DCEB433"
+			]
+			description: [
+				"O Titã do Vazio era o topo da Dimensão Astral. Era."
+				"&cResgatar a recompensa de nível é permanente e vale para o mundo inteiro.&r Só clique quando o grupo estiver pronto."
+			]
+			icon: "astral_dimension:void_trophy"
+			id: "74E06C66CA573220"
+			rewards: [
+				{
+					command: "/autoleveling level add 60"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:wither_skeleton_skull"
+					id: "64F22CF056B0C97E"
+					silent: true
+					team_reward: true
+					title: "&c+60 níveis em todos os mobs"
+					type: "command"
+				}
+				{
+					command: "/tellraw @a [\"\",{\"text\":\"☠ \",\"color\":\"dark_red\"},{\"text\":\"{p}\",\"color\":\"gold\"},{\"text\":\" aceitou o desafio: Queda do Titã (+60 níveis nos mobs)\",\"color\":\"red\"}]"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:bell"
+					id: "414FDDD664A9C471"
+					silent: true
+					team_reward: true
+					title: "&7Anúncio no chat"
+					type: "command"
+				}
+				{
+					count: 4
+					id: "4556C071E22CF4E1"
+					item: "astral_dimension:void_gem"
+					type: "item"
+				}
+				{
+					id: "7EE749C7866FD161"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			tasks: [{
+				id: "5269E7C3845DF063"
+				type: "checkmark"
+			}]
+			title: "Queda do Titã"
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"20781AA114A4102B"
+				"4FDB03681F3F08A3"
+				"5EAE2C3B597029FB"
+			]
+			description: [
+				"Mekanism e AE2 dominados. Você constrói rápido demais para o mundo ficar parado."
+				"&cResgatar a recompensa de nível é permanente e vale para o mundo inteiro.&r Só clique quando o grupo estiver pronto."
+			]
+			icon: "mekanism:pellet_antimatter"
+			id: "7E54D765B1FBFDCE"
+			rewards: [
+				{
+					command: "/autoleveling level add 40"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:wither_skeleton_skull"
+					id: "5DA8422879B32316"
+					silent: true
+					team_reward: true
+					title: "&c+40 níveis em todos os mobs"
+					type: "command"
+				}
+				{
+					command: "/tellraw @a [\"\",{\"text\":\"☠ \",\"color\":\"dark_red\"},{\"text\":\"{p}\",\"color\":\"gold\"},{\"text\":\" aceitou o desafio: Mente de Máquina (+40 níveis nos mobs)\",\"color\":\"red\"}]"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:bell"
+					id: "4D0033FFCB525A2F"
+					silent: true
+					team_reward: true
+					title: "&7Anúncio no chat"
+					type: "command"
+				}
+				{
+					count: 2
+					id: "06B5B00946890D4F"
+					item: "mekanism:pellet_antimatter"
+					type: "item"
+				}
+				{
+					id: "18E72B14A49B74BF"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			subtitle: "&7Ascendente"
+			tasks: [{
+				id: "4C912E05C67463F7"
+				type: "checkmark"
+			}]
+			title: "Mente de Máquina"
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"7E54D765B1FBFDCE"
+				"0CAF0D0C175AA61A"
+				"43C2D5943974293E"
+			]
+			description: [
+				"Ars Nouveau e Iron's dominados. A magia desperta coisas que dormiam."
+				"&cResgatar a recompensa de nível é permanente e vale para o mundo inteiro.&r Só clique quando o grupo estiver pronto."
+			]
+			icon: "irons_spellbooks:legendary_ink"
+			id: "6B4D6652A7039819"
+			rewards: [
+				{
+					command: "/autoleveling level add 40"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:wither_skeleton_skull"
+					id: "71103FA14ADDC369"
+					silent: true
+					team_reward: true
+					title: "&c+40 níveis em todos os mobs"
+					type: "command"
+				}
+				{
+					command: "/tellraw @a [\"\",{\"text\":\"☠ \",\"color\":\"dark_red\"},{\"text\":\"{p}\",\"color\":\"gold\"},{\"text\":\" aceitou o desafio: Arcano Absoluto (+40 níveis nos mobs)\",\"color\":\"red\"}]"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:bell"
+					id: "26B1585BF6F223EE"
+					silent: true
+					team_reward: true
+					title: "&7Anúncio no chat"
+					type: "command"
+				}
+				{
+					count: 2
+					id: "4B5CA61B975DB887"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					id: "7C21F76E00657CD1"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			tasks: [{
+				id: "0339BB70E828BE91"
+				type: "checkmark"
+			}]
+			title: "Arcano Absoluto"
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"6B4D6652A7039819"
+				"335B28F7243E7136"
+				"5AE18134EF4CF982"
+			]
+			description: [
+				"Você viu outros planetas e as profundezas do mundo. O mundo quer revanche."
+				"&cResgatar a recompensa de nível é permanente e vale para o mundo inteiro.&r Só clique quando o grupo estiver pronto."
+			]
+			icon: "ad_astra:tier_4_rocket"
+			id: "13F43392F704CFFA"
+			rewards: [
+				{
+					command: "/autoleveling level add 30"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:wither_skeleton_skull"
+					id: "30287EDDD2CD2542"
+					silent: true
+					team_reward: true
+					title: "&c+30 níveis em todos os mobs"
+					type: "command"
+				}
+				{
+					command: "/tellraw @a [\"\",{\"text\":\"☠ \",\"color\":\"dark_red\"},{\"text\":\"{p}\",\"color\":\"gold\"},{\"text\":\" aceitou o desafio: Além das Estrelas (+30 níveis nos mobs)\",\"color\":\"red\"}]"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:bell"
+					id: "15CC41E492DEFE84"
+					silent: true
+					team_reward: true
+					title: "&7Anúncio no chat"
+					type: "command"
+				}
+				{
+					count: 8
+					id: "407F3FA93AB37BEF"
+					item: "ad_astra:calorite_ingot"
+					type: "item"
+				}
+				{
+					id: "48DB04B74E5355E8"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [{
+				id: "1580B546C6672387"
+				type: "checkmark"
+			}]
+			title: "Além das Estrelas"
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"5F8310E22611B4FA"
+				"1806E51147B85C35"
+				"74E06C66CA573220"
+				"7E54D765B1FBFDCE"
+				"6B4D6652A7039819"
+				"13F43392F704CFFA"
+			]
+			description: [
+				"&4O DESAFIO FINAL.&r Você forjou a Estrela da Ascensão. Agora, se tiver coragem, faça o mundo inteiro subir junto."
+				"Este desafio soma &c+150 níveis&r a todos os mobs — com todos os outros, são &c+605&r."
+				"&cResgatar a recompensa de nível é permanente e vale para o mundo inteiro.&r Só clique quando o grupo estiver pronto."
+			]
+			icon: "minecraft:wither_skeleton_skull"
+			id: "428048EDF2A1CFDA"
+			rewards: [
+				{
+					command: "/autoleveling level add 150"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:wither_skeleton_skull"
+					id: "75C2C8722E1EB18D"
+					silent: true
+					team_reward: true
+					title: "&c+150 níveis em todos os mobs"
+					type: "command"
+				}
+				{
+					command: "/tellraw @a [\"\",{\"text\":\"☠ \",\"color\":\"dark_red\"},{\"text\":\"{p}\",\"color\":\"gold\"},{\"text\":\" aceitou o desafio: Dificuldade Ascendente (+150 níveis nos mobs)\",\"color\":\"red\"}]"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					icon: "minecraft:bell"
+					id: "07582FE60B793321"
+					silent: true
+					team_reward: true
+					title: "&7Anúncio no chat"
+					type: "command"
+				}
+				{
+					id: "1194C94AC49B4310"
+					type: "xp_levels"
+					xp_levels: 100
+				}
+				{
+					count: 8
+					id: "421E379B15AFA043"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3AFAB8AA9C6EAD9F"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 2.5d
+			subtitle: "Objetivo final"
+			tasks: [{
+				id: "60438D732C70F09A"
+				type: "checkmark"
+			}]
+			title: "&4&l☠ Dificuldade Ascendente ☠"
+			x: 13.5d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Quanto mais longe do spawn, mais fortes os mobs — e você pode pedir mais."]
+	title: "&4☠ Desafio Crescente"
+}

@@ -1,0 +1,28 @@
+{
+	id: "710C98A19757BF4B"
+	loot_size: 1
+	order_index: 14
+	rewards: [
+		{
+			item: {
+				Count: 1
+				id: "astral_dimension:staff_of_levitation"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "astral_dimension:ice_wand"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{ count: 2, item: "astral_dimension:lucid_upgrade_smithing_template" }
+		{ count: 8, item: "astral_dimension:void_crystal" }
+	]
+	title: "Escolha uma recompensa"
+}
