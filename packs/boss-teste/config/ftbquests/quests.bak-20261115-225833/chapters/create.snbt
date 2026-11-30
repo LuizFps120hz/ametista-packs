@@ -1,0 +1,358 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create"
+	group: ""
+	icon: "create:cogwheel"
+	id: "10FD44C9DE820A02"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"O Create transforma &6força rotacional&r em máquinas."
+				"Comece com Andesite Alloy (andesito + ferro/zinco)."
+			]
+			icon: "create:cogwheel"
+			id: "685830BCDBABA0A7"
+			rewards: [{
+				count: 16
+				id: "15D4173AAF8D4754"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 16L
+					id: "65A0FCDED3C5A9E4"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7741A85B4CC051C3"
+					item: "create:cogwheel"
+					type: "item"
+				}
+			]
+			title: "Rotação!"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6289DD1D75B43173"
+			rewards: [{
+				count: 8
+				id: "27E580A28702270B"
+				item: "create:cogwheel"
+				type: "item"
+			}]
+			tasks: [{
+				count: 2L
+				id: "225948CD3D0CF7EF"
+				item: "create:water_wheel"
+				type: "item"
+			}]
+			title: "Força da Água"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			id: "4EE43707DCB704B0"
+			rewards: [{
+				count: 16
+				id: "406D23B5AEBA0EB9"
+				item: "minecraft:white_wool"
+				type: "item"
+			}]
+			tasks: [{
+				id: "775979FBFC0CF5FD"
+				item: "create:windmill_bearing"
+				type: "item"
+			}]
+			title: "Força do Vento"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependency_requirement: "one_completed"
+			id: "55304E17D462B0FD"
+			rewards: [{
+				count: 32
+				id: "60E13366298B6601"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "51A66538D15892C3"
+					item: "create:mechanical_press"
+					type: "item"
+				}
+				{
+					id: "620465149D407486"
+					item: "create:mechanical_mixer"
+					type: "item"
+				}
+				{
+					id: "0B776A02A6C6C0F8"
+					item: "create:millstone"
+					type: "item"
+				}
+			]
+			title: "Prensa e Misturador"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["55304E17D462B0FD"]
+			description: ["Misture cobre + zinco num Mechanical Mixer &oaquecido&r por um Blaze Burner."]
+			id: "1EF9163225435540"
+			rewards: [{
+				count: 16
+				id: "48B501CABF9D469A"
+				item: "create:brass_ingot"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 32L
+					id: "65D65894B5A00549"
+					item: "create:brass_ingot"
+					type: "item"
+				}
+				{
+					id: "47313825AA40F066"
+					item: "create:blaze_burner"
+					type: "item"
+				}
+			]
+			title: "Latão"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["55304E17D462B0FD"]
+			description: ["Duplica minérios! Ventiladores também lavam, assam e defumam."]
+			id: "5E0AD17B0ED646A3"
+			rewards: [{
+				id: "7B5F2955DD0E4E66"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [
+				{
+					count: 2L
+					id: "2685A56659A44B16"
+					item: "create:crushing_wheel"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "608A1C487A08DCEC"
+					item: "create:encased_fan"
+					type: "item"
+				}
+			]
+			title: "Rodas Trituradoras"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1EF9163225435540"]
+			description: ["Receita de &6sequência&r: monte na esteira com Deployer, Press e Saw."]
+			id: "3E2A285D25EEFA9A"
+			rewards: [{
+				count: 2
+				id: "6E3C4ACB3A26AF0A"
+				item: "create:precision_mechanism"
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "41708890265CA1AD"
+				item: "create:precision_mechanism"
+				type: "item"
+			}]
+			title: "Mecanismo de Precisão"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "4540F674A2F97BBC"
+			rewards: [{
+				id: "136625E7882E5F6C"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "2A5AF47F1A72A63B"
+					item: "create:mechanical_arm"
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "038C92AE5DEACCAC"
+					item: "create:mechanical_crafter"
+					type: "item"
+				}
+			]
+			title: "Braço Mecânico"
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			description: ["Caldeira de tanques + Blaze Burners = muita força rotacional."]
+			id: "183F24D41C484118"
+			rewards: [{
+				id: "0D6586A941B515F8"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "13F4A57C6CA0D2F1"
+					item: "create:steam_engine"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "41330B20D7C8DE63"
+					item: "create:blaze_burner"
+					type: "item"
+				}
+			]
+			title: "Motor a Vapor"
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			description: ["Monte um trem e uma estação. Agende rotas automáticas!"]
+			id: "190FA02FA166AD80"
+			rewards: [{
+				id: "33807071C6CEB11D"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [
+				{
+					count: 64L
+					id: "454164309BB4E504"
+					item: "create:track"
+					type: "item"
+				}
+				{
+					id: "17EEDE1E40005924"
+					item: "create:track_station"
+					type: "item"
+				}
+				{
+					id: "604FB8082450E8B9"
+					item: "create:controls"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "17A57BE4CC30C7C0"
+					item: "create:track_signal"
+					type: "item"
+				}
+			]
+			title: "Todos a Bordo!"
+			x: 12.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["183F24D41C484118"]
+			id: "52144168F8C029CA"
+			rewards: [{
+				id: "76B1D67B4CB95E2A"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "74EA556399CE05BD"
+				item: "create:netherite_backtank"
+				type: "item"
+			}]
+			title: "Mochila de Netherite"
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"190FA02FA166AD80"
+				"5E0AD17B0ED646A3"
+			]
+			description: [
+				"&6OBJETIVO FINAL CREATE&r"
+				"16 motores a vapor, 64 mecanismos de precisão, 8 braços, uma estação, backtank de netherite e 256 de latão."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "360D7345251E9AE8"
+			rewards: [
+				{
+					id: "604F261FD0E8C6DA"
+					type: "xp_levels"
+					xp_levels: 60
+				}
+				{
+					count: 16
+					id: "4486E709A7055493"
+					item: "create:precision_mechanism"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					count: 16L
+					id: "7E1D7091B8357BC0"
+					item: "create:steam_engine"
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "6B27F1C9897BF083"
+					item: "create:precision_mechanism"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "391F38A92574CACD"
+					item: "create:mechanical_arm"
+					type: "item"
+				}
+				{
+					id: "2DB5C95756C1A6C6"
+					item: "create:track_station"
+					type: "item"
+				}
+				{
+					id: "334E0926B5A81794"
+					item: "create:netherite_backtank"
+					type: "item"
+				}
+				{
+					count: 256L
+					id: "2D75C836079B7597"
+					item: "create:brass_ingot"
+					type: "item"
+				}
+			]
+			title: "&6&lEngenheiro-Chefe"
+			x: 15.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Engrenagens, trens e fábricas mecânicas."]
+	title: "&6Create"
+}

@@ -1,0 +1,1365 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chefes"
+	group: "486134B48CA6D75C"
+	icon: "mowziesmobs:wrought_helmet"
+	id: "14960E80B334EC28"
+	images: [{
+		height: 16.8d
+		image: "abuhquests:textures/quests/chefes.png"
+		order: -100
+		rotation: 0.0d
+		width: 27.5d
+		x: 8.25d
+		y: -1.0d
+	}]
+	order_index: 1
+	quest_links: [{
+		id: "0156335DDCF9E56E"
+		linked_quest: "16FE7DCADBE828D3"
+		shape: "rsquare"
+		x: -3.0d
+		y: 0.0d
+	}]
+	quests: [
+		{
+			dependencies: ["16FE7DCADBE828D3"]
+			description: [
+				"Este pack tem &cmuitos&r mods de chefes. Cada trilha é um mod:"
+				"Mowzie's Mobs, Bosses of Mass Destruction, Aquamirae, Block Factory's Bosses e Born in Chaos."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "410FCCF52B401FE1"
+			rewards: [{
+				count: 4
+				id: "31F86F94AEF713DA"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "7A3144BD3D9C7053"
+				type: "checkmark"
+			}]
+			title: "A Caçada"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["410FCCF52B401FE1"]
+			description: ["Plantas carnívoras da selva."]
+			icon: "mowziesmobs:foliaath_seed"
+			id: "06DEBAAAF101542B"
+			rewards: [{
+				id: "62008B727EA0DCB0"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "mowziesmobs:foliaath"
+				icon: "mowziesmobs:foliaath_seed"
+				id: "7A5A7B0F9D27A66E"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Foliaath"
+			x: 2.5d
+			y: -5.4d
+		}
+		{
+			dependencies: ["06DEBAAAF101542B"]
+			description: ["Ataque as costas dele."]
+			icon: "mowziesmobs:wrought_helmet"
+			id: "6F98A59015B45EC3"
+			rewards: [{
+				id: "78339FCA2DB67D7E"
+				type: "xp"
+				xp: 125
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "mowziesmobs:ferrous_wroughtnaut"
+				icon: "mowziesmobs:wrought_helmet"
+				id: "2F50258CA411262F"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Ferrous Wroughtnaut"
+			x: 4.0d
+			y: -5.4d
+		}
+		{
+			dependencies: ["6F98A59015B45EC3"]
+			description: ["Os despojos do Wroughtnaut."]
+			id: "7A8B031EB0C5DDBD"
+			rewards: [{
+				id: "40F7A7BDCE0946DE"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					id: "147469BFDC693066"
+					item: "mowziesmobs:wrought_helmet"
+					type: "item"
+				}
+				{
+					id: "5C10C5AA1E8789A1"
+					item: "mowziesmobs:wrought_axe"
+					type: "item"
+				}
+			]
+			title: "Equipamento Forjado"
+			x: 5.5d
+			y: -5.4d
+		}
+		{
+			dependencies: ["7A8B031EB0C5DDBD"]
+			description: ["A tribo da savana."]
+			id: "5D2E59EBF4DCA268"
+			rewards: [{
+				id: "4AC1A02CBEC63D28"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					entity: "mowziesmobs:umvuthana"
+					id: "023BF201BFA8A292"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "3883AE7E9480D2A9"
+					item: "mowziesmobs:umvuthana_mask"
+					type: "item"
+				}
+			]
+			title: "Umvuthana"
+			x: 7.0d
+			y: -5.4d
+		}
+		{
+			dependencies: ["5D2E59EBF4DCA268"]
+			description: ["O líder da tribo."]
+			icon: "mowziesmobs:sol_visage"
+			id: "4FF3D91B39B270E6"
+			rewards: [{
+				id: "76554A68CF791954"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "mowziesmobs:umvuthi"
+				icon: "mowziesmobs:sol_visage"
+				id: "6F0FDBDEF5B8C176"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Umvuthi"
+			x: 8.5d
+			y: -5.4d
+		}
+		{
+			dependencies: ["4FF3D91B39B270E6"]
+			description: ["Dispare raios solares."]
+			id: "52BA46CE4A2C993F"
+			rewards: [{
+				id: "469361C64AAFCEA4"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [{
+				id: "602A53219E579765"
+				item: "mowziesmobs:sol_visage"
+				type: "item"
+			}]
+			title: "Máscara do Sol"
+			x: 10.0d
+			y: -5.4d
+		}
+		{
+			dependencies: ["52BA46CE4A2C993F"]
+			description: ["O gigante de gelo."]
+			icon: {
+				Count: 1
+				id: "mowziesmobs:ice_crystal"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0B5B38FF6A5DFB39"
+			rewards: [{
+				id: "528E749812E99C50"
+				type: "xp"
+				xp: 250
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "mowziesmobs:frostmaw"
+				icon: {
+					Count: 1
+					id: "mowziesmobs:ice_crystal"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "50AD828CFA852BFB"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Frostmaw"
+			x: 11.5d
+			y: -5.4d
+		}
+		{
+			dependencies: ["0B5B38FF6A5DFB39"]
+			description: ["Sopro gelado portátil."]
+			id: "521813047EA5B256"
+			rewards: [{
+				id: "49BBE73D213EAF2C"
+				type: "xp"
+				xp: 275
+			}]
+			tasks: [{
+				id: "705ADE24C869FA38"
+				item: {
+					Count: 1
+					id: "mowziesmobs:ice_crystal"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Cristal de Gelo"
+			x: 13.0d
+			y: -5.4d
+		}
+		{
+			dependencies: ["521813047EA5B256"]
+			description: ["O escultor da montanha."]
+			icon: {
+				Count: 1
+				id: "mowziesmobs:sculptor_staff"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4A3B91251579C42C"
+			rewards: [{
+				id: "4839DE0C5DEED80B"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				entity: "mowziesmobs:sculptor"
+				icon: {
+					Count: 1
+					id: "mowziesmobs:sculptor_staff"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "54179D1CB892A759"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Sculptor"
+			x: 14.5d
+			y: -5.4d
+		}
+		{
+			dependencies: ["4A3B91251579C42C"]
+			description: ["Poderes da terra."]
+			id: "40C6681038E87636"
+			rewards: [{
+				id: "4C9D6DC2BF34B2BF"
+				type: "xp"
+				xp: 325
+			}]
+			tasks: [
+				{
+					id: "04A748735FC710CE"
+					item: {
+						Count: 1
+						id: "mowziesmobs:geomancer_robe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "40293AECEDE2B132"
+					item: {
+						Count: 1
+						id: "mowziesmobs:geomancer_sandals"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5271E64AF2DB592D"
+					item: {
+						Count: 1
+						id: "mowziesmobs:earthrend_gauntlet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Geomante"
+			x: 16.0d
+			y: -5.4d
+		}
+		{
+			dependencies: ["410FCCF52B401FE1"]
+			description: ["Um lich nas terras geladas."]
+			icon: "bosses_of_mass_destruction:soul_star"
+			id: "3C84233E3C6C8EDD"
+			rewards: [{
+				id: "466E6E401C30E485"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:lich"
+				icon: "bosses_of_mass_destruction:soul_star"
+				id: "3E7EFD66304481E8"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Night Lich"
+			x: 2.5d
+			y: -2.7d
+		}
+		{
+			dependencies: ["3C84233E3C6C8EDD"]
+			description: ["Despojos do Lich."]
+			id: "4DE74EB029983C5B"
+			rewards: [{
+				id: "47FC063CC20EFEAB"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [
+				{
+					id: "22A3CC5002826B52"
+					item: "bosses_of_mass_destruction:soul_star"
+					type: "item"
+				}
+				{
+					id: "5D46B3DFE22BCE95"
+					item: "bosses_of_mass_destruction:ancient_anima"
+					type: "item"
+				}
+			]
+			title: "Estrela da Alma"
+			x: 4.0d
+			y: -2.7d
+		}
+		{
+			dependencies: [
+				"4DE74EB029983C5B"
+				"09321221C1122A0E"
+			]
+			description: ["Um monólito vivo no Fim."]
+			icon: "bosses_of_mass_destruction:obsidian_heart"
+			id: "28CAF25D4F15D9A3"
+			rewards: [{
+				id: "35546E18A8508342"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:obsidilith"
+				icon: "bosses_of_mass_destruction:obsidian_heart"
+				id: "61612DD55F49A3EF"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Obsidilith"
+			x: 5.5d
+			y: -2.7d
+		}
+		{
+			dependencies: ["28CAF25D4F15D9A3"]
+			description: ["Despojos do Obsidilith."]
+			id: "749D6A5912AF5358"
+			rewards: [{
+				id: "3D7DFC45F35D0B01"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					id: "6ED7D7E7E86B62AD"
+					item: "bosses_of_mass_destruction:obsidian_heart"
+					type: "item"
+				}
+				{
+					id: "60D045FE44563619"
+					item: "bosses_of_mass_destruction:charged_ender_pearl"
+					type: "item"
+				}
+			]
+			title: "Coração de Obsidiana"
+			x: 7.0d
+			y: -2.7d
+		}
+		{
+			dependencies: ["749D6A5912AF5358"]
+			description: ["Uma manopla gigante no Nether."]
+			icon: "bosses_of_mass_destruction:blazing_eye"
+			id: "5ECDFB376206577A"
+			rewards: [{
+				id: "67C0C0BC739E0D6B"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:gauntlet"
+				icon: "bosses_of_mass_destruction:blazing_eye"
+				id: "7C832925857DAD16"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Nether Gauntlet"
+			x: 8.5d
+			y: -2.7d
+		}
+		{
+			dependencies: ["5ECDFB376206577A"]
+			description: ["Despojos da Gauntlet."]
+			id: "17FEF41881EEA7CE"
+			rewards: [{
+				id: "5F0429105BB1D32A"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					id: "19BBA062D4F09343"
+					item: "bosses_of_mass_destruction:blazing_eye"
+					type: "item"
+				}
+				{
+					id: "0DD46D1C967F8AA7"
+					item: "bosses_of_mass_destruction:brimstone_nectar"
+					type: "item"
+				}
+			]
+			title: "Olho Ardente"
+			x: 10.0d
+			y: -2.7d
+		}
+		{
+			dependencies: ["17FEF41881EEA7CE"]
+			description: ["Uma flor do vazio nas profundezas."]
+			icon: "bosses_of_mass_destruction:void_thorn"
+			id: "75E8868B8F5FB579"
+			rewards: [{
+				id: "5F682800B16779CF"
+				type: "xp"
+				xp: 250
+			}]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				entity: "bosses_of_mass_destruction:void_blossom"
+				icon: "bosses_of_mass_destruction:void_thorn"
+				id: "56636B501D26D379"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Void Blossom"
+			x: 11.5d
+			y: -2.7d
+		}
+		{
+			dependencies: ["75E8868B8F5FB579"]
+			description: ["Mergulhe pela terra."]
+			id: "3A64CB879198B5FD"
+			rewards: [{
+				id: "7BF347CCD8E9DE8A"
+				type: "xp"
+				xp: 275
+			}]
+			tasks: [
+				{
+					id: "7228232B54727ED6"
+					item: {
+						Count: 1
+						id: "bosses_of_mass_destruction:earthdive_spear"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "79E083B246890A59"
+					item: "bosses_of_mass_destruction:crystal_fruit"
+					type: "item"
+				}
+			]
+			title: "Lança Earthdive"
+			x: 13.0d
+			y: -2.7d
+		}
+		{
+			dependencies: ["3C84233E3C6C8EDD"]
+			description: ["Abre os baús do &bIce Maze&r."]
+			id: "38A98BFF79DD76B1"
+			rewards: [{
+				id: "0535ED84E7675520"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "5117FA788F5441F0"
+				item: "aquamirae:frozen_key"
+				type: "item"
+			}]
+			title: "Chave Congelada"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["38A98BFF79DD76B1"]
+			description: ["Um peixe abissal gigante."]
+			id: "329A9E5BF12526CB"
+			rewards: [{
+				id: "0E6012C797FC1EC9"
+				type: "xp"
+				xp: 125
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "aquamirae:maw"
+				id: "104265574A87F706"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Maw"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["329A9E5BF12526CB"]
+			description: ["A mãe do labirinto de gelo."]
+			icon: "aquamirae:maze_rose"
+			id: "129ECD09A3E6220F"
+			rewards: [{
+				id: "47F3A26C5E35C5B4"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "aquamirae:maze_mother"
+				icon: "aquamirae:maze_rose"
+				id: "0BCE2CB574C2BA1C"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Maze Mother"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["129ECD09A3E6220F"]
+			description: ["A capitã do navio fantasma."]
+			icon: {
+				Count: 1
+				id: "aquamirae:remnant_saber"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "08A05B45626E7A4E"
+			rewards: [{
+				id: "0DACF9105CBC5D56"
+				type: "xp"
+				xp: 175
+			}]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				entity: "aquamirae:captain_cornelia"
+				icon: {
+					Count: 1
+					id: "aquamirae:remnant_saber"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "7B2B83CD06C00365"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Capitã Cornelia"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["08A05B45626E7A4E"]
+			description: ["Armadura das profundezas."]
+			id: "5CA7D4A026C0D143"
+			rewards: [{
+				id: "7FB085963BE81430"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "1AACE120241A9261"
+					item: {
+						Count: 1
+						id: "aquamirae:abyssal_heaume"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "30E73978B5AE4A86"
+					item: {
+						Count: 1
+						id: "aquamirae:abyssal_brigandine"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "697FB2EAFB91634E"
+					item: {
+						Count: 1
+						id: "aquamirae:abyssal_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7E79FAC8361D152E"
+					item: {
+						Count: 1
+						id: "aquamirae:abyssal_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armadura Abissal"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5CA7D4A026C0D143"]
+			description: ["Armadura feita de restos de monstros."]
+			id: "7904A0919E0DD38D"
+			rewards: [{
+				id: "47451358D3879DC9"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					id: "4B5F421B0714CFDB"
+					item: {
+						Count: 1
+						id: "aquamirae:terrible_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "30987CA5D6FA1B7E"
+					item: {
+						Count: 1
+						id: "aquamirae:terrible_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4CFBD6263B7AB8F6"
+					item: {
+						Count: 1
+						id: "aquamirae:terrible_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0A4633DA4F930F2A"
+					item: {
+						Count: 1
+						id: "aquamirae:terrible_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armadura Terrível"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7904A0919E0DD38D"]
+			description: ["Adaga da ganância e corneta de concha."]
+			id: "3C171B1EF70DC83C"
+			rewards: [{
+				id: "63325EA9FAC8BEB0"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [
+				{
+					id: "7F22AD212F1C27CD"
+					item: "aquamirae:dagger_of_greed"
+					type: "item"
+				}
+				{
+					id: "182FC43560D65A2E"
+					item: "aquamirae:shell_horn"
+					type: "item"
+				}
+			]
+			title: "Armas Abissais"
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["06DEBAAAF101542B"]
+			description: ["O monstro das neves."]
+			icon: "block_factorys_bosses:yeti_ice"
+			id: "673C8F78A87C23AE"
+			rewards: [{
+				id: "1C7D0BE62BF0803A"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "block_factorys_bosses:yeti"
+				icon: "block_factorys_bosses:yeti_ice"
+				id: "1393D6CFD9AE6BAE"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Yeti"
+			x: 4.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["673C8F78A87C23AE"]
+			description: ["Despojo do Yeti."]
+			id: "0089D152251E1B92"
+			rewards: [{
+				id: "47D02407C30E7B47"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				id: "049FC43863931B85"
+				item: {
+					Count: 1
+					id: "block_factorys_bosses:ice_gauntlet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Manopla de Gelo"
+			x: 6.0d
+			y: 2.7d
+		}
+		{
+			dependencies: ["0089D152251E1B92"]
+			description: ["Um verme gigante do deserto."]
+			icon: {
+				Count: 1
+				id: "block_factorys_bosses:sandworm_gauntlet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0F039E0327FF8AC4"
+			rewards: [{
+				id: "0F75A9EAC1F75A21"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "block_factorys_bosses:sandworm"
+				icon: {
+					Count: 1
+					id: "block_factorys_bosses:sandworm_gauntlet"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "6E15441B42DE724B"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Sandworm"
+			x: 7.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["0F039E0327FF8AC4"]
+			description: ["Lidera os piratas."]
+			icon: {
+				Count: 1
+				id: "block_factorys_bosses:pirate_saber"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "16D2285238AF6804"
+			rewards: [{
+				id: "78FEB82477D2959C"
+				type: "xp"
+				xp: 175
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "block_factorys_bosses:pirate_captain"
+				icon: {
+					Count: 1
+					id: "block_factorys_bosses:pirate_saber"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "2CA628392EB32609"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Capitão Pirata"
+			x: 9.0d
+			y: 2.7d
+		}
+		{
+			dependencies: ["16D2285238AF6804"]
+			description: ["O terror dos mares."]
+			icon: "block_factorys_bosses:kraken_tooth"
+			id: "689CC21F44005D23"
+			rewards: [{
+				id: "2975CA7DCD87F7F1"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				entity: "block_factorys_bosses:kraken"
+				icon: "block_factorys_bosses:kraken_tooth"
+				id: "654E951E9332F001"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Nerakyss, o Kraken"
+			x: 10.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["689CC21F44005D23"]
+			description: ["Despojo do Kraken."]
+			id: "4FBDCFE92E507B03"
+			rewards: [{
+				id: "148B46C9989E6F78"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [{
+				id: "7CBD9B706DB252AE"
+				item: {
+					Count: 1
+					id: "block_factorys_bosses:kraken_trident"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Tridente do Kraken"
+			x: 12.0d
+			y: 2.7d
+		}
+		{
+			dependencies: ["4FBDCFE92E507B03"]
+			description: ["O cavaleiro do submundo."]
+			icon: {
+				Count: 1
+				id: "block_factorys_bosses:knight_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "395244F04230C27D"
+			rewards: [{
+				id: "01FD3634C79F0A1E"
+				type: "xp"
+				xp: 250
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "block_factorys_bosses:underworld_knight"
+				icon: {
+					Count: 1
+					id: "block_factorys_bosses:knight_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "2805DF0191ED0B3F"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Helvar, o Cavaleiro"
+			x: 13.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["395244F04230C27D"]
+			description: ["Um dragão de fogo."]
+			icon: "block_factorys_bosses:dragon_skull"
+			id: "24CF1AEE90BD2D7C"
+			rewards: [{
+				id: "483A7CCAAEA5AF4C"
+				type: "xp"
+				xp: 275
+			}]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				entity: "block_factorys_bosses:infernal_dragon"
+				icon: "block_factorys_bosses:dragon_skull"
+				id: "17D453511C2DE040"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Dragão Infernal"
+			x: 15.0d
+			y: 2.7d
+		}
+		{
+			dependencies: ["24CF1AEE90BD2D7C"]
+			description: ["Feita com os ossos do dragão."]
+			id: "39281D0D8027EE96"
+			rewards: [{
+				id: "1F0A6B7551CEE605"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [
+				{
+					id: "3DF17D51E13399CE"
+					item: {
+						Count: 1
+						id: "block_factorys_bosses:dragon_bones_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6869511857D2991B"
+					item: {
+						Count: 1
+						id: "block_factorys_bosses:dragon_bones_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "457E383534FE60C6"
+					item: {
+						Count: 1
+						id: "block_factorys_bosses:dragon_bones_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armadura de Ossos de Dragão"
+			x: 16.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["6F98A59015B45EC3"]
+			description: ["O metal dos monstros do caos."]
+			id: "273673B13C39F0E9"
+			rewards: [{
+				id: "15A030C1F3E4D4E8"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "48D7567ADBEFA200"
+					item: "born_in_chaos_v1:dark_metal_ingot"
+					type: "item"
+				}
+				{
+					id: "49AEA0A329AAF416"
+					item: {
+						Count: 1
+						id: "born_in_chaos_v1:dark_metal_armor_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Metal Sombrio"
+			x: 6.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["273673B13C39F0E9"]
+			description: ["O alfa dos cães infernais."]
+			icon: "born_in_chaos_v1:fangofthe_hound_leader"
+			id: "78A794E6E9022571"
+			rewards: [{
+				id: "7455F500F535A0BD"
+				type: "xp"
+				xp: 125
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "born_in_chaos_v1:dire_hound_leader"
+				icon: "born_in_chaos_v1:fangofthe_hound_leader"
+				id: "0AD9CCDBCA5F1953"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Líder da Matilha"
+			x: 7.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["78A794E6E9022571"]
+			description: ["Um pregador sombrio."]
+			icon: {
+				Count: 1
+				id: "born_in_chaos_v1:missionary_hat_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "158F374A61006183"
+			rewards: [{
+				id: "250499293A6D0630"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "born_in_chaos_v1:missioner"
+				icon: {
+					Count: 1
+					id: "born_in_chaos_v1:missionary_hat_helmet"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "67A2D779C7D615D3"
+				type: "kill"
+				value: 1L
+			}]
+			title: "O Missionário"
+			x: 9.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["158F374A61006183"]
+			description: ["O invocador de ossos."]
+			icon: {
+				Count: 1
+				id: "born_in_chaos_v1:bonescaller_staff"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7586D061BB5ACB3D"
+			rewards: [{
+				id: "4AE4FBF84C77FCAE"
+				type: "xp"
+				xp: 175
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "born_in_chaos_v1:supreme_bonescaller"
+				icon: {
+					Count: 1
+					id: "born_in_chaos_v1:bonescaller_staff"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "4A862D0AC650DA5F"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Supreme Bonescaller"
+			x: 10.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["7586D061BB5ACB3D"]
+			description: ["O perseguidor dos pesadelos."]
+			icon: "born_in_chaos_v1:nightmare_stalker_skull"
+			id: "46C8D2EAEBEC2320"
+			rewards: [{
+				id: "7F467880B519181F"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "born_in_chaos_v1:nightmare_stalker"
+				icon: "born_in_chaos_v1:nightmare_stalker_skull"
+				id: "43FA5DFA0DF757DC"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Nightmare Stalker"
+			x: 12.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["46C8D2EAEBEC2320"]
+			description: ["Armadura e foice do pesadelo."]
+			id: "2B95C4CF8A2CD9E1"
+			rewards: [{
+				id: "05F4FC7289B215BC"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					id: "3C1C9198920E436F"
+					item: {
+						Count: 1
+						id: "born_in_chaos_v1:nightmare_mantleofthe_night_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5D2F0FD3B873A611"
+					item: {
+						Count: 1
+						id: "born_in_chaos_v1:nightmare_mantleofthe_night_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "18287AE4D3BF2634"
+					item: {
+						Count: 1
+						id: "born_in_chaos_v1:nightmare_scythe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Manto da Noite"
+			x: 13.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["2B95C4CF8A2CD9E1"]
+			description: ["O senhor das abóboras."]
+			icon: {
+				Count: 1
+				id: "born_in_chaos_v1:lord_pumpkinheads_hat_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7102B7089A60C336"
+			rewards: [{
+				id: "60B4B282B9176E47"
+				type: "xp"
+				xp: 250
+			}]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				entity: "born_in_chaos_v1:lord_pumpkinhead"
+				icon: {
+					Count: 1
+					id: "born_in_chaos_v1:lord_pumpkinheads_hat_helmet"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "5B17B0AE232F631A"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Lord Pumpkinhead"
+			x: 15.0d
+			y: 5.4d
+		}
+		{
+			dependencies: [
+				"40C6681038E87636"
+				"3A64CB879198B5FD"
+				"3C171B1EF70DC83C"
+				"39281D0D8027EE96"
+				"7102B7089A60C336"
+			]
+			description: [
+				"&cOBJETIVO FINAL BESTIÁRIO&r"
+				"Um troféu de cada mod de chefe."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "11E41EC5172C4C25"
+			rewards: [
+				{
+					id: "59A8BF95015989DA"
+					type: "xp_levels"
+					xp_levels: 100
+				}
+				{
+					count: 2
+					id: "6FB3F594D7EDF752"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 2.5d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					id: "18326FA3EBD26473"
+					item: "mowziesmobs:sol_visage"
+					type: "item"
+				}
+				{
+					id: "1CAAFCB982AF1C63"
+					item: "bosses_of_mass_destruction:soul_star"
+					type: "item"
+				}
+				{
+					id: "19813DA862B4FB2B"
+					item: "bosses_of_mass_destruction:obsidian_heart"
+					type: "item"
+				}
+				{
+					id: "0A02546C77DC0F23"
+					item: "bosses_of_mass_destruction:blazing_eye"
+					type: "item"
+				}
+				{
+					id: "3BC4CCD5FA3B6981"
+					item: {
+						Count: 1
+						id: "aquamirae:remnant_saber"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2D78379DFBB0F62A"
+					item: {
+						Count: 1
+						id: "block_factorys_bosses:kraken_trident"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5A91046E1328F3C8"
+					item: {
+						Count: 1
+						id: "born_in_chaos_v1:nightmare_scythe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7535461A419A71AD"
+					item: {
+						Count: 1
+						id: "mowziesmobs:earthrend_gauntlet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&c&lExterminador"
+			x: 19.5d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Os chefes dos outros mods de aventura."]
+	title: "&cBestiário"
+}

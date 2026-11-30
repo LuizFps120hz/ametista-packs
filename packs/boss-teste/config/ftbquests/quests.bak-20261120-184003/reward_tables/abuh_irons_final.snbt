@@ -1,0 +1,36 @@
+{
+	id: "5A2135624E04F7DD"
+	loot_size: 1
+	order_index: 9
+	rewards: [
+		{ count: 8, item: "irons_spellbooks:legendary_ink" }
+		{
+			item: {
+				Count: 1
+				id: "irons_spellbooks:netherite_mage_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "irons_spellbooks:netherite_mage_leggings"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "irons_spellbooks:netherite_mage_boots"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+	]
+	title: "Escolha uma recompensa"
+}

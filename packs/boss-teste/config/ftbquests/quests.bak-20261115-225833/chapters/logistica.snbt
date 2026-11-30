@@ -1,0 +1,289 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "logistica"
+	group: ""
+	icon: "sophisticatedbackpacks:netherite_backpack"
+	id: "2181BE7E48E9F7E8"
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["&3Sophisticated Backpacks&r: mochilas com upgrades (ímã, coleta, crafting...)."]
+			icon: "sophisticatedbackpacks:backpack"
+			id: "51DFA4C656092FC2"
+			rewards: [{
+				count: 4
+				id: "018E80859A9BDD8D"
+				item: "minecraft:chest"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "5F4274A54D351220"
+				item: "sophisticatedbackpacks:backpack"
+				type: "item"
+			}]
+			title: "Mochila"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["51DFA4C656092FC2"]
+			id: "1F087C578D4AB73C"
+			rewards: [{
+				id: "47FBED07414FDF64"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "53EE72D4E711B7F6"
+				item: "sophisticatedbackpacks:diamond_backpack"
+				type: "item"
+			}]
+			title: "Mochila de Diamante"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["51DFA4C656092FC2"]
+			id: "3A362120B1153172"
+			rewards: [{
+				id: "18CC7284F55D665E"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [
+				{
+					id: "179372C3E98474B7"
+					item: "sophisticatedstorage:diamond_chest"
+					type: "item"
+				}
+				{
+					id: "01018C75C627FE17"
+					item: "sophisticatedstorage:controller"
+					type: "item"
+				}
+			]
+			title: "Baús Sofisticados"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3A362120B1153172"]
+			id: "3C30C29BF4375C6D"
+			rewards: [{
+				count: 16
+				id: "0F3B7C967613997F"
+				item: "pipez:item_pipe"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "48C806DC40FE2F53"
+					item: "pipez:item_pipe"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "46B3E912B61730D3"
+					item: "pipez:energy_pipe"
+					type: "item"
+				}
+			]
+			title: "Tubos"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			id: "622B1D4A3DA96B8A"
+			rewards: [{
+				id: "1D665A7BDF0760F8"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "24F2773DC65D437B"
+				item: "enderstorage:ender_chest"
+				type: "item"
+			}]
+			title: "Baú do Ender"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			id: "74BEA8FA12C8C87F"
+			optional: true
+			rewards: [{
+				id: "664839652B9397B9"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [{
+				count: 2L
+				id: "34F72B234983FC89"
+				item: "modularrouters:modular_router"
+				type: "item"
+			}]
+			title: "Roteadores Modulares"
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			id: "5D1B404DFC656920"
+			optional: true
+			rewards: [{
+				id: "2C543F13560ED528"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [
+				{
+					id: "05623C56E046FBBB"
+					item: "xnet:controller"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "62913668359F74E8"
+					item: "xnet:connector"
+					type: "item"
+				}
+			]
+			title: "XNet"
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			description: ["Energia sem fio entre qualquer lugar e dimensão."]
+			id: "7507A19B923A5E3B"
+			rewards: [{
+				id: "58A4836446E7FDBC"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					count: 32L
+					id: "5739D23D2B4010D0"
+					item: "fluxnetworks:flux_dust"
+					type: "item"
+				}
+				{
+					id: "152AA7DFA262910A"
+					item: "fluxnetworks:flux_controller"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1D85EF609324D05E"
+					item: "fluxnetworks:flux_plug"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2DC77D0CD1FCBE41"
+					item: "fluxnetworks:flux_point"
+					type: "item"
+				}
+			]
+			title: "Flux Networks"
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependency_requirement: "one_completed"
+			description: ["Uma sala inteira dentro de um bloco. Perfeito para fábricas compactas."]
+			id: "22D2E6AAFAFDF519"
+			rewards: [{
+				id: "1D59C6A8618B7D18"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					id: "0B1524942AC22B83"
+					item: "compactmachines:machine_normal"
+					type: "item"
+				}
+				{
+					id: "6217646F64D29F2B"
+					item: "compactmachines:personal_shrinking_device"
+					type: "item"
+				}
+			]
+			title: "Compact Machines"
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			id: "62D69B23919B1A32"
+			rewards: [{
+				id: "342D2609E2C1CF10"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "382477BD79FB1BDB"
+				item: "sophisticatedbackpacks:netherite_backpack"
+				type: "item"
+			}]
+			title: "Mochila de Netherite"
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["22D2E6AAFAFDF519"]
+			description: [
+				"&3OBJETIVO FINAL LOGÍSTICA&r"
+				"Mochila de netherite, upgrade Omega, Gargantuan Flux Storage, Compact Machine máxima e 4 baús de netherite."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "49F59C7CBBD25721"
+			rewards: [{
+				id: "6E7BFECEB83A97E5"
+				type: "xp_levels"
+				xp_levels: 60
+			}]
+			shape: "octagon"
+			size: 2.0d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					id: "583CE0194478C710"
+					item: "sophisticatedbackpacks:netherite_backpack"
+					type: "item"
+				}
+				{
+					id: "5B87BE890323BBE2"
+					item: "sophisticatedstorage:stack_upgrade_omega_tier"
+					type: "item"
+				}
+				{
+					id: "195387F52A826AE5"
+					item: "fluxnetworks:gargantuan_flux_storage"
+					type: "item"
+				}
+				{
+					id: "2F773244BDF77354"
+					item: "compactmachines:machine_maximum"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5EBDA815CD44DD19"
+					item: "sophisticatedstorage:netherite_chest"
+					type: "item"
+				}
+			]
+			title: "&3&lMestre da Logística"
+			x: 11.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Mochilas, baús, Flux Networks, Compact Machines e tubos."]
+	title: "&3Armazenamento e Logística"
+}

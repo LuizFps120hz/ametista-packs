@@ -1,0 +1,12 @@
+{
+	id: "0504DB91A60EF907"
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{ count: 16, item: "create:precision_mechanism" }
+		{ count: 64, item: "create:brass_ingot" }
+		{ count: 4, item: "create:mechanical_arm" }
+		{ count: 64, item: "create:andesite_alloy" }
+	]
+	title: "Choose one"
+}

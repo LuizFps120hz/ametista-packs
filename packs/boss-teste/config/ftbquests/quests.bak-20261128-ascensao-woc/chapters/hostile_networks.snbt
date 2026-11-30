@@ -1,0 +1,349 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "hostile_networks"
+	group: "7980910DA57FEFBA"
+	icon: "hostilenetworks:deep_learner"
+	id: "0E28A07369C74ED6"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["18B97EA127514771"]
+			description: [
+				"O &bHostile Neural Networks&r transforma monstros em dados. Você treina modelos lutando e depois simula as criaturas para gerar o loot delas sem sair da base."
+				"O primeiro passo é o &eDeep Learner&r: obsidiana, vidro, redstone e repetidores. Ele guarda até quatro modelos e treina todos enquanto você luta."
+			]
+			id: "149C109A76C3B69C"
+			rewards: [
+				{
+					id: "6D091E3EE9417CB1"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "526EE0FD778ACA1C"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "&7Hostile Neural Networks"
+			tasks: [{
+				id: "2817DF4AEFC073E3"
+				item: "hostilenetworks:deep_learner"
+				type: "item"
+			}]
+			title: "Aprendizado Profundo"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"O modelo em branco é a base de tudo. Clique com ele em um monstro para ligar o modelo àquela criatura."
+				"Monstros diferentes precisam de modelos diferentes, então faça alguns de uma vez."
+			]
+			id: "2285E09579423E86"
+			rewards: [
+				{
+					id: "3A4CA6D5260EB7BD"
+					type: "xp"
+					xp: 75
+				}
+				{
+					count: 4
+					id: "49997100A4FCF067"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "4950001A93710B43"
+				item: "hostilenetworks:blank_data_model"
+				type: "item"
+			}]
+			title: "Modelo em Branco"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2285E09579423E86"]
+			description: [
+				"Coloque o modelo no Deep Learner, guarde o Deep Learner no inventário e mate a criatura escolhida. Cada abate conta como dado de treino."
+				"Comece com algo fácil, como zumbis ou esqueletos: o modelo sobe de nível mais rápido e já rende loot útil."
+			]
+			id: "69B6FA210F71D972"
+			rewards: [
+				{
+					id: "47F858928CD56F02"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 16
+					id: "1D49A23998B7AAD2"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+			]
+			subtitle: "&7Treine lutando"
+			tasks: [{
+				id: "38845FB0B33082DA"
+				item: "hostilenetworks:data_model"
+				type: "item"
+			}]
+			title: "Primeiro Modelo"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["69B6FA210F71D972"]
+			description: [
+				"A matriz de previsão é o que a câmara consome a cada simulação. Ferro, ouro, vidro e argila."
+				"Faça um estoque grande: a câmara para quando acaba a matriz."
+			]
+			id: "03DF50838BD27C6A"
+			rewards: [
+				{
+					id: "2F1066ED3978C917"
+					type: "xp"
+					xp: 75
+				}
+				{
+					count: 32
+					id: "28BE323421DF87F7"
+					item: "minecraft:clay_ball"
+					type: "item"
+				}
+			]
+			subtitle: "&7Combustível da simulação"
+			tasks: [{
+				count: 16L
+				id: "796D69DFD1D3F007"
+				item: "hostilenetworks:prediction_matrix"
+				type: "item"
+			}]
+			title: "Matriz de Previsão"
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["69B6FA210F71D972"]
+			description: [
+				"A câmara usa o modelo, uma matriz e energia (RF/FE) para simular uma luta e gerar uma &epredição&r."
+				"Quanto mais alto o nível do modelo, maior a chance de a simulação dar certo. Qualquer gerador de energia do pack serve."
+			]
+			id: "11E17CC36D851B19"
+			rewards: [
+				{
+					id: "31AAD195DC33C08A"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 4
+					id: "4B964172BB4B95ED"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "1C1CEB82E508EE09"
+				item: "hostilenetworks:sim_chamber"
+				type: "item"
+			}]
+			title: "Câmara de Simulação"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["11E17CC36D851B19"]
+			description: [
+				"Modelos de criaturas da superfície geram a &aPrevisão da Superfície&r junto com a predição do monstro."
+				"Ela é usada nas receitas de conversão do mod, então não jogue fora."
+			]
+			id: "4180EF95DBCE01BB"
+			rewards: [{
+				id: "59AC2FFDF498E3B3"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				count: 8L
+				id: "5AA474E17B457D51"
+				item: "hostilenetworks:overworld_prediction"
+				type: "item"
+			}]
+			title: "Previsão da Superfície"
+			x: 10.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["11E17CC36D851B19"]
+			description: [
+				"Blazes, ghasts, esqueletos wither e outras criaturas do Nether geram a &cPrevisão do Nether&r."
+				"Treine um modelo de blaze cedo: o loot de bastões de blaze vale muito no resto do pack."
+			]
+			id: "09C76FA3AE1CEC73"
+			rewards: [
+				{
+					id: "1530BD93BD545A27"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 8
+					id: "7576BD26AB4E7316"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "3B6D9020FC4DEF07"
+				item: "hostilenetworks:nether_prediction"
+				type: "item"
+			}]
+			title: "Previsão do Nether"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["11E17CC36D851B19"]
+			description: [
+				"Endermen e shulkers geram a &5Previsão do End&r."
+				"Um modelo de enderman em nível alto resolve o problema de pérolas do Ender para sempre."
+			]
+			id: "3AFAC59CBE368EC2"
+			rewards: [
+				{
+					id: "5F386E6D7A4CE14B"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 16
+					id: "7A2D17D384382EBB"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "3C927181E610A0C4"
+				item: "hostilenetworks:end_prediction"
+				type: "item"
+			}]
+			title: "Previsão do End"
+			x: 10.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3AFAC59CBE368EC2"]
+			description: [
+				"O fabricador transforma as predições no loot da criatura. Você escolhe qual item quer receber."
+				"Ele pede netherite na receita, então é um investimento. Coloque um ao lado de cada câmara para automatizar."
+			]
+			id: "6B694AAF3B9E795B"
+			rewards: [
+				{
+					id: "41A651C566D623F5"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 4
+					id: "0BDE8B0F7C8587C3"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "24D78B8CB775B92F"
+				item: "hostilenetworks:loot_fabricator"
+				type: "item"
+			}]
+			title: "Fabricador de Loot"
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["11E17CC36D851B19"]
+			description: [
+				"Tenha quatro modelos de criaturas diferentes, um em cada espaço do Deep Learner."
+				"Treinar quatro ao mesmo tempo acelera muito: cada abate conta só para o modelo daquela criatura, então escolha os mobs que você mais encontra."
+			]
+			id: "22E6EC3440EE9CDE"
+			rewards: [
+				{
+					id: "5414E71575340C05"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 32
+					id: "5FF93D38B5972BEC"
+					item: "hostilenetworks:prediction_matrix"
+					type: "item"
+				}
+			]
+			subtitle: "&7Vários modelos"
+			tasks: [{
+				count: 4L
+				id: "1E0EBE226B5FA2CA"
+				item: "hostilenetworks:data_model"
+				type: "item"
+			}]
+			title: "Arquivo de Dados"
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6B694AAF3B9E795B"]
+			description: [
+				"Duas câmaras e dois fabricadores rodando juntos. Ligue tudo com canos ou com o seu sistema de armazenamento."
+				"Com isso você tem uma fazenda de mobs que não precisa de spawner e não faz lag de entidades."
+			]
+			id: "7F5242470ED4BB1E"
+			rewards: [
+				{
+					id: "31ECA147971475BB"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "6CAE0E3F980F51D2"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "&7Automação"
+			tasks: [
+				{
+					count: 2L
+					id: "47154F47F47D608C"
+					item: "hostilenetworks:sim_chamber"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "05503F15C474A749"
+					item: "hostilenetworks:loot_fabricator"
+					type: "item"
+				}
+			]
+			title: "Linha de Produção"
+			x: 15.0d
+			y: 0.0d
+		}
+	]
+	title: "&bHostile Neural Networks"
+}

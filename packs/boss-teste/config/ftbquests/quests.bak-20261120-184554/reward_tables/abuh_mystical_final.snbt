@@ -1,0 +1,12 @@
+{
+	id: "414A51EFBFAC7215"
+	loot_size: 1
+	order_index: 12
+	rewards: [
+		{ count: 4, item: "mysticalagradditions:insanium_gemstone_block" }
+		{ count: 2, item: "mysticalagriculture:awakened_supremium_upgrade" }
+		{ count: 8, item: "mysticalagradditions:dragon_scale" }
+		{ item: "mysticaladaptations:insanium_reprocessor" }
+	]
+	title: "Escolha uma recompensa"
+}

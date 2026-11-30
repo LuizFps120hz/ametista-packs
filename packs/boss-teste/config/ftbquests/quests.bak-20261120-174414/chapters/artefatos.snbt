@@ -1,0 +1,1296 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "artefatos"
+	group: "486134B48CA6D75C"
+	icon: "artifacts:crystal_heart"
+	id: "6CAA2C2F422510D3"
+	order_index: 2
+	quest_links: [{
+		id: "68139ABF3B9DD1AA"
+		linked_quest: "46F56064D6D7C762"
+		shape: "rsquare"
+		x: -3.0d
+		y: 0.0d
+	}]
+	quests: [
+		{
+			dependencies: ["46F56064D6D7C762"]
+			description: [
+				"Artefatos são acessórios de &6Curios&r: equipe-os nos espaços extras do inventário."
+				"&6Artifacts&r: encontrados em baús e com Mimics. &6Relics&r: sobem de nível com o uso. &6Celestial&r: craftáveis e poderosos."
+			]
+			icon: "artifacts:crystal_heart"
+			id: "0F880283CF37D8D2"
+			rewards: [{
+				id: "3BF9D56B471609DD"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "58B94310960948FF"
+				type: "checkmark"
+			}]
+			title: "Caçador de Tesouros"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0F880283CF37D8D2"]
+			description: ["Respiração aquática."]
+			id: "6831A4A8197657BA"
+			rewards: [{
+				id: "4FB91F8D97E2BAF3"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Artifacts: Cabeça e Pescoço"
+			tasks: [{
+				id: "7DDE0DF042333502"
+				item: "artifacts:snorkel"
+				type: "item"
+			}]
+			title: "Snorkel"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6831A4A8197657BA"]
+			description: ["Enxergue no escuro."]
+			id: "044492A3A7C52F46"
+			rewards: [{
+				id: "7A45CD06EB86C616"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				id: "6127DA508AFD5942"
+				item: "artifacts:night_vision_goggles"
+				type: "item"
+			}]
+			title: "Óculos de Visão Noturna"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["044492A3A7C52F46"]
+			description: ["Sorte, descontos e montaria."]
+			id: "210920DE4B9A6D5F"
+			rewards: [{
+				id: "1D1FFCA76BBF1359"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					id: "2D35727E06855DE3"
+					item: "artifacts:superstitious_hat"
+					type: "item"
+				}
+				{
+					id: "4F5CB11CD5EFC21D"
+					item: "artifacts:villager_hat"
+					type: "item"
+				}
+				{
+					id: "2A01F4BD1E7A0045"
+					item: "artifacts:cowboy_hat"
+					type: "item"
+				}
+			]
+			title: "Chapéus"
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["210920DE4B9A6D5F"]
+			description: ["Sorte e invisibilidade."]
+			id: "59E8CD259C3AF4CA"
+			rewards: [{
+				id: "6038AFA4C26BEB9A"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					id: "00F0AEDC2AB447E0"
+					item: "artifacts:lucky_scarf"
+					type: "item"
+				}
+				{
+					id: "7354BCEA59DE2039"
+					item: "artifacts:scarf_of_invisibility"
+					type: "item"
+				}
+			]
+			title: "Cachecóis"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["59E8CD259C3AF4CA"]
+			description: ["Invencibilidade e velocidade quando ferido."]
+			id: "11C3190CB08BD0AD"
+			rewards: [{
+				id: "6FD16AD9812EE971"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "480F6D9881D143D3"
+					item: "artifacts:cross_necklace"
+					type: "item"
+				}
+				{
+					id: "11B8EB3EE6EF2209"
+					item: "artifacts:panic_necklace"
+					type: "item"
+				}
+			]
+			title: "Colares"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["11C3190CB08BD0AD"]
+			description: ["Contra-ataques elementais."]
+			id: "1A0F41E2510960E9"
+			rewards: [{
+				id: "2D7C87B4D64A9DAD"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					id: "674CCB2FFF67171C"
+					item: "artifacts:shock_pendant"
+					type: "item"
+				}
+				{
+					id: "7E4C7AD5E9124E89"
+					item: "artifacts:flame_pendant"
+					type: "item"
+				}
+				{
+					id: "2AD6F5F9CD2379C8"
+					item: "artifacts:thorn_pendant"
+					type: "item"
+				}
+			]
+			title: "Pingentes"
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A0F41E2510960E9"]
+			description: ["Ande no fundo da água."]
+			id: "31264016BE583296"
+			rewards: [{
+				id: "6CD34547CC453693"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [{
+				id: "50D8E4E5074DAD91"
+				item: "artifacts:charm_of_sinking"
+				type: "item"
+			}]
+			title: "Amuleto de Afundar"
+			x: 14.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0F880283CF37D8D2"]
+			description: ["Mineração e ataque mais rápidos."]
+			id: "16C21EF32D5169F5"
+			rewards: [{
+				id: "3A28A542FE463BBD"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Artifacts: Mãos e Pés"
+			tasks: [
+				{
+					id: "42CB7570F30DB3DE"
+					item: "artifacts:digging_claws"
+					type: "item"
+				}
+				{
+					id: "51A258B51C110209"
+					item: "artifacts:feral_claws"
+					type: "item"
+				}
+			]
+			title: "Garras"
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["16C21EF32D5169F5"]
+			description: ["Força, fogo e roubo de vida."]
+			id: "057F3467E10D537B"
+			rewards: [{
+				id: "186D139EA8677B82"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [
+				{
+					id: "3F3D64658F39AB04"
+					item: "artifacts:power_glove"
+					type: "item"
+				}
+				{
+					id: "1699A8FEC94A70A3"
+					item: "artifacts:fire_gauntlet"
+					type: "item"
+				}
+				{
+					id: "6D04A31724D64EEB"
+					item: "artifacts:vampiric_glove"
+					type: "item"
+				}
+			]
+			title: "Luvas"
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["057F3467E10D537B"]
+			description: ["Empurre inimigos."]
+			id: "2B381BA8F44F584C"
+			rewards: [{
+				id: "73A8F1256A213AFE"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "0768CA455343674C"
+				item: "artifacts:pocket_piston"
+				type: "item"
+			}]
+			title: "Pistão de Bolso"
+			x: 6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2B381BA8F44F584C"]
+			description: ["Mais XP e... cebola."]
+			id: "339A80EDEF78CCAB"
+			rewards: [{
+				id: "5F6108E409847D29"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					id: "63F1924B9EA72903"
+					item: "artifacts:golden_hook"
+					type: "item"
+				}
+				{
+					id: "08ABE1923B305B01"
+					item: "artifacts:onion_ring"
+					type: "item"
+				}
+			]
+			title: "Anzol Dourado"
+			x: 8.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["339A80EDEF78CCAB"]
+			description: ["Corrida, pulo e corrida na água."]
+			id: "558286D51E116396"
+			rewards: [{
+				id: "417118A62768A03D"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "2395D54B6F6261C7"
+					item: "artifacts:running_shoes"
+					type: "item"
+				}
+				{
+					id: "24198D9CA8CBA912"
+					item: "artifacts:bunny_hoppers"
+					type: "item"
+				}
+				{
+					id: "36CFE9957C558755"
+					item: "artifacts:aqua_dashers"
+					type: "item"
+				}
+			]
+			title: "Calçados Velozes"
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["558286D51E116396"]
+			description: ["Cada uma com um efeito único."]
+			id: "19351BDCE525AA82"
+			rewards: [{
+				id: "1E46068EC724788E"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					id: "65D4D6D8E3EDF2B1"
+					item: "artifacts:kitty_slippers"
+					type: "item"
+				}
+				{
+					id: "3C8537C46E490A93"
+					item: "artifacts:snowshoes"
+					type: "item"
+				}
+				{
+					id: "22ACDB3F92ECEAF4"
+					item: "artifacts:steadfast_spikes"
+					type: "item"
+				}
+				{
+					id: "59F34EBE384DA0D1"
+					item: "artifacts:flippers"
+					type: "item"
+				}
+				{
+					id: "74EFA42576B98D78"
+					item: "artifacts:rooted_boots"
+					type: "item"
+				}
+			]
+			title: "Botas Especiais"
+			x: 12.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0F880283CF37D8D2"]
+			description: ["Mais vida máxima."]
+			id: "5DEAD6FF98212F1D"
+			rewards: [{
+				id: "6389AD4E0A2435B0"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Artifacts: Diversos"
+			tasks: [{
+				id: "3C6B2F945585B5CD"
+				item: "artifacts:crystal_heart"
+				type: "item"
+			}]
+			title: "Coração de Cristal"
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5DEAD6FF98212F1D"]
+			description: ["Pulo duplo!"]
+			id: "46D81D9EF006AA63"
+			rewards: [{
+				id: "6A2A3B6DD2FBFA37"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				id: "0B75956F52656173"
+				item: "artifacts:cloud_in_a_bottle"
+				type: "item"
+			}]
+			title: "Nuvem na Garrafa"
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["46D81D9EF006AA63"]
+			description: ["Teleporta você ao morrer."]
+			id: "01686B9F17B4350A"
+			rewards: [{
+				id: "2CA95D09483380E1"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "1603BE3036C0ED46"
+				item: "artifacts:chorus_totem"
+				type: "item"
+			}]
+			title: "Totem do Coro"
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["01686B9F17B4350A"]
+			description: ["Queda lenta e proteção contra chuva."]
+			id: "4C9BFC79CF71097B"
+			rewards: [{
+				id: "3E33D4FF85CD7E6E"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [{
+				id: "4273F01E880DC739"
+				item: "artifacts:umbrella"
+				type: "item"
+			}]
+			title: "Guarda-Chuva"
+			x: 8.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4C9BFC79CF71097B"]
+			description: ["Nunca mais passe fome."]
+			id: "3E68BFB1A77F376A"
+			rewards: [{
+				id: "0F40D8AA9B8D09D8"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "747F3DA198886DBC"
+					item: "artifacts:everlasting_beef"
+					type: "item"
+				}
+				{
+					id: "0C5664D574A00041"
+					item: "artifacts:eternal_steak"
+					type: "item"
+				}
+			]
+			title: "Comida Infinita"
+			x: 10.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3E68BFB1A77F376A"]
+			description: ["Puxa itens até você."]
+			id: "396FEB23EDCFE224"
+			rewards: [{
+				id: "62AB2FF8A1467D98"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [{
+				id: "6BEF308D3AB35330"
+				item: "artifacts:universal_attractor"
+				type: "item"
+			}]
+			title: "Atrator Universal"
+			x: 12.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["396FEB23EDCFE224"]
+			description: ["Almofada de pum e boia de flamingo."]
+			id: "41717BBEB55D776A"
+			rewards: [{
+				id: "290EF0CDBEC64ED4"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [
+				{
+					id: "57DBE3FC503FA8C2"
+					item: "artifacts:whoopee_cushion"
+					type: "item"
+				}
+				{
+					id: "2FE59C7D7B69C983"
+					item: "artifacts:helium_flamingo"
+					type: "item"
+				}
+			]
+			title: "Diversão"
+			x: 14.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["31264016BE583296"]
+			description: ["Estude relíquias para liberar habilidades."]
+			id: "4C8D3139FFE6729D"
+			rewards: [{
+				id: "287D57669B6D41B3"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Relics"
+			tasks: [{
+				id: "195ECD6981F46792"
+				item: "relics:researching_table"
+				type: "item"
+			}]
+			title: "Mesa de Pesquisa"
+			x: 16.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4C8D3139FFE6729D"]
+			description: ["Mais espaços de acessório e bônus."]
+			id: "11F6758316F55A12"
+			rewards: [{
+				id: "1EF2E7E05B6166CE"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [
+				{
+					id: "30939290F90C9DD0"
+					item: "relics:leather_belt"
+					type: "item"
+				}
+				{
+					id: "6EB09844B1B805BA"
+					item: "relics:hunter_belt"
+					type: "item"
+				}
+				{
+					id: "346F55E54CC73046"
+					item: "relics:drowned_belt"
+					type: "item"
+				}
+			]
+			title: "Cintos"
+			x: 18.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["11F6758316F55A12"]
+			description: ["Volte para casa."]
+			id: "321102B2E82D895D"
+			rewards: [{
+				id: "54E162BCCCE35D01"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "0C7EAE7CD1913096"
+				item: "relics:magic_mirror"
+				type: "item"
+			}]
+			title: "Espelho Mágico"
+			x: 20.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["321102B2E82D895D"]
+			description: ["Mais flechas e um cavalo de bolso."]
+			id: "1376DD6357008EB7"
+			rewards: [{
+				id: "0DBFE88847F30B01"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					id: "6E60B2259041CFE5"
+					item: "relics:arrow_quiver"
+					type: "item"
+				}
+				{
+					id: "397024BE9C48383D"
+					item: "relics:horse_flute"
+					type: "item"
+				}
+			]
+			title: "Aljava"
+			x: 22.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1376DD6357008EB7"]
+			description: ["Velocidade sobre rodas e gelo."]
+			id: "21E8945CE97071AB"
+			rewards: [{
+				id: "2DCBCE4BEADDEFB5"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "5CCAC46D52E01C7B"
+					item: "relics:roller_skates"
+					type: "item"
+				}
+				{
+					id: "746E121B46A1B8F2"
+					item: "relics:ice_skates"
+					type: "item"
+				}
+			]
+			title: "Patins"
+			x: 24.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["21E8945CE97071AB"]
+			description: ["Ande sobre lava e água."]
+			id: "676B7B18F903F3EA"
+			rewards: [{
+				id: "420DDB85EA1059D8"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					id: "5E00C10E4CADA828"
+					item: "relics:magma_walker"
+					type: "item"
+				}
+				{
+					id: "5655860DBCB576B6"
+					item: "relics:aqua_walker"
+					type: "item"
+				}
+			]
+			title: "Andarilhos"
+			x: 26.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["676B7B18F903F3EA"]
+			description: ["Piglins amigáveis e anti-teleporte."]
+			id: "11AE7EC92FF082F4"
+			rewards: [{
+				id: "1F7F248269ADDFDA"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [
+				{
+					id: "4CE152941140405E"
+					item: "relics:bastion_ring"
+					type: "item"
+				}
+				{
+					id: "42D4F6CFC5E7B10D"
+					item: "relics:chorus_inhibitor"
+					type: "item"
+				}
+			]
+			title: "Anéis"
+			x: 28.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"11AE7EC92FF082F4"
+				"48EE94A31EBA480E"
+			]
+			description: ["Voe sem foguetes."]
+			id: "542D6254E3C4D1B9"
+			rewards: [{
+				id: "61D16290C41D7804"
+				type: "xp"
+				xp: 275
+			}]
+			tasks: [{
+				id: "1F97EDBB47F10A58"
+				item: "relics:elytra_booster"
+				type: "item"
+			}]
+			title: "Propulsor de Elytra"
+			x: 30.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["542D6254E3C4D1B9"]
+			description: ["Reflexão, choque e cura."]
+			id: "26A5AA0AABC1EDFC"
+			rewards: [{
+				id: "20131563F3DEE56D"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [
+				{
+					id: "713932C3BFD0DEDB"
+					item: "relics:reflection_necklace"
+					type: "item"
+				}
+				{
+					id: "602CD52E5CCA5595"
+					item: "relics:jellyfish_necklace"
+					type: "item"
+				}
+				{
+					id: "2BBFF3A70D3A4786"
+					item: "relics:holy_locket"
+					type: "item"
+				}
+			]
+			title: "Colares Relíquia"
+			x: 32.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["26A5AA0AABC1EDFC"]
+			description: ["As relíquias mais poderosas."]
+			id: "04C7A7FC6051797F"
+			rewards: [{
+				id: "164F7112E343DD34"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [
+				{
+					id: "1E56A3D0E5D3B773"
+					item: "relics:infinity_ham"
+					type: "item"
+				}
+				{
+					id: "1AA6CA7EE2800C77"
+					item: "relics:shadow_glaive"
+					type: "item"
+				}
+				{
+					id: "54FB021DFF5C85EF"
+					item: "relics:space_dissector"
+					type: "item"
+				}
+			]
+			title: "Relíquias Lendárias"
+			x: 34.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5DEAD6FF98212F1D"]
+			description: ["Anéis básicos com bônus."]
+			id: "1482ED463C1AF8F5"
+			rewards: [{
+				id: "44F648069182B570"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Celestial Artifacts"
+			tasks: [
+				{
+					id: "2F572AFCCAEBFA4D"
+					item: "celestial_artifacts:gold_ring"
+					type: "item"
+				}
+				{
+					id: "53B9718978AAE0C4"
+					item: "celestial_artifacts:diamond_ring"
+					type: "item"
+				}
+				{
+					id: "23734283F41947E1"
+					item: "celestial_artifacts:emerald_ring"
+					type: "item"
+				}
+			]
+			title: "Anéis Preciosos"
+			x: 4.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1482ED463C1AF8F5"]
+			description: ["Resistência extra."]
+			id: "6EFD21DFB07B4D7B"
+			rewards: [{
+				id: "14F675C1B9D3F9A7"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				id: "340F631780567594"
+				item: "celestial_artifacts:netherite_ring"
+				type: "item"
+			}]
+			title: "Anel de Netherite"
+			x: 6.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6EFD21DFB07B4D7B"]
+			description: ["Raio, gelo e voo."]
+			id: "767C7440E220E92D"
+			rewards: [{
+				id: "6399F89AABABCE28"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					id: "220509C775A0723B"
+					item: "celestial_artifacts:thunder_ring"
+					type: "item"
+				}
+				{
+					id: "7EB4F95E633953AC"
+					item: "celestial_artifacts:freeze_ring"
+					type: "item"
+				}
+				{
+					id: "02B11478E5E2AD89"
+					item: "celestial_artifacts:flight_ring"
+					type: "item"
+				}
+			]
+			title: "Anéis Elementais"
+			x: 8.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["767C7440E220E92D"]
+			description: ["Regeneração."]
+			id: "75DD149210085D74"
+			rewards: [{
+				id: "23E249F370E41CD1"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					id: "05100D1E609B1AAE"
+					item: "celestial_artifacts:ring_of_life"
+					type: "item"
+				}
+				{
+					id: "0CA64921AA7363A8"
+					item: "celestial_artifacts:life_bracelet"
+					type: "item"
+				}
+			]
+			title: "Anel da Vida"
+			x: 10.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["75DD149210085D74"]
+			description: ["Bônus para espadas."]
+			id: "278EE9B582121D75"
+			rewards: [{
+				id: "061C5D86C448BCBF"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "267F1C2D6E3C3A51"
+					item: "celestial_artifacts:iron_scabbard"
+					type: "item"
+				}
+				{
+					id: "30FDF93D38B1F995"
+					item: "celestial_artifacts:titan_scabbard"
+					type: "item"
+				}
+			]
+			title: "Bainhas"
+			x: 12.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["278EE9B582121D75"]
+			description: ["Poderes divinos."]
+			id: "22ED6470CA3DDD2B"
+			rewards: [{
+				id: "0FD8F0AD1B724976"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					id: "1DD4D8F8635526EB"
+					item: "celestial_artifacts:prayer_crown"
+					type: "item"
+				}
+				{
+					id: "02EE987298442C07"
+					item: "celestial_artifacts:spirit_crown"
+					type: "item"
+				}
+				{
+					id: "1725CE7B2A8AE0AB"
+					item: "celestial_artifacts:sea_god_crown"
+					type: "item"
+				}
+			]
+			title: "Coroas"
+			x: 14.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["22ED6470CA3DDD2B"]
+			description: ["Poder celestial."]
+			id: "790C5EA5376C027C"
+			rewards: [{
+				id: "3875402C017E4F09"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [
+				{
+					id: "6F95A059FAE2820E"
+					item: "celestial_artifacts:angel_heart"
+					type: "item"
+				}
+				{
+					id: "5F9CC2BB5F8633EC"
+					item: "celestial_artifacts:angel_pearl"
+					type: "item"
+				}
+			]
+			title: "Coração de Anjo"
+			x: 16.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["790C5EA5376C027C"]
+			description: ["Poder infernal."]
+			id: "398ADDAEC2D5CB61"
+			rewards: [{
+				id: "2345954543BC1B2C"
+				type: "xp"
+				xp: 275
+			}]
+			tasks: [
+				{
+					id: "4BE000868D5D58DB"
+					item: "celestial_artifacts:demon_heart"
+					type: "item"
+				}
+				{
+					id: "73632B17B7938F7E"
+					item: "celestial_artifacts:demon_curse"
+					type: "item"
+				}
+			]
+			title: "Coração de Demônio"
+			x: 18.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["398ADDAEC2D5CB61"]
+			description: ["Ferramentas celestiais."]
+			id: "4F189B510E88F455"
+			rewards: [{
+				id: "2D5EC2DDF86F2627"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [
+				{
+					id: "3AC1E94921D4DAD7"
+					item: {
+						Count: 1
+						id: "celestial_artifacts:earth_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "46BC617AA97ABDE5"
+					item: {
+						Count: 1
+						id: "celestial_artifacts:earth_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "19CAB2D53123F81E"
+					item: "celestial_artifacts:holy_sword"
+					type: "item"
+				}
+			]
+			title: "Ferramentas da Terra"
+			x: 20.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4F189B510E88F455"]
+			description: ["Um artefato cósmico."]
+			id: "0ACC9B44EE171823"
+			rewards: [{
+				id: "34570D9762880A4E"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				id: "4616610988E42080"
+				item: "celestial_artifacts:nebula_cube"
+				type: "item"
+			}]
+			title: "Cubo Nebular"
+			x: 22.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5DEAD6FF98212F1D"]
+			description: ["&6Baubley Heart Canisters&r: corações de chefes viram vida máxima permanente."]
+			id: "2F07483C38A454E2"
+			rewards: [{
+				id: "70D93BAB9BBDE07D"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&7Addon: Baubley Heart Canisters"
+			tasks: [
+				{
+					id: "6D71967757AE472C"
+					item: "bhc:red_heart"
+					type: "item"
+				}
+				{
+					id: "5603A105A4AF8FBE"
+					item: "bhc:canister"
+					type: "item"
+				}
+				{
+					id: "1F484DA53D39993C"
+					item: "bhc:red_heart_canister"
+					type: "item"
+				}
+			]
+			title: "Coração Vermelho"
+			x: 4.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2F07483C38A454E2"]
+			description: ["Mais vida."]
+			id: "101D5766AE9A0F58"
+			rewards: [{
+				id: "5CFF7068636218F5"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [
+				{
+					id: "064ACF81BECE90E4"
+					item: "bhc:yellow_heart"
+					type: "item"
+				}
+				{
+					id: "7FD80997FD3FA6F1"
+					item: "bhc:yellow_heart_canister"
+					type: "item"
+				}
+			]
+			title: "Coração Amarelo"
+			x: 6.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["101D5766AE9A0F58"]
+			description: ["Ainda mais vida."]
+			id: "0507A5FA3C7C6A21"
+			rewards: [{
+				id: "6C4740062288B1C5"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					id: "59B25DCED1E3BB26"
+					item: "bhc:green_heart"
+					type: "item"
+				}
+				{
+					id: "6C66FDADF7B52E46"
+					item: "bhc:green_heart_canister"
+					type: "item"
+				}
+			]
+			title: "Coração Verde"
+			x: 8.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0507A5FA3C7C6A21"]
+			description: ["O último dos corações coloridos."]
+			id: "5B33F05ED4A55A35"
+			rewards: [{
+				id: "1E19BDA4CE2DC58D"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					id: "016F882A7894FC41"
+					item: "bhc:blue_heart"
+					type: "item"
+				}
+				{
+					id: "5B988817732548FA"
+					item: "bhc:blue_heart_canister"
+					type: "item"
+				}
+			]
+			title: "Coração Azul"
+			x: 10.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["5B33F05ED4A55A35"]
+			description: ["Guarde os recipientes num amuleto."]
+			id: "34370F7A813CCB21"
+			rewards: [{
+				id: "44AEBBA0DD5C701E"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "1F368463275D5DED"
+					item: "bhc:heart_amulet"
+					type: "item"
+				}
+				{
+					id: "1A31A845C73781CC"
+					item: "bhc:relic_apple"
+					type: "item"
+				}
+			]
+			title: "Amuleto do Coração"
+			x: 12.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["34370F7A813CCB21"]
+			description: ["O poder máximo dos corações."]
+			id: "3D4412B21F92E1EA"
+			rewards: [{
+				id: "78194F18F2963FF8"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [
+				{
+					id: "6FB7128DF8415AC9"
+					item: "bhc:soul_heart_crystal"
+					type: "item"
+				}
+				{
+					id: "45F23F6F24494B43"
+					item: "bhc:soul_heart_canister"
+					type: "item"
+				}
+				{
+					id: "3AC911C0C5D5F903"
+					item: "bhc:soul_heart_amulet"
+					type: "item"
+				}
+			]
+			title: "Coração da Alma"
+			x: 14.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3D4412B21F92E1EA"]
+			description: ["Armas que roubam vida."]
+			id: "79F03EC193A9EE48"
+			rewards: [{
+				id: "5258C25033E79BD7"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [
+				{
+					id: "40E4107CC19B71EC"
+					item: "bhc:blade_of_vitality"
+					type: "item"
+				}
+				{
+					id: "6750ED35215CF84A"
+					item: "bhc:wither_bone"
+					type: "item"
+				}
+			]
+			title: "Lâminas da Vitalidade"
+			x: 16.5d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"31264016BE583296"
+				"19351BDCE525AA82"
+				"41717BBEB55D776A"
+				"04C7A7FC6051797F"
+				"0ACC9B44EE171823"
+				"79F03EC193A9EE48"
+			]
+			description: [
+				"&6OBJETIVO FINAL ARTEFATOS&r"
+				"Os acessórios mais raros dos três mods."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "192725ED4EF932CC"
+			rewards: [{
+				id: "554D179C57C21495"
+				type: "xp_levels"
+				xp_levels: 80
+			}]
+			shape: "octagon"
+			size: 2.5d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					id: "6C32972E7AAEE925"
+					item: "artifacts:crystal_heart"
+					type: "item"
+				}
+				{
+					id: "12E1931D6EBEBFA3"
+					item: "artifacts:cloud_in_a_bottle"
+					type: "item"
+				}
+				{
+					id: "1B271678B657DB9B"
+					item: "artifacts:universal_attractor"
+					type: "item"
+				}
+				{
+					id: "324ABBAD6FFCA51B"
+					item: "relics:magic_mirror"
+					type: "item"
+				}
+				{
+					id: "74E99D4CC5DF526D"
+					item: "relics:infinity_ham"
+					type: "item"
+				}
+				{
+					id: "1A750C105E341F9A"
+					item: "relics:shadow_glaive"
+					type: "item"
+				}
+				{
+					id: "7983E20B718CA484"
+					item: "celestial_artifacts:angel_heart"
+					type: "item"
+				}
+				{
+					id: "01ECFA041B24B99E"
+					item: "celestial_artifacts:demon_heart"
+					type: "item"
+				}
+				{
+					id: "4A7B7F4699A263DC"
+					item: "celestial_artifacts:nebula_cube"
+					type: "item"
+				}
+			]
+			title: "&6&lColecionador"
+			x: 37.5d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Acessórios mágicos de Artifacts, Relics e Celestial Artifacts."]
+	title: "&6Artefatos e Relíquias"
+}

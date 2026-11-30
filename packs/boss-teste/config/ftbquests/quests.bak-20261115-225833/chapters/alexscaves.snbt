@@ -1,0 +1,407 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "alexscaves"
+	group: ""
+	icon: "alexscaves:tremorzilla_egg"
+	id: "42A66BC2C90B2549"
+	order_index: 16
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Troque com o &aCartógrafo Subterrâneo&r ou faça um Cave Map com tablet de caverna."
+				"Há 5 biomas: Magnético, Primordial, Tóxico, Abissal e Esquecido."
+			]
+			icon: "alexscaves:cave_map"
+			id: "745EE7975820F141"
+			rewards: [{
+				id: "6E1F8928EBEAB2E0"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0782C7DD0C5EAD0A"
+				item: "alexscaves:cave_map"
+				type: "item"
+			}]
+			title: "Mapa das Cavernas"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["745EE7975820F141"]
+			id: "70B95893DC65B472"
+			rewards: [{
+				id: "3AEE9E4B9FC2DACC"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "30E2344C33500242"
+					item: "alexscaves:scarlet_neodymium_ingot"
+					type: "item"
+				}
+				{
+					id: "3CC88608E2FF7C96"
+					item: {
+						Count: 1
+						id: "alexscaves:galena_gauntlet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Cavernas Magnéticas"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["745EE7975820F141"]
+			id: "1979E8E6AAEC817C"
+			rewards: [{
+				id: "00FD50804ABA1027"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					id: "48C4B02F35237223"
+					item: "alexscaves:tectonic_shard"
+					type: "item"
+				}
+				{
+					id: "3280FD1F4464F24B"
+					item: {
+						Count: 1
+						id: "alexscaves:primordial_tunic"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Cavernas Primordiais"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["745EE7975820F141"]
+			id: "4BDF5F31C5D7991E"
+			rewards: [{
+				id: "1B6864F59DC13DB5"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "0010B723FAE54A9A"
+					item: "alexscaves:uranium"
+					type: "item"
+				}
+				{
+					id: "64CC15969746C231"
+					item: {
+						Count: 1
+						id: "alexscaves:hazmat_mask"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0BE038842497A47A"
+					item: {
+						Count: 1
+						id: "alexscaves:hazmat_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Cavernas Tóxicas"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["745EE7975820F141"]
+			id: "29E286BF06B76BF8"
+			rewards: [{
+				id: "20948B98873C0906"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					id: "403EF6E61A8AC44A"
+					item: {
+						Count: 1
+						id: "alexscaves:sea_staff"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2F88384FBB218FEE"
+					item: {
+						Count: 1
+						id: "alexscaves:ortholance"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Abismo"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["745EE7975820F141"]
+			id: "496584CADEA88EF9"
+			rewards: [{
+				id: "319DAB71FD7CF789"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					id: "0D0836E5C6507C23"
+					item: "alexscaves:pure_darkness"
+					type: "item"
+				}
+				{
+					id: "665C3CE8F927F6F1"
+					item: {
+						Count: 1
+						id: "alexscaves:dreadbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Cavernas Esquecidas"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "4DFB9708DDEF9446"
+			rewards: [{
+				id: "1C0566BB4A4FED5F"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [
+				{
+					id: "7396FC9DECAB9948"
+					item: "alexscaves:raygun"
+					type: "item"
+				}
+				{
+					id: "65B8778740CB584E"
+					item: "alexscaves:nuclear_furnace"
+					type: "item"
+				}
+			]
+			title: "Raygun"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1979E8E6AAEC817C"]
+			id: "6C8871AAD93B2282"
+			rewards: [{
+				id: "3FF598CB4DA3799C"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "alexscaves:luxtructosaurus"
+				icon: "alexscaves:tectonic_shard"
+				id: "3544EA0A4928447B"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Luxtructosaurus"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["29E286BF06B76BF8"]
+			id: "5AB67F5005C87C40"
+			rewards: [{
+				id: "0F617822F7998F05"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "alexscaves:hullbreaker"
+				icon: {
+					Count: 1
+					id: "alexscaves:ortholance"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "1338740719D22FE0"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Hullbreaker"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			id: "00E88D837693ACC7"
+			rewards: [{
+				id: "0A6064DFD56CF4D1"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "alexscaves:forsaken"
+				icon: "alexscaves:pure_darkness"
+				id: "549E5231EEE04BC4"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Forsaken"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			description: ["&cNão detone perto da base.&r Sério."]
+			id: "68A3FC638D6660C8"
+			rewards: [{
+				id: "6F0AFA4967E389C9"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [
+				{
+					id: "55A6DB50EE9F3F70"
+					item: "alexscaves:nuclear_bomb"
+					type: "item"
+				}
+				{
+					id: "11FEDFB6A97D410F"
+					item: "alexscaves:remote_detonator"
+					type: "item"
+				}
+			]
+			title: "&cBomba Nuclear"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["70B95893DC65B472"]
+			description: ["Choque um ovo de Tremorzilla e domestique o kaiju atômico."]
+			id: "176BA0170ACAB5CC"
+			rewards: [{
+				id: "78E7203FB2DC5351"
+				type: "xp_levels"
+				xp_levels: 30
+			}]
+			size: 1.25d
+			tasks: [{
+				id: "1E3D4D3CAB234265"
+				item: "alexscaves:tremorzilla_egg"
+				type: "item"
+			}]
+			title: "&2Tremorzilla"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"176BA0170ACAB5CC"
+				"5AB67F5005C87C40"
+				"00E88D837693ACC7"
+			]
+			description: [
+				"&aOBJETIVO FINAL ALEX'S CAVES&r"
+				"Ovo de Tremorzilla, 4 bombas nucleares, embrião imortal, totem de possessão, dreadbow e raygun."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "6DA3A7273C226324"
+			rewards: [{
+				id: "1365E708C9DD418C"
+				type: "xp_levels"
+				xp_levels: 80
+			}]
+			shape: "octagon"
+			size: 2.0d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					id: "7BCEA6209AAD1064"
+					item: "alexscaves:tremorzilla_egg"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7F837BEC14025EC8"
+					item: "alexscaves:nuclear_bomb"
+					type: "item"
+				}
+				{
+					id: "198D35A70A97CE02"
+					item: "alexscaves:immortal_embryo"
+					type: "item"
+				}
+				{
+					id: "49C98C59227CC61B"
+					item: {
+						Count: 1
+						id: "alexscaves:totem_of_possession"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2CFFE80F903E470B"
+					item: {
+						Count: 1
+						id: "alexscaves:dreadbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4EA8848EB65159EF"
+					item: "alexscaves:raygun"
+					type: "item"
+				}
+			]
+			title: "&a&lExplorador das Profundezas"
+			x: 9.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Cinco biomas subterrâneos e seus segredos."]
+	title: "&aAlex's Caves"
+}

@@ -1,0 +1,355 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cataclysm"
+	group: ""
+	icon: "cataclysm:ignitium_ingot"
+	id: "31238DFAC28364E7"
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["18B97EA127514771"]
+			description: [
+				"Cada chefe do &4Cataclysm&r vive numa estrutura própria. Use um &dExplorer's Compass&r para achá-las."
+				"Os &4olhos&r que eles largam apontam para o próximo chefe."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:diamond_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "746703B70790E3BC"
+			rewards: [{
+				count: 4
+				id: "0FDC4049221BFF0F"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4661BCB41F2BE391"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "0794292B29789240"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			title: "Preparação"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["Habita a &5Ruined Citadel&r no Fim."]
+			id: "56FA35177D30E54E"
+			rewards: [{
+				id: "7646B9B99D382502"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "cataclysm:ender_guardian"
+				icon: "cataclysm:void_eye"
+				id: "1C4ABF14D878CADE"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Ender Guardian"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["49AA5E586DFFC394"]
+			description: ["Na &cSoul Black Smith&r do Nether."]
+			id: "3BD2B5B1EF452E19"
+			rewards: [{
+				id: "111BFC110512F7F1"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "cataclysm:netherite_monstrosity"
+				icon: "cataclysm:monstrous_eye"
+				id: "7FBBBC54848C30BD"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Netherite Monstrosity"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: ["Na &eCursed Pyramid&r do deserto."]
+			id: "616044A6D74EFE2C"
+			rewards: [{
+				id: "093778DBB1F22BF3"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "cataclysm:ancient_remnant"
+				icon: "cataclysm:desert_eye"
+				id: "7709DD9B147B8153"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Ancient Remnant"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3BD2B5B1EF452E19"]
+			id: "34A69453A2951E5E"
+			rewards: [{
+				id: "5B592DA9DD4CA06B"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "cataclysm:the_harbinger"
+				icon: "cataclysm:mech_eye"
+				id: "59251AF28B452695"
+				type: "kill"
+				value: 1L
+			}]
+			title: "The Harbinger"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["616044A6D74EFE2C"]
+			description: ["No fundo do &1Sunken City&r. Respiração aquática é obrigatória."]
+			id: "65395D14D670A02E"
+			rewards: [{
+				id: "43018E2B44EC84E5"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "cataclysm:the_leviathan"
+				icon: "cataclysm:abyss_eye"
+				id: "20B065B343C0DC49"
+				type: "kill"
+				value: 1L
+			}]
+			title: "The Leviathan"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["616044A6D74EFE2C"]
+			id: "411CE725AB9DA31B"
+			rewards: [{
+				id: "39F482AA89F6BD5F"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "cataclysm:maledictus"
+				icon: "cataclysm:cursed_eye"
+				id: "6F8D71FD4E69282A"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Maledictus"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["56FA35177D30E54E"]
+			id: "363DE67A4DF266CE"
+			rewards: [{
+				id: "1864ACAC7C28E7AF"
+				type: "xp_levels"
+				xp_levels: 25
+			}]
+			shape: "gear"
+			size: 1.25d
+			tasks: [{
+				entity: "cataclysm:ignis"
+				icon: "cataclysm:flame_eye"
+				id: "7B0304ADB747CE97"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&cIgnis"
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["65395D14D670A02E"]
+			id: "3283C897BC5F0C99"
+			rewards: [{
+				id: "11343D30FF7E5B09"
+				type: "xp_levels"
+				xp_levels: 25
+			}]
+			shape: "gear"
+			size: 1.25d
+			tasks: [{
+				entity: "cataclysm:scylla"
+				icon: "cataclysm:storm_eye"
+				id: "54E1654DC0CC1173"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&bScylla"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			id: "79033A51F4E7B595"
+			rewards: [{
+				id: "466078AA532FA872"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [
+				{
+					id: "64559D90692ED4B3"
+					item: "cataclysm:ignitium_helmet"
+					type: "item"
+				}
+				{
+					id: "396FCD9B10C20AEE"
+					item: "cataclysm:ignitium_chestplate"
+					type: "item"
+				}
+				{
+					id: "22A852032B7AC6E8"
+					item: "cataclysm:ignitium_leggings"
+					type: "item"
+				}
+				{
+					id: "4987B05A75ADAAE2"
+					item: "cataclysm:ignitium_boots"
+					type: "item"
+				}
+			]
+			title: "Armadura de Ignitium"
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			id: "5219925353665B8D"
+			rewards: [{
+				id: "7DB329AAE91CF5EC"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [
+				{
+					id: "2C1091663050746C"
+					item: "cataclysm:cursium_helmet"
+					type: "item"
+				}
+				{
+					id: "2C35613795FA842C"
+					item: "cataclysm:cursium_chestplate"
+					type: "item"
+				}
+				{
+					id: "391C96B6228BC5A8"
+					item: "cataclysm:cursium_leggings"
+					type: "item"
+				}
+				{
+					id: "4501EE71F7436F8D"
+					item: "cataclysm:cursium_boots"
+					type: "item"
+				}
+			]
+			title: "Armadura de Cursium"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"79033A51F4E7B595"
+				"5219925353665B8D"
+			]
+			description: [
+				"&4OBJETIVO FINAL CATACLYSM&r"
+				"8 lingotes de cada metal de chefe, 4 essências da tempestade, o Void Core e a Manopla do Maelstrom."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "54904FD9C5B25D1A"
+			rewards: [{
+				id: "498DCCB375A39A42"
+				type: "xp_levels"
+				xp_levels: 100
+			}]
+			shape: "octagon"
+			size: 2.0d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					count: 8L
+					id: "2463997E443843F7"
+					item: "cataclysm:ignitium_ingot"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "66D45AE5E17BB762"
+					item: "cataclysm:cursium_ingot"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "52AEA569A8D80669"
+					item: "cataclysm:witherite_ingot"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "26279C147F1E47BF"
+					item: "cataclysm:ancient_metal_ingot"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "43EF99B2F4A0CE40"
+					item: "cataclysm:essence_of_the_storm"
+					type: "item"
+				}
+				{
+					id: "2B0FAE2A224083AC"
+					item: "cataclysm:void_core"
+					type: "item"
+				}
+				{
+					id: "3C65E48515864463"
+					item: "cataclysm:gauntlet_of_maelstrom"
+					type: "item"
+				}
+			]
+			title: "&4&lCaçador de Cataclismos"
+			x: 11.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Os chefes mais difíceis do pack."]
+	title: "&4L'Ender's Cataclysm"
+}

@@ -1,0 +1,68 @@
+{
+	chapter_groups: [
+		{
+			icon: {
+				Count: 1b
+				id: "minecraft:grass_block"
+			}
+			id: "980CAF1EC895B878"
+			title: "&a✦ Início"
+		}
+		{
+			icon: {
+				Count: 1b
+				id: "create:cogwheel"
+			}
+			id: "FCB65E0817012991"
+			title: "&9⚙ Tecnologia"
+		}
+		{
+			icon: {
+				Count: 1b
+				id: "ars_nouveau:source_gem"
+			}
+			id: "DEAE308D346065D4"
+			title: "&d✧ Magia"
+		}
+		{
+			icon: {
+				Count: 1b
+				id: "mysticalagriculture:inferium_essence"
+			}
+			id: "F980910DA57FEFBA"
+			title: "&2❀ Recursos"
+		}
+		{
+			icon: {
+				Count: 1b
+				id: "ad_astra:tier_1_rocket"
+			}
+			id: "EF1E073C46BCCFFD"
+			title: "&b✈ Exploração"
+		}
+		{
+			icon: {
+				Count: 1b
+				id: "minecraft:netherite_sword"
+			}
+			id: "486134B48CA6D75C"
+			title: "&c⚔ Aventura"
+		}
+		{
+			icon: {
+				Count: 1b
+				id: "sophisticatedbackpacks:backpack"
+			}
+			id: "451AF1A4425EA8F3"
+			title: "&3▣ Utilidades"
+		}
+		{
+			icon: {
+				Count: 1b
+				id: "minecraft:nether_star"
+			}
+			id: "DF91526D4C36ACB0"
+			title: "&6★ Endgame"
+		}
+	]
+}

@@ -1,0 +1,20 @@
+{
+	id: "1DBF09EE99CCBAC5"
+	loot_size: 1
+	order_index: 9
+	rewards: [
+		{ item: "forbidden_arcanus:draco_arcanus_scepter" }
+		{
+			item: {
+				Count: 1
+				id: "forbidden_arcanus:draco_arcanus_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{ item: "forbidden_arcanus:eternal_obsidian_skull" }
+		{ count: 4, item: "forbidden_arcanus:dark_nether_star" }
+	]
+	title: "Escolha uma recompensa"
+}

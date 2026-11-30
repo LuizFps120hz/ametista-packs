@@ -1,0 +1,407 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ad_astra"
+	group: ""
+	icon: "ad_astra:tier_4_rocket"
+	id: "0C1846FAB1F67B50"
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["18B97EA127514771"]
+			description: ["Tudo no Ad Astra é montado na &fNASA Workbench&r."]
+			icon: "ad_astra:nasa_workbench"
+			id: "6873CC038EF6FA0A"
+			rewards: [{
+				count: 8
+				id: "7F61AB45775DBD33"
+				item: "ad_astra:steel_ingot"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 16L
+					id: "1362EB7D5E5AD079"
+					item: "ad_astra:steel_ingot"
+					type: "item"
+				}
+				{
+					id: "605F25FF1429815C"
+					item: "ad_astra:nasa_workbench"
+					type: "item"
+				}
+			]
+			title: "Aço"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6873CC038EF6FA0A"]
+			id: "465948433C425579"
+			rewards: [{
+				id: "1AE6AAC1BF1E3EEE"
+				item: "ad_astra:oxygen_gear"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "19323B2F4DB9F273"
+					item: {
+						Count: 1
+						id: "ad_astra:space_suit"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2111A684B5D5DA1C"
+					item: "ad_astra:oxygen_loader"
+					type: "item"
+				}
+			]
+			title: "Traje Espacial"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6873CC038EF6FA0A"]
+			id: "1DB35F3E90F09722"
+			rewards: [{
+				id: "188E738DAB367383"
+				item: "ad_astra:fuel_bucket"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "2762AC1EB8861EA7"
+					item: "ad_astra:fuel_refinery"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "622A8EC5CF5584EB"
+					item: "ad_astra:fuel_bucket"
+					type: "item"
+				}
+			]
+			title: "Combustível"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["465948433C425579"]
+			id: "71B4B66A6F7C4787"
+			rewards: [{
+				id: "759A05189FA9EBFE"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					id: "12DF914B53468268"
+					item: "ad_astra:tier_1_rocket"
+					type: "item"
+				}
+				{
+					id: "7D3CA69C5F7BDA13"
+					item: "ad_astra:launch_pad"
+					type: "item"
+				}
+			]
+			title: "Foguete Tier 1"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "2A468DE69F8CB0EF"
+			rewards: [{
+				count: 8
+				id: "49036C04D23281B9"
+				item: "ad_astra:desh_ingot"
+				type: "item"
+			}]
+			tasks: [
+				{
+					dimension: "ad_astra:moon"
+					icon: "ad_astra:moon_globe"
+					id: "799D75A3523D194B"
+					type: "dimension"
+				}
+				{
+					count: 16L
+					id: "172862D7549AF613"
+					item: "ad_astra:desh_ingot"
+					type: "item"
+				}
+			]
+			title: "A Lua"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2A468DE69F8CB0EF"]
+			id: "106877FCCCB90643"
+			rewards: [{
+				id: "5E9464F86B5B9069"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "6570C1566ADDA044"
+				item: "ad_astra:tier_2_rocket"
+				type: "item"
+			}]
+			title: "Foguete Tier 2"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "401C9B485D5DFAD3"
+			rewards: [{
+				count: 8
+				id: "1AE8528B9AC3556F"
+				item: "ad_astra:ostrum_ingot"
+				type: "item"
+			}]
+			tasks: [
+				{
+					dimension: "ad_astra:mars"
+					icon: "ad_astra:mars_globe"
+					id: "1CA8DF458815E439"
+					type: "dimension"
+				}
+				{
+					count: 16L
+					id: "1CF26F573C3B3C6F"
+					item: "ad_astra:ostrum_ingot"
+					type: "item"
+				}
+			]
+			title: "Marte"
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2A468DE69F8CB0EF"]
+			id: "221BC9E07FBAE811"
+			optional: true
+			rewards: [{
+				id: "75D56780BC2BBFBF"
+				type: "xp"
+				xp: 500
+			}]
+			tasks: [{
+				id: "186AEDF35098D096"
+				item: "ad_astra:tier_1_rover"
+				type: "item"
+			}]
+			title: "Rover"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["401C9B485D5DFAD3"]
+			id: "255CB6FBAC07B808"
+			rewards: [{
+				id: "0E42F48AB02788D2"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [
+				{
+					id: "1075E2C867EA4EF6"
+					item: "ad_astra:tier_3_rocket"
+					type: "item"
+				}
+				{
+					id: "5A37EFDCD21063C2"
+					item: {
+						Count: 1
+						id: "ad_astra:netherite_space_suit"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Foguete Tier 3"
+			x: 12.0d
+			y: -1.0d
+		}
+		{
+			id: "28212A4640C6483D"
+			rewards: [{
+				count: 8
+				id: "03DD16E0E222F173"
+				item: "ad_astra:calorite_ingot"
+				type: "item"
+			}]
+			tasks: [
+				{
+					dimension: "ad_astra:venus"
+					icon: "ad_astra:venus_globe"
+					id: "4B2BC3B2E72DBD77"
+					type: "dimension"
+				}
+				{
+					dimension: "ad_astra:mercury"
+					icon: "ad_astra:mercury_globe"
+					id: "33C15629DB7532AE"
+					type: "dimension"
+				}
+				{
+					count: 16L
+					id: "61E2B6F58B978898"
+					item: "ad_astra:calorite_ingot"
+					type: "item"
+				}
+			]
+			title: "Vênus e Mercúrio"
+			x: 14.0d
+			y: -2.0d
+		}
+		{
+			id: "0D0C66CEC1045FBC"
+			rewards: [{
+				id: "5402B0CB76D43543"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				id: "14A2DC7EE619021F"
+				item: "ad_astra:tier_4_rocket"
+				type: "item"
+			}]
+			title: "Foguete Tier 4"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			description: ["Um planeta em outro sistema solar!"]
+			id: "6F987C385231EF0E"
+			rewards: [{
+				id: "211B7D35C0DD66C2"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				dimension: "ad_astra:glacio"
+				icon: "ad_astra:glacio_globe"
+				id: "6F78897A31984E7D"
+				type: "dimension"
+			}]
+			title: "&bGlacio"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"&fOBJETIVO FINAL AD ASTRA&r"
+				"Foguete tier 4, Jet Suit completo e os 6 globos planetários."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "335B28F7243E7136"
+			rewards: [{
+				id: "65F58025DB9C8915"
+				type: "xp_levels"
+				xp_levels: 80
+			}]
+			shape: "octagon"
+			size: 2.0d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					id: "6067467417DA4CA6"
+					item: "ad_astra:tier_4_rocket"
+					type: "item"
+				}
+				{
+					id: "00620A7F7FFC21F8"
+					item: {
+						Count: 1
+						id: "ad_astra:jet_suit_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "49C1DA125911916F"
+					item: {
+						Count: 1
+						id: "ad_astra:jet_suit"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "699A59EB66993D11"
+					item: {
+						Count: 1
+						id: "ad_astra:jet_suit_pants"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7E8C81CC28EF9738"
+					item: {
+						Count: 1
+						id: "ad_astra:jet_suit_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4375794316542C39"
+					item: "ad_astra:earth_globe"
+					type: "item"
+				}
+				{
+					id: "3FE029099DA9C91E"
+					item: "ad_astra:moon_globe"
+					type: "item"
+				}
+				{
+					id: "1C044F5073EF2FEC"
+					item: "ad_astra:mars_globe"
+					type: "item"
+				}
+				{
+					id: "19ECAED983AFD0B9"
+					item: "ad_astra:venus_globe"
+					type: "item"
+				}
+				{
+					id: "220969C88A6AAAFC"
+					item: "ad_astra:mercury_globe"
+					type: "item"
+				}
+				{
+					id: "6F19EF94AB09BAA0"
+					item: "ad_astra:glacio_globe"
+					type: "item"
+				}
+			]
+			title: "&f&lExplorador Estelar"
+			x: 19.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Foguetes, planetas e o espaço profundo."]
+	title: "&fAd Astra"
+}

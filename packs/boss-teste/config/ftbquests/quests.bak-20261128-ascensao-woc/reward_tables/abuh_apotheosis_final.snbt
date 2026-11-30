@@ -1,0 +1,12 @@
+{
+	id: "1E5CA62EE8826839"
+	loot_size: 1
+	order_index: 9
+	rewards: [
+		{ count: 4, item: "apotheosis:sigil_of_enhancement" }
+		{ count: 16, item: "apotheosis:mythic_material" }
+		{ count: 8, item: "apotheosis:gem_fused_slate" }
+		{ count: 2, item: "apotheosis:warden_tendril" }
+	]
+	title: "Escolha uma recompensa"
+}
