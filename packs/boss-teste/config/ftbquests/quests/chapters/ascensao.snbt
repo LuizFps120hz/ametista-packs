@@ -1,0 +1,1275 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ascensao"
+	group: "5F91526D4C36ACB0"
+	icon: "minecraft:nether_star"
+	id: "636E165C73BB7965"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"417F0458F822C05C"
+				"360D7345251E9AE8"
+				"4FDB03681F3F08A3"
+				"21818E5E5F799E4A"
+				"65A8F7A161CF4ACB"
+				"5EAE2C3B597029FB"
+				"0CAF0D0C175AA61A"
+				"43C2D5943974293E"
+				"5F7D71A0CCD92CB0"
+				"4A61EFBA854E1699"
+				"3F7357687C6099B5"
+				"42551661F4F6EC72"
+				"335B28F7243E7136"
+				"5AE18134EF4CF982"
+				"77B5F3401779B45A"
+				"11E41EC5172C4C25"
+				"192725ED4EF932CC"
+				"4C1A5146B631BB09"
+			]
+			description: [
+				"Todas as árvores foram terminadas. O que vem agora não é progressão: são provas. Cada uma pede uma quantidade absurda de uma coisa que você já sabe fazer, e o prêmio é a certeza de que sabe."
+				"No fim, a Estrela da Ascensão cobra o sacrifício de tudo. Leia bem essa parte antes de entregar."
+			]
+			icon: "minecraft:end_crystal"
+			id: "10C34D9DC672565D"
+			rewards: [
+				{
+					id: "41E8FFAA53E9A007"
+					type: "xp"
+					xp: 2000
+				}
+				{
+					id: "3EF83659DC60B10D"
+					table_id: 2104615333710314202L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "432587205A6CE9DA"
+				type: "checkmark"
+			}]
+			title: "O Portão da Ascensão"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["10C34D9DC672565D"]
+			description: [
+				"Duas usinas de fusão rodando juntas e dezesseis células supremas. Não é para funcionar melhor — é para nunca mais olhar para um medidor de energia."
+				"Se a sua matriz já chega em noventa por cento de carga, a segunda usina já está atrasada."
+			]
+			id: "5A9881A127486E8F"
+			rewards: [
+				{
+					id: "61FE61BCE9051059"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "60EBF1C330DA18FB"
+					item: "mekanism:ultimate_induction_cell"
+					type: "item"
+				}
+			]
+			subtitle: "&7Desafios de Tecnologia"
+			tasks: [
+				{
+					count: 2L
+					id: "2C3AAE7BEC961B97"
+					item: "mekanismgenerators:fusion_reactor_controller"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "19DB92F267106F8C"
+					item: "mekanism:ultimate_induction_cell"
+					type: "item"
+				}
+			]
+			title: "Usina Infinita"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A9881A127486E8F"]
+			description: [
+				"Sessenta e quatro pellets. Cada um custa polônio, tempo de reator e um pouco da sua paciência."
+				"Deixe o SPS trabalhando sozinho e vá fazer outra coisa. É a única forma."
+			]
+			id: "51AEB142B22DB09E"
+			rewards: [
+				{
+					id: "04D0ED18A4CEAF92"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 8
+					id: "7DED11233D16BBE2"
+					item: "mekanism:pellet_antimatter"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 64L
+				id: "362C60E2F9FA47F3"
+				item: "mekanism:pellet_antimatter"
+				type: "item"
+			}]
+			title: "Antimatéria em Massa"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["51AEB142B22DB09E"]
+			description: [
+				"Dois reatores Nitro completos. Depois do primeiro, o segundo é só repetir o que já deu certo."
+				"Não deixe os dois na mesma rede sem espaço de sobra."
+			]
+			id: "23D2AA29D249C2C0"
+			rewards: [
+				{
+					id: "1FC619647ADFB01A"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 8
+					id: "7C3D0BA3D78B8AF9"
+					item: "powah:nitro_crystal_block"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 72L
+				id: "15C41BC8DE84A544"
+				item: "powah:reactor_nitro"
+				type: "item"
+			}]
+			title: "Reator Duplo"
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["23D2AA29D249C2C0"]
+			description: [
+				"Dois núcleos quânticos e oito drives de duzentos e cinquenta e seis. Um computador que não liga para quantos itens você tem."
+				"Os drives não se somam sozinhos: cada um precisa do seu canal na rede."
+			]
+			id: "46E3064837DB27C8"
+			rewards: [
+				{
+					id: "114CD4E7B7986007"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 2
+					id: "16F4CFDE907C6C46"
+					item: "advanced_ae:quantum_storage_256"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "763029B89A0290F6"
+					item: "advanced_ae:quantum_core"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4EF32C26BC3FD1E0"
+					item: "advanced_ae:quantum_storage_256"
+					type: "item"
+				}
+			]
+			title: "Supercomputador"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["46E3064837DB27C8"]
+			description: [
+				"Duzentos e cinquenta e seis mecanismos de precisão e trinta e dois motores a vapor. Isso não se faz à mão — isso se projeta."
+				"Se a sua linha ainda depende de você alimentando funil, ela não vai aguentar esse pedido."
+			]
+			id: "176DF7180C8F7B28"
+			rewards: [
+				{
+					id: "5754FEDE53713C1E"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 32
+					id: "5EDCB2A739C9E360"
+					item: "create:precision_mechanism"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 256L
+					id: "20150B22323C51A9"
+					item: "create:precision_mechanism"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "69088EB111CBAEEE"
+					item: "create:steam_engine"
+					type: "item"
+				}
+			]
+			title: "Fábrica Colossal"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["176DF7180C8F7B28"]
+			description: [
+				"Uma nuke e quatro buracos negros supremos. O topo da automação de recursos, na versão mais exagerada possível."
+				"O buraco negro guarda mais do que a sua base inteira consegue produzir. Mesmo assim, ele é o gargalo."
+			]
+			id: "5A1DC78745C35119"
+			rewards: [
+				{
+					id: "44B9FD7AD6430AFC"
+					type: "xp"
+					xp: 225
+				}
+				{
+					id: "4D912484A6180F80"
+					item: "industrialforegoing:supreme_black_hole_unit"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "07490FBC017CC85B"
+					item: "industrialforegoing:infinity_nuke"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6671FBD4958CC07F"
+					item: "industrialforegoing:supreme_black_hole_unit"
+					type: "item"
+				}
+			]
+			title: "Arsenal Infinity"
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A1DC78745C35119"]
+			description: [
+				"Dezesseis blocos de montagem numa matriz. Autocrafting que não pede receita, pede volume."
+				"Uma matriz mal configurada trava o servidor inteiro. Teste com uma receita boba primeiro."
+			]
+			id: "67355661424CE27C"
+			rewards: [
+				{
+					id: "000A39BDD9392EED"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 4
+					id: "60251EF542AA173F"
+					item: "expatternprovider:assembler_matrix_crafter"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "621EF2036DD7252C"
+				item: "expatternprovider:assembler_matrix_crafter"
+				type: "item"
+			}]
+			title: "Matriz Colossal"
+			x: 14.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["10C34D9DC672565D"]
+			description: [
+				"A Quimera não tem aparência agradável, e quatro tributos dela significam encontrá-la, enfrentá-la e repetir três vezes."
+				"O tributo não é o troféu: é a chave do que vem depois na sua árvore de magia."
+			]
+			id: "27988160E9C57615"
+			rewards: [
+				{
+					id: "0309DA1EA05CA3CC"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2060BC656F6663CA"
+					item: "ars_nouveau:wilden_tribute"
+					type: "item"
+				}
+			]
+			subtitle: "&7Desafios de Magia"
+			tasks: [{
+				count: 4L
+				id: "6BEFB1B99EBB5597"
+				item: "ars_nouveau:wilden_tribute"
+				type: "item"
+			}]
+			title: "Quatro Quimeras"
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["27988160E9C57615"]
+			description: ["32 tintas lendárias."]
+			id: "215DE9B9AAF8D466"
+			rewards: [
+				{
+					id: "0ECCB3CF0BB9FE09"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 8
+					id: "5EAF145CB6FDC96A"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 32L
+				id: "12EE06EEB7559E56"
+				item: "irons_spellbooks:legendary_ink"
+				type: "item"
+			}]
+			title: "Tinta dos Deuses"
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["215DE9B9AAF8D466"]
+			description: [
+				"Quatro Stellas. Cada uma pede um ritual que consome coisa rara, então junte antes o que você já tem de sobra."
+				"O que a Stella faz é parar o tempo. O preço é o que você gasta chegando nela."
+			]
+			id: "2EB185AB2031DDDF"
+			rewards: [
+				{
+					id: "6627A59FEE657D76"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "7DD597F20B115A7A"
+					item: "forbidden_arcanus:eternal_stella"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "0EEDC830EB3B9A47"
+				item: "forbidden_arcanus:eternal_stella"
+				type: "item"
+			}]
+			title: "Eternidade"
+			x: 6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2EB185AB2031DDDF"]
+			description: ["Encantamentos sem limite."]
+			id: "29C1DC47C38F42F8"
+			rewards: [
+				{
+					id: "6404E1DF39F90BF6"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 16
+					id: "7499595AE973AC9D"
+					item: "apotheosis:mythic_material"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "197E4FB1AE22FA59"
+					item: "apotheosis:ender_library"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "659AEBD3BBA7E74C"
+					item: "apotheosis:mythic_material"
+					type: "item"
+				}
+			]
+			title: "Biblioteca Infinita"
+			x: 8.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["29C1DC47C38F42F8"]
+			description: [
+				"Duzentos e cinquenta e seis blocos de gema de fonte. Não é um número — é uma plantação de fonte rodando por horas."
+				"Automatize a fonte antes de prometer esse número a si mesmo."
+			]
+			id: "3A51CBA5C8436D33"
+			rewards: [
+				{
+					id: "27904260448001ED"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 32
+					id: "21B17EF8D2CE1C3E"
+					item: "ars_nouveau:source_gem_block"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 256L
+				id: "14CB2990C8A3F857"
+				item: "ars_nouveau:source_gem_block"
+				type: "item"
+			}]
+			title: "Reserva Arcana"
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3A51CBA5C8436D33"]
+			description: ["Os três grandes instrumentos mágicos."]
+			id: "7FF908F1A883E4C9"
+			rewards: [
+				{
+					id: "496E828C0CA8B130"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 8
+					id: "4E10305391FDF225"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "12F9B9A875D067A0"
+					item: "ars_nouveau:archmage_spell_book"
+					type: "item"
+				}
+				{
+					id: "2ECFDB0EC1DEE48B"
+					item: "irons_spellbooks:netherite_spell_book"
+					type: "item"
+				}
+				{
+					id: "2DEBC9E9646296CF"
+					item: "forbidden_arcanus:draco_arcanus_staff"
+					type: "item"
+				}
+			]
+			title: "Arsenal Arcano"
+			x: 12.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["10C34D9DC672565D"]
+			description: [
+				"Duzentos e cinquenta e seis fragmentos saem da plantação, não do Wither. É a diferença entre caçar e cultivar."
+				"Sementes insanas pedem terra insana. Prepare o solo antes."
+			]
+			id: "648BD11C48485893"
+			rewards: [
+				{
+					id: "3A0A1D0B365BD4B9"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 32
+					id: "051C01D0DA3C1749"
+					item: "mysticalagradditions:nether_star_shard"
+					type: "item"
+				}
+			]
+			subtitle: "&7Desafios de Recursos"
+			tasks: [{
+				count: 256L
+				id: "605D00CA8F00D01F"
+				item: "mysticalagradditions:nether_star_shard"
+				type: "item"
+			}]
+			title: "Colheita Estelar"
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["648BD11C48485893"]
+			description: [
+				"Sessenta e quatro blocos do metal mais alto da agricultura mística. Cada semente leva tempo e cada essência leva muitos recursos."
+				"Isso é uma fazenda, não uma tarefa de fim de semana."
+			]
+			id: "2E2F54444634C5CF"
+			rewards: [
+				{
+					id: "03ABDB5D9A932F44"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 4
+					id: "4086BEBAECD0BF0E"
+					item: "mysticalagradditions:insanium_ingot_block"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 64L
+				id: "62BB0207169FF105"
+				item: "mysticalagradditions:insanium_ingot_block"
+				type: "item"
+			}]
+			title: "Insanidade"
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2E2F54444634C5CF"]
+			description: [
+				"Trinta e dois blocos de netherite, cento e vinte e oito de diamante e cento e vinte e oito de esmeralda. Pela primeira vez o problema não é conseguir: é armazenar."
+				"Eles não são consumidos. Empilhe e contemple."
+			]
+			id: "1EB672C3B06E7DB4"
+			rewards: [
+				{
+					id: "338DA907AA484571"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 8
+					id: "1F6F000E9FCE3136"
+					item: "minecraft:netherite_block"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "40026E59B007436C"
+					item: "minecraft:netherite_block"
+					type: "item"
+				}
+				{
+					count: 128L
+					id: "10C15CF5BE53241C"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+				{
+					count: 128L
+					id: "6E820492E9469D73"
+					item: "minecraft:emerald_block"
+					type: "item"
+				}
+			]
+			title: "Tesouro do Dragão"
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1EB672C3B06E7DB4"]
+			description: ["Apicultura lendária."]
+			id: "744C5220389235A1"
+			rewards: [
+				{
+					id: "7D17F286FE52AE8C"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 2
+					id: "3211357953AFE490"
+					item: "productivebees:heated_centrifuge"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "48CB776969DA2ED2"
+					item: "productivebees:dragon_egg_hive"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7BB503B3257A802E"
+					item: "productivebees:heated_centrifuge"
+					type: "item"
+				}
+			]
+			title: "Colmeia Lendária"
+			x: 8.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["744C5220389235A1"]
+			description: [
+				"Sessenta e quatro estrelas do Nether. Sessenta e quatro invocações, ou uma plantação bem montada."
+				"Se você já cultiva fragmentos, esse número chega sem drama."
+			]
+			id: "0A9FBDAB090F1C67"
+			rewards: [
+				{
+					id: "529058F51CE3BE0F"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 8
+					id: "0BA73A90B1AF1682"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 64L
+				id: "24902E743117BABE"
+				item: "minecraft:nether_star"
+				type: "item"
+			}]
+			title: "Chuva de Estrelas"
+			x: 10.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0A9FBDAB090F1C67"]
+			description: ["16 blocos de Supremium desperto."]
+			id: "1B8E0727B9A8E5FB"
+			rewards: [
+				{
+					id: "1B1CCA94F905E0E4"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 4
+					id: "3FF0F93C547A3D8D"
+					item: "mysticalagriculture:awakened_supremium_ingot_block"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "70A5B2C5C61B1E0F"
+				item: "mysticalagriculture:awakened_supremium_ingot_block"
+				type: "item"
+			}]
+			title: "Supremacia Desperta"
+			x: 12.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["10C34D9DC672565D"]
+			description: [
+				"Dez Withers e três dragões. Não é dificuldade, é repetição — e repetição é onde a maioria desiste."
+				"Volte com totens e não tente bater recorde de velocidade."
+			]
+			id: "0CB50DD9EDFB0F3F"
+			rewards: [
+				{
+					id: "496445E3E32A3B31"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "68B0436D32418807"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+			]
+			subtitle: "&7Desafios de Aventura"
+			tasks: [
+				{
+					entity: "minecraft:wither"
+					id: "2BB043B95CDD0C28"
+					type: "kill"
+					value: 10L
+				}
+				{
+					entity: "minecraft:ender_dragon"
+					id: "69DDB8265B59AE45"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "Caçador de Cabeças"
+			x: 2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["0CB50DD9EDFB0F3F"]
+			description: [
+				"Duas vezes Zertar e duas vezes MechX-12. Eles não têm fase, têm paciência: quem se apressa cai primeiro."
+				"&5Zertar&r espera no Altar da Estrela Sem Fim, nas terras altas do End. Invoque-o com o &dOlho da Escuridão Cristalina&r (ametista, pérolas do End e um Olho do End)."
+				"&cMechX-12&r dorme na Arena Mecânica, no subsolo. Invoque-o com o &4Olho Mecânico&r do Cataclysm."
+				"O lingote de witherite que o MechX-12 deixa é material de outras provas, então guarde tudo."
+			]
+			id: "63402450880DBA2C"
+			rewards: [
+				{
+					id: "342FF952742C0C20"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 4
+					id: "33ECADA3455CAEFB"
+					item: "cataclysm:witherite_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "woc_remastered:zertar"
+					id: "469DD74FEF5DB746"
+					type: "kill"
+					value: 2L
+				}
+				{
+					entity: "woc_remastered:mechx_12"
+					id: "35DA4F218A5F9B5B"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "Rei dos Titãs"
+			x: 4.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["63402450880DBA2C"]
+			description: [
+				"Ignis, Cila e o Leviatã, três vezes cada. Três arenas, três mecânicas, e nenhuma delas perdoa pressa."
+				"Combate em grupo aqui não é covardia: é bom senso."
+			]
+			id: "43BFE80FD70DF6A3"
+			rewards: [
+				{
+					id: "582466111B6F4267"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 8
+					id: "010467FB0B0A0279"
+					item: "cataclysm:ignitium_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:ignis"
+					id: "66462BA17217745F"
+					type: "kill"
+					value: 3L
+				}
+				{
+					entity: "cataclysm:scylla"
+					id: "57AAEB159344FAAC"
+					type: "kill"
+					value: 3L
+				}
+				{
+					entity: "cataclysm:the_leviathan"
+					id: "4E8CFA61A9B658E1"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "Fim do Cataclismo"
+			x: 6.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["43BFE80FD70DF6A3"]
+			description: ["Blocos dos metais de chefe."]
+			id: "13A0E34D35458D4F"
+			rewards: [
+				{
+					id: "098D0D29F62EF409"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 8
+					id: "6641F963BFB88FB2"
+					item: "cataclysm:cursium_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "78E3F844F33B2071"
+					item: "cataclysm:ignitium_block"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "412EC0277B10A3FE"
+					item: "cataclysm:cursium_block"
+					type: "item"
+				}
+			]
+			title: "Metais Lendários"
+			x: 8.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["13A0E34D35458D4F"]
+			description: [
+				"Cento e vinte e oito de cada metal dos planetas. Isso significa foguetes, oxigênio e viagens que não acabam."
+				"Monte uma base automatizada em cada planeta — trazer isso na mão não é viável."
+			]
+			id: "40B798F946A97DE3"
+			rewards: [
+				{
+					id: "41D3458524324D92"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 32
+					id: "1C6B95535269B631"
+					item: "ad_astra:calorite_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 128L
+					id: "771B7E8C8D2F7580"
+					item: "ad_astra:calorite_ingot"
+					type: "item"
+				}
+				{
+					count: 128L
+					id: "781FA93B6286E78F"
+					item: "ad_astra:ostrum_ingot"
+					type: "item"
+				}
+				{
+					count: 128L
+					id: "5210EDADC47C5A5C"
+					item: "ad_astra:desh_ingot"
+					type: "item"
+				}
+			]
+			title: "Coleção Planetária"
+			x: 10.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["40B798F946A97DE3"]
+			description: ["Kaijus e bombas."]
+			id: "2B2FAC210558875D"
+			rewards: [
+				{
+					id: "487AB9939A50542B"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 4
+					id: "610A76FF1E04628E"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "2E9283D9990B9042"
+					item: "alexscaves:nuclear_bomb"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "391C27B90EE06BB3"
+					item: "alexscaves:tremorzilla_egg"
+					type: "item"
+				}
+			]
+			title: "Arsenal Atômico"
+			x: 12.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2B2FAC210558875D"]
+			description: ["Prove que Zertar caiu mais de uma vez: traga as relíquias que ele deixa para trás."]
+			icon: "woc_remastered:zweiender"
+			id: "19CAA2BF3B7B980C"
+			rewards: [
+				{
+					id: "4DCFC0129DB9B6D1"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 8
+					id: "0171363914FF24C0"
+					item: "cataclysm:witherite_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "6EDDE2DF62370296"
+					item: "woc_remastered:zweiender"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "55E4A1AF16A0CFB8"
+					item: "woc_remastered:ring_of_healstealer"
+					type: "item"
+				}
+			]
+			title: "Troféus do Vazio"
+			x: 14.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["10C34D9DC672565D"]
+			description: ["4 ovos de dragão (cruxes ajudam)."]
+			id: "4B327F4A02277BB3"
+			rewards: [
+				{
+					id: "2EF94D614B8949DE"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0A92104FB3C1E58D"
+					item: "minecraft:dragon_egg"
+					type: "item"
+				}
+			]
+			subtitle: "&7Desafios de Sobrevivência"
+			tasks: [{
+				count: 4L
+				id: "6C7B6841C281C080"
+				item: "minecraft:dragon_egg"
+				type: "item"
+			}]
+			title: "Ovos Lendários"
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4B327F4A02277BB3"]
+			description: ["16 maçãs de Notch."]
+			id: "18B3C6B1AA1852ED"
+			rewards: [
+				{
+					id: "04D0D4717A194C7E"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 8
+					id: "1A0BC80C597BC8CA"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "52BAE940645B05EF"
+				item: "minecraft:enchanted_golden_apple"
+				type: "item"
+			}]
+			title: "Maçãs dos Deuses"
+			x: 4.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["18B3C6B1AA1852ED"]
+			description: [
+				"Trinta e dois totens. Cada um é uma vida a mais guardada no inventário."
+				"Depois desse número você para de contar mortes e começa a contar espaços."
+			]
+			id: "2B118342904E7163"
+			rewards: [
+				{
+					id: "5A84F6A0BBFCE888"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 8
+					id: "464B69F2022955DF"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 32L
+				id: "55AB26CED0E791FD"
+				item: "minecraft:totem_of_undying"
+				type: "item"
+			}]
+			title: "Imortalidade"
+			x: 6.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2B118342904E7163"]
+			description: ["4 elytras."]
+			id: "24DA27029342B5EE"
+			rewards: [
+				{
+					id: "301704E9B6CD47CC"
+					type: "xp"
+					xp: 175
+				}
+				{
+					id: "0602768AEE3BDE16"
+					item: {
+						Count: 1
+						id: "minecraft:elytra"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "24756527388078B4"
+				item: {
+					Count: 1
+					id: "minecraft:elytra"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Asas Extras"
+			x: 8.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["24DA27029342B5EE"]
+			description: ["16 faróis."]
+			id: "715FF35ADEB0DC6B"
+			rewards: [
+				{
+					id: "2A3CD8721682D1AC"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					count: 4
+					id: "26CA227E0DBFEB3B"
+					item: "minecraft:beacon"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "16066D0135EE0012"
+				item: "minecraft:beacon"
+				type: "item"
+			}]
+			title: "Faróis"
+			x: 10.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"67355661424CE27C"
+				"7FF908F1A883E4C9"
+				"1B8E0727B9A8E5FB"
+				"19CAA2BF3B7B980C"
+				"715FF35ADEB0DC6B"
+			]
+			description: [
+				"Trinta e dois pellets de antimatéria, trinta e duas estrelas, dezoito blocos de coisa insana e um ovo de dragão. Tudo em cima da mesa, ao mesmo tempo."
+				"Estes itens SÃO consumidos. É o preço da estrela — e o fim da linha deste mundo."
+			]
+			icon: "minecraft:nether_star"
+			id: "5F8310E22611B4FA"
+			rewards: [
+				{
+					id: "09BA27776013B867"
+					type: "xp_levels"
+					xp_levels: 100
+				}
+				{
+					id: "42C1D7531E741102"
+					table_id: 1749427354059969643L
+					type: "choice"
+				}
+				{
+					id: "77D854AEE0F03500"
+					item: "create:creative_blaze_cake"
+					type: "item"
+				}
+				{
+					id: "315566314AD1E42B"
+					item: "create:creative_motor"
+					type: "item"
+				}
+				{
+					id: "7826E2D49F342E09"
+					item: "ars_nouveau:creative_source_jar"
+					type: "item"
+				}
+				{
+					id: "2046F77FBB9414A2"
+					item: "ae2:creative_energy_cell"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "3C14D6FA8190E046"
+					item: "spmovesets:maxear_fruta"
+					type: "item"
+				}
+				{
+					id: "6DC14CE2F8A75BF2"
+					item: "industrialforegoing:infinity_nuke"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 2.5d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "4341E11012A3A4DB"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "7CBEFFF892432937"
+					item: "minecraft:dragon_egg"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "132BA43265995E47"
+					item: "mekanism:pellet_antimatter"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "55BC4025C454BA2A"
+					item: "advanced_ae:quantum_alloy_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "17BC765F4CA93760"
+					item: "powah:nitro_crystal_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "72252E8A7DB31395"
+					item: "mysticalagradditions:insanium_ingot_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "2242F9440F0C3A3F"
+					item: "ars_nouveau:wilden_tribute"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "080F1A8860ABB84A"
+					item: "forbidden_arcanus:eternal_stella"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "1DDAC411F01E6D56"
+					item: "cataclysm:ignitium_ingot"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "2D9B9C9306A61DD7"
+					item: "cataclysm:cursium_ingot"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "779F17234A7EA137"
+					item: "create:precision_mechanism"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "0C250F8CC9D795B2"
+					item: "ad_astra:calorite_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "02E1A8CCAB5F3A08"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "30DE254D14A1E81D"
+					item: "cataclysm:witherite_ingot"
+					type: "item"
+				}
+			]
+			title: "&6&l✦ Estrela da Ascensão ✦"
+			x: 17.5d
+			y: 0.0d
+		}
+	]
+	subtitle: ["O desafio final: domine todos os mods."]
+	title: "&6&lAscensão"
+}

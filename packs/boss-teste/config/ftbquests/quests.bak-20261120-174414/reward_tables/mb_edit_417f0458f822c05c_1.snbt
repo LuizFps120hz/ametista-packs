@@ -1,0 +1,26 @@
+{
+	id: "6E38AA8039916197"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{
+			count: 4
+			id: "6C7ABE266782E8E8"
+			item: "minecraft:netherite_ingot"
+		}
+		{
+			id: "7FDD6B894D37F3A1"
+			item: "minecraft:elytra"
+		}
+		{
+			id: "7DDAAEEBE2605740"
+			item: "minecraft:nether_star"
+		}
+		{
+			count: 4
+			id: "6E2F3DCD9496CB8F"
+			item: "minecraft:enchanted_golden_apple"
+		}
+	]
+	title: "Choose one"
+}

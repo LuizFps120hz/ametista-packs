@@ -1,0 +1,1340 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "apotheosis"
+	group: "5EAE308D346065D4"
+	icon: "apotheosis:draconic_endshelf"
+	id: "3340A80A91A38798"
+	order_index: 3
+	quest_links: [{
+		id: "10ECE31E6DBE8668"
+		linked_quest: "0DB831C1C72F3378"
+		shape: "rsquare"
+		x: -3.0d
+		y: 0.0d
+	}]
+	quests: [
+		{
+			dependencies: ["0DB831C1C72F3378"]
+			description: [
+				"Apotheosis troca as estantes comuns por estantes com três atributos: Eterna, Quanta e Arcana."
+				"Dica: abra a mesa de encantamento depois de montar as estantes, para ver os valores de cada uma."
+			]
+			id: "01B4723967FA51AC"
+			rewards: [
+				{
+					count: 32
+					id: "7D0492B2E05309D9"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "24CEAFC1A4CD1696"
+					item: "apotheosis:common_material"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				count: 4L
+				id: "3993BD40D2A2B947"
+				item: "apotheosis:hellshelf"
+				type: "item"
+			}]
+			title: "Encantamento Reformulado"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["01B4723967FA51AC"]
+			description: [
+				"Estante infundida junta a hellshelf com encantamento e é o primeiro passo para as estantes do Nether."
+				"Dica: monte quatro de uma vez, porque elas são a base de todas as variações seguintes."
+			]
+			id: "3E078FCB6777B720"
+			rewards: [
+				{
+					id: "6E258ED58B956970"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "2E4B1D758C350031"
+					item: "apotheosis:gem_dust"
+					type: "item"
+				}
+			]
+			subtitle: "&7Estantes do Nether"
+			tasks: [{
+				count: 4L
+				id: "65DB2840464F2897"
+				item: "apotheosis:infused_hellshelf"
+				type: "item"
+			}]
+			title: "Estante Infundida"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3E078FCB6777B720"]
+			description: [
+				"A estante ardente dá mais Eterna, e é uma boa escolha quando você quer níveis máximos de encantamento."
+				"Dica: use junto com a estante brilhante para equilibrar Eterna e Arcana."
+			]
+			id: "6BFE9B82D76B4962"
+			rewards: [
+				{
+					id: "42C3F0784C1D27D1"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 8
+					id: "4EDEC907478ABAB1"
+					item: "apotheosis:common_material"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "49E3D19F385897FA"
+				item: "apotheosis:blazing_hellshelf"
+				type: "item"
+			}]
+			title: "Estante Ardente"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6BFE9B82D76B4962"]
+			description: [
+				"A estante brilhante dá mais Arcana, o que melhora a raridade dos encantamentos que aparecem."
+				"Dica: coloque-a ao lado da estante ardente para ter Eterna e Arcana na mesma mesa."
+			]
+			id: "6C90F462FEAE7CDF"
+			rewards: [
+				{
+					id: "147EA23B31A6A821"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 8
+					id: "7DA1FB441918718D"
+					item: "apotheosis:uncommon_material"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "0041269EB01AF5E8"
+				item: "apotheosis:glowing_hellshelf"
+				type: "item"
+			}]
+			title: "Estante Brilhante"
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6C90F462FEAE7CDF"]
+			description: [
+				"As estantes alternativas são estranhas e têm efeitos curiosos, mas úteis para variar."
+				"Dica: teste cada uma numa mesa de encantamento antes de escolher."
+			]
+			id: "4DFC9223BCD07CE7"
+			rewards: [
+				{
+					id: "3695A045D4891BD7"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 8
+					id: "4AD7B77A07BB0037"
+					item: "apotheosis:common_material"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "431B6D1B3A742F1E"
+					item: "apotheosis:stoneshelf"
+					type: "item"
+				}
+				{
+					id: "21F546C8FE99AA23"
+					item: "apotheosis:melonshelf"
+					type: "item"
+				}
+				{
+					id: "22CA8DF897AFA584"
+					item: "apotheosis:beeshelf"
+					type: "item"
+				}
+			]
+			title: "Estantes Alternativas"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4DFC9223BCD07CE7"]
+			description: [
+				"As estantes de visão mostram mais encantamentos possíveis, o que ajuda a planejar a enchantment."
+				"Dica: use a versão tier 2 quando quiser ver ainda mais opções."
+			]
+			id: "17388FA07B67D42E"
+			rewards: [
+				{
+					id: "5C421A7C076CF01E"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 8
+					id: "485AC032DE01D2A5"
+					item: "apotheosis:uncommon_material"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4959244CDDF4249A"
+					item: "apotheosis:sightshelf"
+					type: "item"
+				}
+				{
+					id: "2F54DCE8C7277A13"
+					item: "apotheosis:sightshelf_t2"
+					type: "item"
+				}
+			]
+			title: "Estantes de Visão"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["17388FA07B67D42E"]
+			description: [
+				"A estante filtrante remove encantamentos indesejados da mesa, o que deixa a escolha mais limpa."
+				"Dica: use quando você já sabe o que não quer, para não perder tempo rerolando."
+			]
+			id: "1AD8CE567C82114D"
+			rewards: [
+				{
+					id: "0704E4820599466A"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 16
+					id: "6FC6EF0519044482"
+					item: "apotheosis:gem_dust"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0DA3DD9D8C2B55DF"
+				item: "apotheosis:filtering_shelf"
+				type: "item"
+			}]
+			title: "Estante Filtrante"
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1AD8CE567C82114D"]
+			description: [
+				"A estante do tesouro libera encantamentos de tesouro, que são os mais raros e valiosos."
+				"Dica: use quando quiser itens de tesouro, porque sem ela esses encantamentos não aparecem."
+			]
+			id: "5BA52B4BB27F01F9"
+			rewards: [
+				{
+					id: "104994E51000D0A8"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 16
+					id: "0152EEF5E91829CF"
+					item: "apotheosis:uncommon_material"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "474A31C583A7A12C"
+				item: "apotheosis:treasure_shelf"
+				type: "item"
+			}]
+			title: "Estante do Tesouro"
+			x: 14.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["01B4723967FA51AC"]
+			description: [
+				"A estante do mar é feita com prismarinho e é a primeira variação da linha marinha."
+				"Dica: monte perto da água, porque a base do prismarinho fica mais fácil de juntar."
+			]
+			id: "125E1BD9E03C2225"
+			rewards: [
+				{
+					id: "4FA151993401C96F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "50CB8616399EBA65"
+					item: "apotheosis:gem_dust"
+					type: "item"
+				}
+			]
+			subtitle: "&7Estantes do Mar e do Fundo"
+			tasks: [{
+				count: 4L
+				id: "6197AB5192C8E1A3"
+				item: "apotheosis:seashelf"
+				type: "item"
+			}]
+			title: "Estante do Mar"
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["125E1BD9E03C2225"]
+			description: [
+				"As estantes marinhas trazem variações com cristal e coração, cada uma com seu efeito."
+				"Dica: escolha a que combina com a sua mesa, porque nem todas funcionam igual."
+			]
+			id: "0CB3D35151F1772A"
+			rewards: [
+				{
+					id: "2804B967F3F8F5E5"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 4
+					id: "4CBFF3640EFBA84A"
+					item: "apotheosis:gem"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2AAE90F7B8DCB684"
+					item: "apotheosis:infused_seashelf"
+					type: "item"
+				}
+				{
+					id: "03340E21CD067C7E"
+					item: "apotheosis:crystal_seashelf"
+					type: "item"
+				}
+				{
+					id: "5034DBAAB47E92EC"
+					item: "apotheosis:heart_seashelf"
+					type: "item"
+				}
+			]
+			title: "Estantes Marinhas"
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0CB3D35151F1772A"]
+			description: [
+				"As estantes profundas vêm das cavernas e pedem materiais de exploração mais fundos."
+				"Dica: procure nas cavernas que você já mapeou, para não ficar procurando à toa."
+			]
+			id: "4C9CB1409145396F"
+			rewards: [
+				{
+					id: "74185FFDDD4AB6DC"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 8
+					id: "32ABAD09E4E9E78E"
+					item: "apotheosis:rare_material"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "025D78DCCF28A4B5"
+					item: "apotheosis:dormant_deepshelf"
+					type: "item"
+				}
+				{
+					id: "3E5F117D3ED97E26"
+					item: "apotheosis:deepshelf"
+					type: "item"
+				}
+			]
+			title: "Estante Profunda"
+			x: 6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"4C9CB1409145396F"
+				"1D4AB1A8EC18CE60"
+			]
+			description: [
+				"As estantes ecoantes usam fragmentos de eco e são uma variação forte da linha profunda."
+				"Dica: junte os fragmentos de eco com calma, porque eles aparecem pouco."
+			]
+			id: "1CEF39183416726C"
+			rewards: [
+				{
+					id: "0CF66DA668E3DB09"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 8
+					id: "33BE5862FFDF6461"
+					item: "apotheosis:rare_material"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "164EC10DA1CCC390"
+					item: "apotheosis:echoing_deepshelf"
+					type: "item"
+				}
+				{
+					id: "4775F46881BAABB4"
+					item: "apotheosis:soul_touched_deepshelf"
+					type: "item"
+				}
+			]
+			title: "Estantes Ecoantes"
+			x: 8.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1CEF39183416726C"]
+			description: [
+				"As estantes de sculk são as mais poderosas do fundo e mostram o que a linha profunda consegue."
+				"Dica: monte a estante de sculk ecoante antes de abrir a mesa final."
+			]
+			id: "7D9858199B44C99D"
+			rewards: [
+				{
+					id: "2F63BC3F75D25896"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 4
+					id: "10A03D7A5E8239DD"
+					item: "apotheosis:gem_fused_slate"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5F024DCCAD2C45BE"
+					item: "apotheosis:echoing_sculkshelf"
+					type: "item"
+				}
+				{
+					id: "6DDAF2E4C389695F"
+					item: "apotheosis:soul_touched_sculkshelf"
+					type: "item"
+				}
+			]
+			title: "Estantes de Sculk"
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7D9858199B44C99D"]
+			description: [
+				"Retificadores reduzem a Quanta negativa, e são essenciais quando o caos da mesa passa do limite."
+				"Dica: use o retificador de tier 1 primeiro, e suba quando precisar de mais controle."
+			]
+			id: "3542BE3C96D9DB84"
+			rewards: [
+				{
+					id: "1028730B9774E9E7"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 16
+					id: "6C67D0D830CDE24A"
+					item: "apotheosis:gem_dust"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7E79B7A055BBB51C"
+					item: "apotheosis:rectifier"
+					type: "item"
+				}
+				{
+					id: "3455723C354F64AD"
+					item: "apotheosis:rectifier_t2"
+					type: "item"
+				}
+				{
+					id: "7E3C876789263F8C"
+					item: "apotheosis:rectifier_t3"
+					type: "item"
+				}
+			]
+			title: "Retificadores"
+			x: 12.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"125E1BD9E03C2225"
+				"09321221C1122A0E"
+			]
+			description: [
+				"A estante do fim é feita com pedra do Fim e é a entrada da linha de estantes do End."
+				"Dica: monte quatro de uma vez, porque elas são base das estantes estelares."
+			]
+			id: "0BCED9D87B4DFB87"
+			rewards: [
+				{
+					id: "27DAEA72A334607E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "368D8B454410FE00"
+					item: "apotheosis:epic_material"
+					type: "item"
+				}
+			]
+			subtitle: "&7Estantes do Fim"
+			tasks: [{
+				count: 4L
+				id: "7C5F042360F5F5A5"
+				item: "apotheosis:endshelf"
+				type: "item"
+			}]
+			title: "Estante do Fim"
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0BCED9D87B4DFB87"]
+			description: [
+				"As estantes estelares dão mais Eterna e são a evolução natural da estante do fim."
+				"Dica: use com a mesa de aumento para elevar ainda mais os afixos."
+			]
+			id: "78782014329AB903"
+			rewards: [
+				{
+					id: "03E12F6AF592899F"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 8
+					id: "2564EBD6E811BA65"
+					item: "apotheosis:epic_material"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "2B34A6DDABE46913"
+				item: "apotheosis:pearl_endshelf"
+				type: "item"
+			}]
+			title: "Estantes Estelares"
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"78782014329AB903"
+				"51C2B3081DEA689B"
+			]
+			description: [
+				"A estante dracônica precisa da cabeça do dragão e chega ao nível 100, um dos maiores valores do mod."
+				"Dica: prepare a luta com o dragão antes de começar a montar as estantes."
+			]
+			id: "01274307C72B35FC"
+			rewards: [
+				{
+					id: "72B8ED77DD723198"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 8
+					id: "344657A962CD82F8"
+					item: "apotheosis:epic_material"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "27FB27C1510D789F"
+				item: "apotheosis:draconic_endshelf"
+				type: "item"
+			}]
+			title: "Estante Dracônica"
+			x: 8.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["01274307C72B35FC"]
+			description: [
+				"A biblioteca guarda livros encantados até o nível 16, o que facilita sua vida em encantamento cedo."
+				"Dica: deixe-a perto da mesa para pegar livros sem andar."
+			]
+			id: "6E0E55EC9F65C18B"
+			rewards: [
+				{
+					id: "4508112035B3FD64"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 4
+					id: "462211466FC88AE2"
+					item: {
+						Count: 1
+						id: "apotheosis:ender_lead"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "77776A9D026F8BA0"
+				item: "apotheosis:library"
+				type: "item"
+			}]
+			title: "Biblioteca"
+			x: 10.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6E0E55EC9F65C18B"]
+			description: [
+				"A biblioteca do fim guarda livros encantados até o nível 31, a versão mais forte da linha."
+				"Dica: monte perto da mesa de aumento, porque as duas são usadas juntas no final."
+			]
+			id: "6B9868046987C206"
+			rewards: [
+				{
+					id: "32BF02DAA825EEA8"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 8
+					id: "61B2CD662A468BE3"
+					item: "apotheosis:epic_material"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3DC4C86E5E5573F6"
+				item: "apotheosis:ender_library"
+				type: "item"
+			}]
+			title: "Biblioteca do Fim"
+			x: 12.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["01B4723967FA51AC"]
+			description: [
+				"A mesa de lapidação melhora a raridade das gemas, o que muda o valor de cada gema que você coleta."
+				"Dica: lapide as gemas que você mais usa, para não gastar material à toa."
+			]
+			id: "7CD949AA22788EFC"
+			rewards: [
+				{
+					id: "7CE0DAAD09B5C261"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "421772DEB3FAF649"
+					item: "apotheosis:gem"
+					type: "item"
+				}
+			]
+			subtitle: "&7Afixos e Gemas"
+			tasks: [{
+				id: "2D115DC60D5B1A0E"
+				item: "apotheosis:gem_cutting_table"
+				type: "item"
+			}]
+			title: "Mesa de Lapidação"
+			x: 2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7CD949AA22788EFC"]
+			description: [
+				"Pó de gema é o que sobra quando você quebra gemas na bigorna, e é a base de vários itens do mod."
+				"Dica: junte o pó em lotes, porque ele é usado em quase toda receita de gema."
+			]
+			id: "08F25137AC763F3D"
+			rewards: [
+				{
+					id: "2C6E98A447B6B28B"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 8
+					id: "2C1FC8C353D90636"
+					item: "apotheosis:gem"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 32L
+				id: "4AE37E623B7B6A15"
+				item: "apotheosis:gem_dust"
+				type: "item"
+			}]
+			title: "Pó de Gema"
+			x: 4.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["08F25137AC763F3D"]
+			description: [
+				"O sigilo de encaixe adiciona espaços para gemas, e é o que deixa a peça mais forte."
+				"Dica: use nas peças que você mais usa, porque cada espaço é permanente."
+			]
+			id: "6125371990A1EA7B"
+			rewards: [
+				{
+					id: "05292DF17FD1E3F8"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 4
+					id: "1ECA4ED285B03A3E"
+					item: "apotheosis:rare_material"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "20710871C99CE66D"
+				item: "apotheosis:sigil_of_socketing"
+				type: "item"
+			}]
+			title: "Sigilo de Encaixe"
+			x: 6.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6125371990A1EA7B"]
+			description: [
+				"O sigilo de retirada tira gemas sem destruí-las, o que evita perder gema boa à toa."
+				"Dica: use antes de desmanchar uma peça, para pegar as gemas de volta."
+			]
+			id: "57FFB3A4DCC97E62"
+			rewards: [
+				{
+					id: "5735BF76F9F69F1C"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 4
+					id: "24311C5662032987"
+					item: "apotheosis:gem_fused_slate"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6FDDBE661C81DB8A"
+				item: "apotheosis:sigil_of_withdrawal"
+				type: "item"
+			}]
+			title: "Sigilo de Retirada"
+			x: 8.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["57FFB3A4DCC97E62"]
+			description: [
+				"A mesa de reciclagem desmancha equipamento com afixo e devolve materiais."
+				"Dica: recicle as peças que você não usa, porque elas viram material para o resto da trilha."
+			]
+			id: "7D0C270B93BAB11F"
+			rewards: [
+				{
+					id: "57F0481FF3D323D1"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 16
+					id: "1508460613BAA434"
+					item: "apotheosis:gem_dust"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3945A1FC669DE17B"
+				item: "apotheosis:salvaging_table"
+				type: "item"
+			}]
+			title: "Mesa de Reciclagem"
+			x: 10.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7D0C270B93BAB11F"]
+			description: [
+				"Materiais comuns e incomuns são os primeiros tiers de material, e a base de quase tudo."
+				"Dica: junte em lotes, porque você vai precisar deles em todas as receitas seguintes."
+			]
+			id: "7FF9ED59B429F409"
+			rewards: [
+				{
+					id: "203EF8EA6E74F9D1"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 8
+					id: "10104D1D87BF23B2"
+					item: "apotheosis:gem_fused_slate"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "578203AE987B84D2"
+					item: "apotheosis:common_material"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "05ECFA986CB42756"
+					item: "apotheosis:uncommon_material"
+					type: "item"
+				}
+			]
+			title: "Materiais Comuns"
+			x: 12.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7FF9ED59B429F409"]
+			description: [
+				"Materiais raros e épicos são usados em equipamentos melhores, e são a ponte para o tier mítico."
+				"Dica: guarde os raros para as peças importantes, em vez de gastar em qualquer coisa."
+			]
+			id: "670A66B019515635"
+			rewards: [
+				{
+					id: "335C638993CD2D38"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 8
+					id: "03202FB217281DF3"
+					item: "apotheosis:gem"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "063AB703851F06B9"
+					item: "apotheosis:rare_material"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "3617065590B3629B"
+					item: "apotheosis:epic_material"
+					type: "item"
+				}
+			]
+			title: "Materiais Raros"
+			x: 14.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["670A66B019515635"]
+			description: [
+				"As mesas de reforja re-rolam os afixos de um item, e são a forma de melhorar peça boa sem refazer tudo."
+				"Dica: use a reforja simples primeiro e a completa quando tiver material."
+			]
+			id: "1541278C915ED020"
+			rewards: [
+				{
+					id: "6D1A3A6B65138137"
+					type: "xp"
+					xp: 275
+				}
+				{
+					count: 8
+					id: "7141CC74C8ADA642"
+					item: "apotheosis:epic_material"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2E39B36CFE96E26D"
+					item: "apotheosis:simple_reforging_table"
+					type: "item"
+				}
+				{
+					id: "3141B7B5A8BF8885"
+					item: "apotheosis:reforging_table"
+					type: "item"
+				}
+			]
+			title: "Reforja"
+			x: 16.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1541278C915ED020"]
+			description: [
+				"Material mítico é o tier mais alto e é o que separa o equipamento bom do lendário."
+				"Dica: junte com calma, porque é o material mais caro do mod e aparece no final."
+			]
+			id: "0B860F1AB070188F"
+			rewards: [
+				{
+					id: "46E970C7D734218D"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 32
+					id: "2C7BF084AF4CF9AA"
+					item: "apotheosis:gem_dust"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "1B7E29F83CB34F81"
+				item: "apotheosis:mythic_material"
+				type: "item"
+			}]
+			title: "Material Mítico"
+			x: 18.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["0B860F1AB070188F"]
+			description: [
+				"A mesa de aumento melhora os afixos que já existem, e é a forma de subir o nível de um item."
+				"Dica: use o sigilo de aumento só depois de ter o item com o afixo que você quer."
+			]
+			id: "73ECA17569F3C1B9"
+			rewards: [
+				{
+					id: "17B7E715A13F466D"
+					type: "xp"
+					xp: 325
+				}
+				{
+					count: 8
+					id: "12777A7E1F759C07"
+					item: "apotheosis:gem_fused_slate"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4F9927E0919990AB"
+					item: "apotheosis:augmenting_table"
+					type: "item"
+				}
+				{
+					id: "5EDF19B72A1DCD71"
+					item: "apotheosis:sigil_of_enhancement"
+					type: "item"
+				}
+			]
+			title: "Mesa de Aumento"
+			x: 20.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3E078FCB6777B720"]
+			description: [
+				"Tomos de encantamento encantam só um tipo de item, e são úteis quando você sabe o que precisa."
+				"Dica: escolha o tomo que combina com o seu estilo de luta, em vez de pegar todos."
+			]
+			id: "65422CCF998AA6E7"
+			rewards: [
+				{
+					id: "11C564A24BD9393D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "791609D6C9A902D5"
+					item: "apotheosis:gem"
+					type: "item"
+				}
+			]
+			subtitle: "&7Tomos e Utilidades"
+			tasks: [
+				{
+					id: "116EF3C89A3838FA"
+					item: "apotheosis:weapon_tome"
+					type: "item"
+				}
+				{
+					id: "0422B7D9B04E2D63"
+					item: "apotheosis:pickaxe_tome"
+					type: "item"
+				}
+				{
+					id: "5B1B4B6504F2285D"
+					item: "apotheosis:bow_tome"
+					type: "item"
+				}
+			]
+			title: "Tomos de Encantamento"
+			x: 4.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["65422CCF998AA6E7"]
+			description: [
+				"Tomos de armadura encantam cada peça separadamente, o que permite montar o conjunto que você quer."
+				"Dica: faça a peça que mais falta no seu conjunto atual."
+			]
+			id: "62E8287498F7789F"
+			rewards: [
+				{
+					id: "2C56A300E74B27B7"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 8
+					id: "6E1DF3911198AEDD"
+					item: "apotheosis:epic_material"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6AB6838E9BAD0E88"
+					item: "apotheosis:helmet_tome"
+					type: "item"
+				}
+				{
+					id: "55937201D1EE5FAC"
+					item: "apotheosis:chestplate_tome"
+					type: "item"
+				}
+				{
+					id: "74E5912310E24E43"
+					item: "apotheosis:leggings_tome"
+					type: "item"
+				}
+				{
+					id: "6361D145A3AB788C"
+					item: "apotheosis:boots_tome"
+					type: "item"
+				}
+			]
+			title: "Tomos de Armadura"
+			x: 6.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["62E8287498F7789F"]
+			description: [
+				"Tomos de sucata transferem encantamentos entre itens, o que economiza muito tempo."
+				"Dica: use o tomo melhorado quando quiser mover mais de um encantamento de uma vez."
+			]
+			id: "705AEC2C1D3B1C20"
+			rewards: [
+				{
+					id: "12788A8A857459AA"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 32
+					id: "5663499F8C219C4A"
+					item: "apotheosis:gem_dust"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "02C3DE4F30201198"
+					item: "apotheosis:scrap_tome"
+					type: "item"
+				}
+				{
+					id: "60F5EE6C6434E663"
+					item: "apotheosis:improved_scrap_tome"
+					type: "item"
+				}
+				{
+					id: "2A3504E11F4B82BA"
+					item: "apotheosis:extraction_tome"
+					type: "item"
+				}
+			]
+			title: "Tomos de Sucata"
+			x: 8.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["705AEC2C1D3B1C20"]
+			description: [
+				"Flechas especiais perfuram, explodem ou mineram, e cada uma serve para uma situação diferente."
+				"Dica: leve a flecha de mineração para as cavernas, porque ela poupa tempo de picareta."
+			]
+			id: "68EB2B2BE2CF8C60"
+			rewards: [
+				{
+					id: "79DD76E11862B68D"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 4
+					id: "2C0D7A62696C81DE"
+					item: "apotheosis:gem_fused_slate"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "4399612D8D735CC7"
+					item: "apotheosis:obsidian_arrow"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "77F0EB0ADC168E8C"
+					item: "apotheosis:explosive_arrow"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "407B72789A687ACA"
+					item: "apotheosis:diamond_mining_arrow"
+					type: "item"
+				}
+			]
+			title: "Flechas Especiais"
+			x: 10.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["68EB2B2BE2CF8C60"]
+			description: [
+				"O amuleto de poção dá um efeito de poção permanente enquanto estiver carregado."
+				"Dica: escolha o efeito que você mais usa, porque ele fica ativo o tempo todo."
+			]
+			id: "4106593186A48E13"
+			rewards: [
+				{
+					id: "77B097D87A00D078"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 8
+					id: "4CBEFB7FA065872A"
+					item: "apotheosis:gem"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5DFCDB7187BC6D6E"
+				item: {
+					Count: 1
+					id: "apotheosis:potion_charm"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Amuleto de Poção"
+			x: 12.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"4106593186A48E13"
+				"1D4AB1A8EC18CE60"
+			]
+			description: [
+				"Itens raros são drops especiais com usos de encantamento, e cada um tem um papel útil."
+				"Dica: guarde-os para os encantamentos que você precisa, em vez de gastar à toa."
+			]
+			id: "77C6EF26801BE450"
+			rewards: [
+				{
+					id: "3BEA91022F0BDFFC"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 4
+					id: "2F083F2F01E5B913"
+					item: "apotheosis:epic_material"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0A344522436DB70E"
+					item: "apotheosis:warden_tendril"
+					type: "item"
+				}
+				{
+					id: "5BA07E79FA539994"
+					item: "apotheosis:infused_breath"
+					type: "item"
+				}
+				{
+					id: "389FBC5068BFB7B0"
+					item: "apotheosis:lucky_foot"
+					type: "item"
+				}
+			]
+			title: "Itens Raros"
+			x: 14.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["77C6EF26801BE450"]
+			description: [
+				"O sigilo de desnomear remove o nome personalizado de equipamentos com afixo, e isso evita perder o afixo."
+				"Dica: use quando um item estiver com nome que atrapalha a leitura dos afixos."
+			]
+			id: "6947AB8ABED209F1"
+			rewards: [
+				{
+					id: "086E3CC884913319"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 8
+					id: "3392B4B93E44B4C1"
+					item: "apotheosis:gem"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0027B9D2922DA702"
+				item: "apotheosis:sigil_of_unnaming"
+				type: "item"
+			}]
+			title: "Sigilo de Desnomear"
+			x: 16.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"5BA52B4BB27F01F9"
+				"3542BE3C96D9DB84"
+				"6B9868046987C206"
+				"73ECA17569F3C1B9"
+				"6947AB8ABED209F1"
+			]
+			description: [
+				"&bOBJETIVO FINAL APOTHEOSIS&r: a biblioteca do fim, as estantes dracônicas e os materiais míticos fecham a sua trilha de encantamento."
+				"Dica: monte as estantes dracônicas antes de juntar os materiais, porque é o passo que mais demora."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "4A61EFBA854E1699"
+			rewards: [
+				{
+					id: "6A187F92CF191902"
+					type: "xp_levels"
+					xp_levels: 100
+				}
+				{
+					id: "45B2EFC4CCEAD603"
+					table_id: 2187806239394785337L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 2.5d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					id: "693A67570FC4A47F"
+					item: "apotheosis:ender_library"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "4B8C028E3A1351F7"
+					item: "apotheosis:draconic_endshelf"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "5EF8D780D0A7E853"
+					item: "apotheosis:mythic_material"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "77769D9D1164442A"
+					item: "apotheosis:sigil_of_rebirth"
+					type: "item"
+				}
+				{
+					id: "074FA2A57CE3FF67"
+					item: "apotheosis:echoing_sculkshelf"
+					type: "item"
+				}
+				{
+					id: "1A291AE99E39DB21"
+					item: "apotheosis:augmenting_table"
+					type: "item"
+				}
+			]
+			title: "&b&lEncantador Supremo"
+			x: 23.5d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Encantamentos além do limite, gemas e afixos."]
+	title: "&bApotheosis"
+}

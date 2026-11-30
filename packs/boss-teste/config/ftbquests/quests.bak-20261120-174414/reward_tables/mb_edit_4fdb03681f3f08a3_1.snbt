@@ -1,0 +1,27 @@
+{
+	id: "2A1C961E19EF89B3"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{
+			count: 8
+			id: "23DD7E52085AE90A"
+			item: "mekanism:pellet_antimatter"
+		}
+		{
+			count: 4
+			id: "72D04B2BC6DF533F"
+			item: "mekanism:ultimate_induction_cell"
+		}
+		{
+			id: "2A696BC92637DE4F"
+			item: "mekanism:qio_drive_supermassive"
+		}
+		{
+			count: 16
+			id: "58B184ECC6C89DA9"
+			item: "mekanism:alloy_atomic"
+		}
+	]
+	title: "Choose one"
+}

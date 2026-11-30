@@ -1,0 +1,1216 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "astral"
+	group: "6F1E073C46BCCFFD"
+	icon: "astral_dimension:astral_eye"
+	id: "39221EA068E7BFB6"
+	images: [{
+		height: 19.5d
+		image: "abuhquests:textures/quests/astral.png"
+		order: -100
+		rotation: 0.0d
+		width: 32.5d
+		x: 10.75d
+		y: -1.0d
+	}]
+	order_index: 1
+	quest_links: [{
+		id: "2A09E1AF162DC638"
+		linked_quest: "18B97EA127514771"
+		shape: "rsquare"
+		x: -3.0d
+		y: 0.0d
+	}]
+	quests: [
+		{
+			dependencies: ["18B97EA127514771"]
+			description: [
+				"A &5Astral Dimension&r adiciona uma dimensão nova, cheia de biomas, estruturas e chefes."
+				"Use o JEI (tecla R/U) em cada item para ver como obtê-lo."
+			]
+			id: "3B2BBABAD1D73F99"
+			rewards: [{
+				id: "21189EB0868ABF4F"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "579CD486BB487EFF"
+				item: "astral_dimension:astral_eye"
+				type: "item"
+			}]
+			title: "O Olho Astral"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3B2BBABAD1D73F99"]
+			description: ["Encontre ou monte a entrada para a dimensão."]
+			id: "1E984446C88AD2D8"
+			rewards: [{
+				id: "6A6DC892A80B8923"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "0DF20EB47AB00053"
+				item: "astral_dimension:amethyst_portal"
+				type: "item"
+			}]
+			title: "Portal de Ametista"
+			x: 2.5d
+			y: -6.75d
+		}
+		{
+			dependencies: ["1E984446C88AD2D8"]
+			description: ["Atravesse o portal."]
+			icon: "astral_dimension:astral_eye"
+			id: "1F1BE072B2CFD256"
+			rewards: [{
+				id: "3555CAF681C63E1B"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				dimension: "astral_dimension:astral_dimension"
+				icon: "astral_dimension:astral_eye"
+				id: "716D0B99A6818DD8"
+				type: "dimension"
+			}]
+			title: "A Dimensão Astral"
+			x: 4.0d
+			y: -6.75d
+		}
+		{
+			dependencies: ["1F1BE072B2CFD256"]
+			description: ["Os blocos básicos da dimensão."]
+			id: "4337D7A581C049A7"
+			rewards: [{
+				id: "0287A4A14837DAF4"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					count: 32L
+					id: "6791A851A8A80116"
+					item: "astral_dimension:astral_stone"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "73E92EAF98C8EB01"
+					item: "astral_dimension:astral_marble"
+					type: "item"
+				}
+			]
+			title: "Pedra Astral"
+			x: 5.5d
+			y: -6.75d
+		}
+		{
+			dependencies: ["4337D7A581C049A7"]
+			description: ["Terreno lunar."]
+			id: "038AAF16E82F1F20"
+			rewards: [{
+				id: "65AF739F4B576F0F"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "436A1E1A7A061E80"
+					item: "astral_dimension:lunar_soil"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "0F737D5C64D507E2"
+					item: "astral_dimension:moonstone"
+					type: "item"
+				}
+			]
+			title: "Solo Lunar"
+			x: 7.0d
+			y: -6.75d
+		}
+		{
+			dependencies: ["038AAF16E82F1F20"]
+			description: ["Comidas típicas da dimensão."]
+			id: "05A60C82294DE458"
+			rewards: [{
+				id: "5CC6035B27AB08A0"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "5DF1614A646658C2"
+					item: "astral_dimension:astral_apple"
+					type: "item"
+				}
+				{
+					id: "0023A61F9AEDD765"
+					item: "astral_dimension:astral_cookie"
+					type: "item"
+				}
+				{
+					id: "4F4EC31421679081"
+					item: "astral_dimension:dragon_fruit"
+					type: "item"
+				}
+			]
+			title: "Culinária Astral"
+			x: 8.5d
+			y: -6.75d
+		}
+		{
+			dependencies: ["05A60C82294DE458"]
+			description: ["Registros de quem veio antes."]
+			id: "742E79B1BD5790FA"
+			rewards: [{
+				id: "7AE020BCF6394B8E"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [{
+				id: "4611BA1F22D44829"
+				item: "astral_dimension:diary"
+				type: "item"
+			}]
+			title: "Diário"
+			x: 10.0d
+			y: -6.75d
+		}
+		{
+			dependencies: ["742E79B1BD5790FA"]
+			description: ["Um dispositivo misterioso."]
+			id: "247F2DDEA749991E"
+			rewards: [{
+				id: "61357FE8988C60A6"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [{
+				id: "73485F43A6EDEFB8"
+				item: "astral_dimension:astral_transmitter"
+				type: "item"
+			}]
+			title: "Transmissor Astral"
+			x: 11.5d
+			y: -6.75d
+		}
+		{
+			dependencies: ["1F1BE072B2CFD256"]
+			description: ["O metal principal da dimensão."]
+			id: "6FEAD56D604FE180"
+			rewards: [{
+				count: 8
+				id: "7FA7FEBB4025925F"
+				item: "astral_dimension:astranite_ingot"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "6005B86EB6A411A3"
+					item: "astral_dimension:raw_astranite"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "661D0253832D1BFA"
+					item: "astral_dimension:astranite_ingot"
+					type: "item"
+				}
+			]
+			title: "Astranita"
+			x: 6.0d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: ["6FEAD56D604FE180"]
+			description: ["Ferramentas astrais."]
+			id: "01FFDC3A2495A518"
+			rewards: [{
+				id: "656AE3AD9F4AE38C"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [
+				{
+					id: "62E941571AF9FF51"
+					item: {
+						Count: 1
+						id: "astral_dimension:astranite_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5104B1161712F074"
+					item: {
+						Count: 1
+						id: "astral_dimension:astranite_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5A35ADAB265F46B0"
+					item: {
+						Count: 1
+						id: "astral_dimension:astranite_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Ferramentas de Astranita"
+			x: 7.5d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: ["01FFDC3A2495A518"]
+			description: ["Armadura astral completa."]
+			id: "4123116F122078C7"
+			rewards: [{
+				id: "598EFEBB484EF5BC"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					id: "4EA72F7820AB1876"
+					item: {
+						Count: 1
+						id: "astral_dimension:astranite_armor_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "144526C9FCE2D6C7"
+					item: {
+						Count: 1
+						id: "astral_dimension:astranite_armor_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "76BA2D7394A3DD04"
+					item: {
+						Count: 1
+						id: "astral_dimension:astranite_armor_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5129A824550FB50D"
+					item: {
+						Count: 1
+						id: "astral_dimension:astranite_armor_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armadura de Astranita"
+			x: 9.0d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: ["4123116F122078C7"]
+			description: ["Um metal brilhante."]
+			id: "29B5B5FE27075765"
+			rewards: [{
+				id: "0107619FC0373487"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "1CBCCC79D802BBB2"
+					item: "astral_dimension:lucid_rock"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2002496865BB1C89"
+					item: "astral_dimension:lucid_ingot"
+					type: "item"
+				}
+			]
+			title: "Lúcido"
+			x: 10.5d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: ["29B5B5FE27075765"]
+			description: ["Upgrade das ferramentas."]
+			id: "11494A938AA139C0"
+			rewards: [{
+				id: "1F3D6E4ACE7F2592"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "17C214BAC108F571"
+					item: {
+						Count: 1
+						id: "astral_dimension:lucid_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7A11EE1244EDE77D"
+					item: {
+						Count: 1
+						id: "astral_dimension:lucid_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "56640D9C8E3E8D7C"
+					item: "astral_dimension:lucid_upgrade_smithing_template"
+					type: "item"
+				}
+			]
+			title: "Ferramentas Lúcidas"
+			x: 12.0d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: ["11494A938AA139C0"]
+			description: ["Armadura lúcida completa."]
+			id: "270443DE472CA512"
+			rewards: [{
+				id: "3A1D540AFF494380"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [
+				{
+					id: "788E16686B522AF9"
+					item: {
+						Count: 1
+						id: "astral_dimension:lucid_armor_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "21DCF037EE8A0B9C"
+					item: {
+						Count: 1
+						id: "astral_dimension:lucid_armor_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "66E8F76A58D6B9FD"
+					item: {
+						Count: 1
+						id: "astral_dimension:lucid_armor_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1885A986D2EA13A2"
+					item: {
+						Count: 1
+						id: "astral_dimension:lucid_armor_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armadura Lúcida"
+			x: 13.5d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: ["270443DE472CA512"]
+			description: ["Ouro de tolo... ou não."]
+			id: "28347F628D5EE8D9"
+			rewards: [{
+				id: "544B1B531DDC682C"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "69686DDCD40434CD"
+					item: "astral_dimension:pyrite"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "71C9D3AC18204882"
+					item: "astral_dimension:pyrite_coin"
+					type: "item"
+				}
+			]
+			title: "Pirita"
+			x: 15.0d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: ["4337D7A581C049A7"]
+			description: ["Um bioma rosado."]
+			id: "4A1ECE3565B945EA"
+			rewards: [{
+				id: "1C1CB5771578AC0E"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "69E0EDA12ED4D385"
+					item: "astral_dimension:rose_quartz"
+					type: "item"
+				}
+				{
+					id: "601728F5AC96003E"
+					item: "astral_dimension:rose"
+					type: "item"
+				}
+			]
+			title: "Quartzo Rosa"
+			x: 7.5d
+			y: -1.35d
+		}
+		{
+			dependencies: ["4A1ECE3565B945EA"]
+			description: ["Fogo por todo lado."]
+			id: "428E1F786CBC00A5"
+			rewards: [{
+				id: "24A9138E143DC57C"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "2741434E6F467879"
+					item: "astral_dimension:fiery_mushroom"
+					type: "item"
+				}
+				{
+					id: "0EB5CBDE268F20D4"
+					item: "astral_dimension:magma_feather"
+					type: "item"
+				}
+			]
+			title: "Bioma Ardente"
+			x: 9.0d
+			y: -1.35d
+		}
+		{
+			dependencies: ["428E1F786CBC00A5"]
+			description: ["Plantas solares."]
+			id: "25CE5CA9B0CE12E4"
+			rewards: [{
+				id: "6A68D28E17EAFBC6"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "18095656E8D3E227"
+					item: "astral_dimension:solar_pulp"
+					type: "item"
+				}
+				{
+					id: "192512D6E0603387"
+					item: "astral_dimension:solar_membrane"
+					type: "item"
+				}
+			]
+			title: "Bioma Solar"
+			x: 10.5d
+			y: -1.35d
+		}
+		{
+			dependencies: ["25CE5CA9B0CE12E4"]
+			description: ["Tudo dá choque."]
+			id: "79F2F311BBA896DC"
+			rewards: [{
+				id: "32F9B4A8ABA0BAC5"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "434D07B63C597DB7"
+					item: {
+						Count: 1
+						id: "astral_dimension:electric_seeds"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4BD376A7206CA32F"
+					item: "astral_dimension:electric_tear"
+					type: "item"
+				}
+			]
+			title: "Bioma Elétrico"
+			x: 12.0d
+			y: -1.35d
+		}
+		{
+			dependencies: ["79F2F311BBA896DC"]
+			description: ["Um bioma gelado e hostil."]
+			id: "76F50AFB7C964EF2"
+			rewards: [{
+				id: "71ADC04570B048AD"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "4DE45B3F8C2238CF"
+					item: "astral_dimension:harsh_leather"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "606C8E73B1A1F97F"
+					item: "astral_dimension:harsh_beans"
+					type: "item"
+				}
+			]
+			title: "Terras Hostis"
+			x: 13.5d
+			y: -1.35d
+		}
+		{
+			dependencies: ["76F50AFB7C964EF2"]
+			description: ["Resíduo fantasmagórico."]
+			id: "59CA74A0DD396DFA"
+			rewards: [{
+				id: "245D277F021716C8"
+				type: "xp"
+				xp: 225
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "5016B3593D341137"
+					item: "astral_dimension:ectoplasm"
+					type: "item"
+				}
+				{
+					id: "3D6BC6043CDB9D07"
+					item: "astral_dimension:astral_ectoplasm"
+					type: "item"
+				}
+			]
+			title: "Ectoplasma"
+			x: 15.0d
+			y: -1.35d
+		}
+		{
+			dependencies: ["59CA74A0DD396DFA"]
+			description: ["Das águas da dimensão."]
+			id: "41D1A23BE3A4C825"
+			rewards: [{
+				id: "7B68ADD5890D3470"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "7301B7E5BB41556F"
+					item: "astral_dimension:ghost_jelly"
+					type: "item"
+				}
+				{
+					id: "6D621A30BB80E619"
+					item: "astral_dimension:nanta_pearl"
+					type: "item"
+				}
+			]
+			title: "Geleia Fantasma"
+			x: 16.5d
+			y: -1.35d
+		}
+		{
+			dependencies: ["6FEAD56D604FE180"]
+			description: ["Fragmentos do vazio."]
+			id: "5A35D87A7D13461C"
+			rewards: [{
+				id: "315AE3439AE048C1"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "2918E7E02B3546DE"
+					item: "astral_dimension:void_shards"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "520474774DFD91A8"
+					item: "astral_dimension:void_gem"
+					type: "item"
+				}
+			]
+			title: "Minério do Vazio"
+			x: 8.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["5A35D87A7D13461C"]
+			description: ["Energia do vazio cristalizada."]
+			id: "479A13FA2FAC8AB3"
+			rewards: [{
+				id: "1921D3433F165AA6"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				count: 4L
+				id: "5EB124FAEB7C2169"
+				item: "astral_dimension:void_crystal"
+				type: "item"
+			}]
+			title: "Cristal do Vazio"
+			x: 9.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["479A13FA2FAC8AB3"]
+			description: ["De criaturas do vazio."]
+			id: "2BDD4DE7DCE52F4D"
+			rewards: [{
+				id: "104866F0F8785F18"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "1C614D633EEF4194"
+				item: "astral_dimension:void_fang"
+				type: "item"
+			}]
+			title: "Presa do Vazio"
+			x: 11.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["2BDD4DE7DCE52F4D"]
+			description: ["Purifique a velka."]
+			id: "2670574EAC439C0E"
+			rewards: [{
+				id: "0CA8FD2B5433034F"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					id: "31509452C8678AE0"
+					item: "astral_dimension:velka"
+					type: "item"
+				}
+				{
+					id: "7B7FE8BDA7C97C54"
+					item: "astral_dimension:pure_velka"
+					type: "item"
+				}
+				{
+					id: "6A31FF2C5EBFFA05"
+					item: "astral_dimension:velka_purifier"
+					type: "item"
+				}
+			]
+			title: "Velka"
+			x: 12.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["2670574EAC439C0E"]
+			description: ["Um material raro."]
+			id: "62418EAE82A42E19"
+			rewards: [{
+				id: "56F8A03E0A37ADB0"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "004D2D646BF3FDE2"
+					item: "astral_dimension:postrum"
+					type: "item"
+				}
+				{
+					id: "794A0D44B379004E"
+					item: "astral_dimension:postrum_scales"
+					type: "item"
+				}
+				{
+					id: "4C0DD382B89BC185"
+					item: "astral_dimension:postrum_orb"
+					type: "item"
+				}
+			]
+			title: "Postrum"
+			x: 14.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["62418EAE82A42E19"]
+			description: ["A essência do vazio."]
+			id: "035B0420B56CFCC5"
+			rewards: [{
+				id: "6C6B4281DE098AB9"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [
+				{
+					id: "6852997FE0AF663E"
+					item: "astral_dimension:pure_void"
+					type: "item"
+				}
+				{
+					id: "689238CAAA6DC9BA"
+					item: {
+						Count: 1
+						id: "astral_dimension:void_eater"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Vazio Puro"
+			x: 15.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["29B5B5FE27075765"]
+			description: ["Derrote o Jailor."]
+			id: "57924B6EF4D7FD19"
+			rewards: [{
+				id: "5A8DBA9372ED5BCC"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "astral_dimension:jailor"
+				id: "4582A50952ACFD1E"
+				type: "kill"
+				value: 1L
+			}]
+			title: "O Carcereiro"
+			x: 12.5d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: ["57924B6EF4D7FD19"]
+			description: ["O senhor do fogo astral."]
+			icon: "astral_dimension:pyrathis_heart"
+			id: "232BB8C3153DDDF3"
+			rewards: [{
+				id: "537012C3D0F8FDE8"
+				type: "xp"
+				xp: 125
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "astral_dimension:pyrathis"
+				icon: "astral_dimension:pyrathis_heart"
+				id: "1D0C572188595818"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Pyrathis"
+			x: 14.0d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: ["232BB8C3153DDDF3"]
+			description: ["A tempestade de fogo."]
+			icon: "astral_dimension:firestorm_egg"
+			id: "37A4929838E40E88"
+			rewards: [{
+				id: "2F68DD53AE949E73"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "astral_dimension:firestorm"
+				icon: "astral_dimension:firestorm_egg"
+				id: "31B95B41F2DE9745"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Firestorm"
+			x: 15.5d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: ["37A4929838E40E88"]
+			description: ["O guardião solar."]
+			id: "78B050BBD1B6799A"
+			rewards: [{
+				id: "3894AD26D0015539"
+				type: "xp"
+				xp: 175
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "astral_dimension:helioos"
+				id: "211D6F9D80E4A6E5"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Helioos"
+			x: 17.0d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: ["78B050BBD1B6799A"]
+			description: ["Um verme colossal."]
+			icon: "astral_dimension:worm_eye"
+			id: "571944D4D29C77C4"
+			rewards: [{
+				id: "51B86CBC90E818D0"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "gear"
+			tasks: [{
+				entity: "astral_dimension:void_worm"
+				icon: "astral_dimension:worm_eye"
+				id: "502A87C015A2226B"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Verme do Vazio"
+			x: 18.5d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: ["571944D4D29C77C4"]
+			description: ["Um chefe celestial."]
+			icon: "astral_dimension:angel_debris"
+			id: "57775235CD3E7C3B"
+			rewards: [{
+				id: "3D960F79654B8B95"
+				type: "xp"
+				xp: 225
+			}]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				entity: "astral_dimension:angel_boss"
+				icon: "astral_dimension:angel_debris"
+				id: "2A6F2B837EF476BF"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&dO Anjo"
+			x: 20.0d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: ["57775235CD3E7C3B"]
+			description: ["O chefe mais poderoso da dimensão."]
+			icon: "astral_dimension:void_trophy"
+			id: "1F87FD2C6DCEB433"
+			rewards: [{
+				id: "3B9EB59A033C908C"
+				type: "xp_levels"
+				xp_levels: 40
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "astral_dimension:void_titan"
+				icon: "astral_dimension:void_trophy"
+				id: "3FDFA6DDB0237824"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&5Titã do Vazio"
+			x: 21.5d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: ["5A35D87A7D13461C"]
+			description: ["Um altar de poder."]
+			id: "19F7FB7437D73A2F"
+			rewards: [{
+				id: "11B84AF8D647055D"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "50CE25E6DBFB46FA"
+				item: "astral_dimension:astral_altar"
+				type: "item"
+			}]
+			title: "Altar Astral"
+			x: 10.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["19F7FB7437D73A2F"]
+			description: ["Uma relíquia da dimensão."]
+			id: "77AEB741576D5E97"
+			rewards: [{
+				id: "7DA514F310C42406"
+				type: "xp"
+				xp: 125
+			}]
+			tasks: [{
+				id: "7E0BD0C7FD1022B8"
+				item: {
+					Count: 1
+					id: "astral_dimension:astral_amulet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Amuleto Astral"
+			x: 11.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["77AEB741576D5E97"]
+			description: ["Uma lâmina astral."]
+			id: "2CCE29D3D41AE647"
+			rewards: [{
+				id: "64DD692293C847E7"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "412C5F2A4F153551"
+				item: {
+					Count: 1
+					id: "astral_dimension:astral_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Espada Astral"
+			x: 13.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["2CCE29D3D41AE647"]
+			description: ["Levitação e gelo."]
+			id: "30C00AEF6B583A8A"
+			rewards: [{
+				id: "28F9BA18A33ECD5A"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [
+				{
+					id: "7B6BF79B422E2A4B"
+					item: {
+						Count: 1
+						id: "astral_dimension:staff_of_levitation"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "68DA8F95DBCF0318"
+					item: {
+						Count: 1
+						id: "astral_dimension:ice_wand"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Cajados"
+			x: 14.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["30C00AEF6B583A8A"]
+			description: ["O altar mais poderoso."]
+			id: "133645A62C3015DE"
+			rewards: [{
+				id: "43931EE9E182B74A"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4472AFDED59ECFD4"
+				item: "astral_dimension:supreme_altar"
+				type: "item"
+			}]
+			title: "Altar Supremo"
+			x: 16.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["133645A62C3015DE"]
+			description: ["Prova de que você dominou a dimensão."]
+			id: "567B8E02ABFFA25E"
+			rewards: [{
+				id: "40DF1C51F8999EB7"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				id: "44B5553E7606F627"
+				item: "astral_dimension:astral_trophy"
+				type: "item"
+			}]
+			title: "Troféu Astral"
+			x: 17.5d
+			y: 6.75d
+		}
+		{
+			dependencies: [
+				"247F2DDEA749991E"
+				"28347F628D5EE8D9"
+				"41D1A23BE3A4C825"
+				"035B0420B56CFCC5"
+				"1F87FD2C6DCEB433"
+				"567B8E02ABFFA25E"
+			]
+			description: [
+				"&5OBJETIVO FINAL ASTRAL DIMENSION&r"
+				"Troféu astral, troféu do vazio, 16 de lúcido, 32 de astranita, 8 gemas do vazio, amuleto astral e peitoral lúcido."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "6FAC698869BF9B7D"
+			rewards: [{
+				id: "47F3BF01400204C0"
+				type: "xp_levels"
+				xp_levels: 80
+			}]
+			shape: "octagon"
+			size: 2.5d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					id: "540373DE747086AE"
+					item: "astral_dimension:astral_trophy"
+					type: "item"
+				}
+				{
+					id: "008FCF19EA8FB8E6"
+					item: "astral_dimension:void_trophy"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "3B3EF3FE72F66636"
+					item: "astral_dimension:lucid_ingot"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "5DC396C094A325A5"
+					item: "astral_dimension:astranite_ingot"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1D7A3BD828208829"
+					item: "astral_dimension:void_gem"
+					type: "item"
+				}
+				{
+					id: "07EC6164D4169715"
+					item: {
+						Count: 1
+						id: "astral_dimension:astral_amulet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "24A46A9470EA4838"
+					item: {
+						Count: 1
+						id: "astral_dimension:lucid_armor_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&5&lSenhor Astral"
+			x: 24.5d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Uma dimensão inteira de biomas, masmorras e chefes."]
+	title: "&5Astral Dimension"
+}

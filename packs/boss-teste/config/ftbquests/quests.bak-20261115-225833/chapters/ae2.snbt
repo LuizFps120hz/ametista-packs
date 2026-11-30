@@ -1,0 +1,520 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ae2"
+	group: ""
+	icon: "ae2:controller"
+	id: "32F4545024F13413"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Ache um &bmeteorito&r: ele tem as prensas e quartzo certus."]
+			icon: "ae2:sky_stone_block"
+			id: "09DCCD19C9AD8CF7"
+			rewards: [{
+				id: "6B490E0345F0C705"
+				item: "ae2:meteorite_compass"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 16L
+					id: "478DC4220259FA83"
+					item: "ae2:sky_stone_block"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "44EFE3564DA8CD6A"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+			]
+			title: "Caçador de Meteoros"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["09DCCD19C9AD8CF7"]
+			id: "69FDD2F225320D73"
+			rewards: [{
+				id: "3368DF4EB8E31033"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [
+				{
+					id: "042263639E535AA9"
+					item: "ae2:logic_processor_press"
+					type: "item"
+				}
+				{
+					id: "3FBC14B4287130D0"
+					item: "ae2:calculation_processor_press"
+					type: "item"
+				}
+				{
+					id: "13F895A3F37F30B0"
+					item: "ae2:engineering_processor_press"
+					type: "item"
+				}
+				{
+					id: "32C464A280FB3EA6"
+					item: "ae2:silicon_press"
+					type: "item"
+				}
+			]
+			title: "As Prensas"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["09DCCD19C9AD8CF7"]
+			id: "2B0CE1F24865E907"
+			rewards: [{
+				count: 16
+				id: "223A9D667FB69FBC"
+				item: "ae2:fluix_crystal"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "20D3342584E0DB47"
+					item: "ae2:charger"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "031FDAB71097513D"
+					item: "ae2:fluix_crystal"
+					type: "item"
+				}
+			]
+			title: "Fluix"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2B0CE1F24865E907"]
+			id: "579A6545D0E19802"
+			rewards: [{
+				count: 16
+				id: "7A530F5E178A5293"
+				item: "ae2:silicon"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6D0E64AF2322AF65"
+					item: "ae2:inscriber"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "019C2B2B73C9EF43"
+					item: "ae2:logic_processor"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6279C7B1B50C784C"
+					item: "ae2:calculation_processor"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5629BB2083761D8B"
+					item: "ae2:engineering_processor"
+					type: "item"
+				}
+			]
+			title: "Processadores"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "7F4F8CA74026C4B9"
+			rewards: [{
+				id: "38145D31917D44AF"
+				item: "ae2:item_storage_cell_4k"
+				type: "item"
+			}]
+			size: 1.25d
+			tasks: [
+				{
+					id: "38E1365D11DED213"
+					item: "ae2:controller"
+					type: "item"
+				}
+				{
+					id: "084261000938A3BA"
+					item: "ae2:drive"
+					type: "item"
+				}
+				{
+					id: "33413258E30C3AD9"
+					item: "ae2:crafting_terminal"
+					type: "item"
+				}
+				{
+					id: "7911BF03CCC52F48"
+					item: "ae2:item_storage_cell_4k"
+					type: "item"
+				}
+			]
+			title: "Primeira Rede ME"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "1186838210BF581E"
+			rewards: [{
+				count: 32
+				id: "1F14029CC4362141"
+				item: "ae2:blank_pattern"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "26BFDC6E1F48ECA2"
+					item: "ae2:crafting_unit"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "369F0F73788BFBA3"
+					item: "ae2:molecular_assembler"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7F4130C499976172"
+					item: "ae2:pattern_provider"
+					type: "item"
+				}
+				{
+					id: "491F2023604E54F1"
+					item: "ae2:pattern_encoding_terminal"
+					type: "item"
+				}
+			]
+			title: "Autocrafting"
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			id: "573B94C480D57557"
+			rewards: [{
+				count: 8
+				id: "1873951454CC4401"
+				item: "ae2:wireless_booster"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "4B23E9A2CB97A254"
+					item: "ae2:wireless_access_point"
+					type: "item"
+				}
+				{
+					id: "445D26179B071827"
+					item: "ae2:wireless_crafting_terminal"
+					type: "item"
+				}
+			]
+			title: "Sem Fio"
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			description: ["Versões maiores e mais rápidas das peças do AE2."]
+			id: "5A616BF790AD451F"
+			rewards: [{
+				id: "003C8C787848BF05"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					count: 2L
+					id: "368480BEC3F5AE14"
+					item: "expatternprovider:ex_pattern_provider"
+					type: "item"
+				}
+				{
+					id: "3B8039DA3996E9C8"
+					item: "expatternprovider:ex_molecular_assembler"
+					type: "item"
+				}
+				{
+					id: "2BAF1C558E0B2C02"
+					item: "expatternprovider:ex_drive"
+					type: "item"
+				}
+			]
+			title: "Extended AE"
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			description: ["Um multibloco que substitui dezenas de Molecular Assemblers."]
+			id: "78B6382316893DE3"
+			rewards: [{
+				id: "06C34F3862C4386D"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "4E73DC1211BACFC2"
+					item: "expatternprovider:assembler_matrix_frame"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "625254A34B9127E2"
+					item: "expatternprovider:assembler_matrix_crafter"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "398DC9F98D371540"
+					item: "expatternprovider:assembler_matrix_pattern"
+					type: "item"
+				}
+			]
+			title: "Matriz Montadora"
+			x: 10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["573B94C480D57557"]
+			id: "0AFF9DCC9C13B1C6"
+			rewards: [{
+				id: "74A83B0587097926"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "43EF0C7F6793D57B"
+					item: "ae2:item_storage_cell_256k"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "37C84EFC5B93DCA6"
+					item: "ae2:256k_crafting_storage"
+					type: "item"
+				}
+			]
+			title: "256k"
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0AFF9DCC9C13B1C6"]
+			description: ["O &5Advanced AE&r: a Reaction Chamber cria a liga quântica."]
+			id: "0F7CF4639F4C3D2F"
+			rewards: [{
+				id: "1EF25302806CD0DD"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "23A0BC7E30312ECD"
+					item: "advanced_ae:quantum_alloy"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "548C56F5B2332AEC"
+					item: "advanced_ae:quantum_processor"
+					type: "item"
+				}
+				{
+					id: "2FCBF1EC57003077"
+					item: "advanced_ae:reaction_chamber"
+					type: "item"
+				}
+			]
+			title: "&5Liga Quântica"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0F7CF4639F4C3D2F"]
+			description: ["Uma CPU de crafting multibloco absurdamente rápida."]
+			id: "373FA31E42908580"
+			rewards: [{
+				id: "382E178C63F6CD72"
+				type: "xp_levels"
+				xp_levels: 30
+			}]
+			size: 1.25d
+			tasks: [
+				{
+					id: "79070B623ACD39C4"
+					item: "advanced_ae:quantum_core"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "0E7F65C758F3FCA1"
+					item: "advanced_ae:quantum_unit"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "07329EBD9E6DE37F"
+					item: "advanced_ae:quantum_accelerator"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "692A549CB5905E08"
+					item: "advanced_ae:quantum_multi_threader"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "36B6C013809CC15A"
+					item: "advanced_ae:quantum_structure"
+					type: "item"
+				}
+			]
+			title: "&5Computador Quântico"
+			x: 14.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0F7CF4639F4C3D2F"]
+			description: ["Encaixe cartas de voo, ímã, velocidade..."]
+			id: "336A2A18405285B3"
+			rewards: [{
+				id: "5032BC6F0C653BCA"
+				type: "xp_levels"
+				xp_levels: 30
+			}]
+			tasks: [
+				{
+					id: "3F1DD82B1F0F82C6"
+					item: {
+						Count: 1
+						id: "advanced_ae:quantum_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "01161E1DD7C4B34F"
+					item: {
+						Count: 1
+						id: "advanced_ae:quantum_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2837DAE23710415C"
+					item: {
+						Count: 1
+						id: "advanced_ae:quantum_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "69D4E88D496053BA"
+					item: {
+						Count: 1
+						id: "advanced_ae:quantum_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&5Armadura Quântica"
+			x: 14.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"336A2A18405285B3"
+				"78B6382316893DE3"
+			]
+			description: [
+				"&bOBJETIVO FINAL AE2&r"
+				"Núcleo quântico, 4 células quânticas 256M, peitoral quântico, 8 crafters de matriz e 8 singularidades."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "4B77A0A115BB12AB"
+			rewards: [{
+				id: "699676B9568FAACB"
+				type: "xp_levels"
+				xp_levels: 100
+			}]
+			shape: "octagon"
+			size: 2.0d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					id: "192E1125E6D96D1F"
+					item: "advanced_ae:quantum_core"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "389AA90D8CC72C0B"
+					item: "advanced_ae:quantum_storage_256"
+					type: "item"
+				}
+				{
+					id: "25FD6CE2A6C2F15F"
+					item: {
+						Count: 1
+						id: "advanced_ae:quantum_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "32D1D6AB327DA997"
+					item: "expatternprovider:assembler_matrix_crafter"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4727C070A584AD86"
+					item: "ae2:singularity"
+					type: "item"
+				}
+			]
+			title: "&b&lMestre da Rede"
+			x: 17.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Rede ME, autocrafting e computação quântica."]
+	title: "&bApplied Energistics 2"
+}

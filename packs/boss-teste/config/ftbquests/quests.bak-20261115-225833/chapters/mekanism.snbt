@@ -1,0 +1,543 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mekanism"
+	group: ""
+	icon: "mekanism:ultimate_control_circuit"
+	id: "711F808FAE28312D"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["O metal base do Mekanism. Faça o &9Metallurgic Infuser&r em seguida."]
+			icon: "mekanism:ingot_osmium"
+			id: "237D99FD2F1004F2"
+			rewards: [{
+				count: 8
+				id: "41972AC90184C03B"
+				item: "mekanism:ingot_osmium"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				count: 16L
+				id: "713836D69D235B7C"
+				item: "mekanism:ingot_osmium"
+				type: "item"
+			}]
+			title: "Ósmio"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3C586BA36F3DAA3E"
+			rewards: [{
+				count: 8
+				id: "62F53F295120798E"
+				item: "mekanism:alloy_infused"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "2709201D4E86517A"
+					item: "mekanism:metallurgic_infuser"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7D747777C2C80812"
+					item: "mekanism:basic_control_circuit"
+					type: "item"
+				}
+			]
+			title: "Infusor Metalúrgico"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C586BA36F3DAA3E"]
+			id: "4F5DCBFF90D4D0B2"
+			rewards: [{
+				count: 16
+				id: "66D0D97BD3E30D83"
+				item: "mekanism:basic_universal_cable"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "04C176072333AE40"
+					item: "mekanism:enrichment_chamber"
+					type: "item"
+				}
+				{
+					id: "411ED18A4783725C"
+					item: "mekanism:crusher"
+					type: "item"
+				}
+			]
+			title: "Dobrar Minérios"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3C586BA36F3DAA3E"]
+			id: "31A2E72589CD5C3C"
+			rewards: [{
+				id: "31FF8A08746FD96D"
+				item: "mekanism:basic_energy_cube"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 2L
+					id: "5688E2D1EE24C0AB"
+					item: "mekanismgenerators:heat_generator"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5F2D3AF83A94542D"
+					item: "mekanismgenerators:solar_generator"
+					type: "item"
+				}
+			]
+			title: "Gerar Energia"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4F5DCBFF90D4D0B2"]
+			id: "7AC74D7AED29165B"
+			rewards: [{
+				count: 2
+				id: "1466B00782D8A954"
+				item: "mekanism:advanced_control_circuit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3F780065794DC429"
+				item: "mekanism:purification_chamber"
+				type: "item"
+			}]
+			title: "Triplicar"
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			description: ["A linha completa de 5x: dissolução, lavagem, cristalização, injeção, purificação, enriquecimento."]
+			id: "7ECF31965A8DA279"
+			rewards: [{
+				count: 2
+				id: "1D1C2EAC015BA972"
+				item: "mekanism:elite_control_circuit"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "49ABF4E59617D2FC"
+					item: "mekanism:chemical_dissolution_chamber"
+					type: "item"
+				}
+				{
+					id: "6BDCD7D4E500ABC7"
+					item: "mekanism:chemical_washer"
+					type: "item"
+				}
+				{
+					id: "1EE6460482094846"
+					item: "mekanism:chemical_crystallizer"
+					type: "item"
+				}
+				{
+					id: "08B834BD59D1E7CF"
+					item: "mekanism:chemical_injection_chamber"
+					type: "item"
+				}
+			]
+			title: "Quintuplicar"
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			id: "349360FAEB34C195"
+			rewards: [{
+				id: "65408EF16B1FF2F3"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					id: "303FFBB67299B326"
+					item: "mekanism:elite_enriching_factory"
+					type: "item"
+				}
+				{
+					id: "7A7D7968BC471325"
+					item: "mekanism:elite_smelting_factory"
+					type: "item"
+				}
+			]
+			title: "Fábricas"
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3C586BA36F3DAA3E"]
+			id: "69CC297794239370"
+			rewards: [{
+				count: 4
+				id: "2A42F3C3D168AD22"
+				item: "mekanism:alloy_atomic"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "18A24A56F70A75A3"
+					item: "mekanism:alloy_reinforced"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "3A47C66264CFE181"
+					item: "mekanism:alloy_atomic"
+					type: "item"
+				}
+			]
+			title: "Ligas Superiores"
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7ECF31965A8DA279"]
+			id: "635B7235B8D13600"
+			rewards: [{
+				id: "468865507A7902D9"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "3A372668F9A661EF"
+				item: "mekanism:digital_miner"
+				type: "item"
+			}]
+			title: "Minerador Digital"
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["349360FAEB34C195"]
+			description: ["O sistema de armazenamento do Mekanism."]
+			id: "5656F83B77BF8190"
+			rewards: [{
+				id: "4EA3CDE85E8F1E64"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [
+				{
+					id: "0815C3A45B138891"
+					item: "mekanism:qio_drive_array"
+					type: "item"
+				}
+				{
+					id: "19EC2FA91123BE51"
+					item: "mekanism:qio_dashboard"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0600C71C545BDC94"
+					item: "mekanism:qio_drive_hyper_dense"
+					type: "item"
+				}
+			]
+			title: "QIO"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["349360FAEB34C195"]
+			id: "55894F90483190B0"
+			rewards: [{
+				id: "6C2E0A903A90FE45"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "0F5018ABF271614F"
+					item: "mekanism:induction_casing"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4191F0127F332B69"
+					item: "mekanism:induction_port"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "113A127BD2129240"
+					item: "mekanism:ultimate_induction_cell"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "39DCFE23AF239ABD"
+					item: "mekanism:ultimate_induction_provider"
+					type: "item"
+				}
+			]
+			title: "Matriz de Indução"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			description: ["&cCuidado:&r controle a temperatura ou adeus base. Combine com uma Turbina Industrial."]
+			id: "58C40FD8D174A296"
+			rewards: [{
+				id: "2E4C6E90472BC486"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [
+				{
+					count: 64L
+					id: "20A13944164CA386"
+					item: "mekanismgenerators:fission_reactor_casing"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "572CEC4D51DD4C4E"
+					item: "mekanismgenerators:fission_fuel_assembly"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "77EB3987DC52FDC5"
+					item: "mekanismgenerators:turbine_rotor"
+					type: "item"
+				}
+			]
+			title: "Reator de Fissão"
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"58C40FD8D174A296"
+				"635B7235B8D13600"
+			]
+			dependency_requirement: "one_completed"
+			id: "606F157FFB6C4147"
+			rewards: [{
+				id: "0A69A0255F8BE3AB"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "4DE2767BA068066F"
+					item: "mekanism:pellet_polonium"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "567F284F2939D890"
+					item: "mekanism:pellet_plutonium"
+					type: "item"
+				}
+			]
+			title: "Polônio e Plutônio"
+			x: 12.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["58C40FD8D174A296"]
+			description: ["Deutério + Trítio. Precisa de um laser enorme para dar a partida."]
+			id: "6D3702EBB551A260"
+			rewards: [{
+				id: "3E04A71C3A5DD4A0"
+				type: "xp_levels"
+				xp_levels: 30
+			}]
+			size: 1.25d
+			tasks: [
+				{
+					id: "4CF0C0401ADD90A6"
+					item: "mekanismgenerators:fusion_reactor_controller"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "4B61F11CF48E8576"
+					item: "mekanismgenerators:fusion_reactor_frame"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "19A79DE108D05E8B"
+					item: "mekanismgenerators:laser_focus_matrix"
+					type: "item"
+				}
+			]
+			title: "&dReator de Fusão"
+			x: 14.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["606F157FFB6C4147"]
+			description: ["O &dSPS&r transforma polônio em antimatéria. É o material mais caro do mod."]
+			id: "7962AB82AD302E11"
+			rewards: [{
+				id: "01BF47627B465D79"
+				type: "xp_levels"
+				xp_levels: 30
+			}]
+			size: 1.25d
+			tasks: [
+				{
+					count: 32L
+					id: "730492AA6D719047"
+					item: "mekanism:sps_casing"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "581661C52E248A43"
+					item: "mekanism:sps_port"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "327304EEFDE249E8"
+					item: "mekanism:pellet_antimatter"
+					type: "item"
+				}
+			]
+			title: "&dAntimatéria"
+			x: 14.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"7962AB82AD302E11"
+				"6D3702EBB551A260"
+			]
+			id: "48E10D28361CB356"
+			rewards: [
+				{
+					id: "2F68A1CAD964ED2B"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+				{
+					count: 8
+					id: "1A90713C72ACFC44"
+					item: "mekanism:module_base"
+					type: "item"
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "1B074EA8FDD84F1C"
+					item: "mekanism:mekasuit_helmet"
+					type: "item"
+				}
+				{
+					id: "1CFA443FACD5A1B1"
+					item: "mekanism:mekasuit_bodyarmor"
+					type: "item"
+				}
+				{
+					id: "3101BC14280623AE"
+					item: "mekanism:mekasuit_pants"
+					type: "item"
+				}
+				{
+					id: "7655B95D4FAA51F5"
+					item: "mekanism:mekasuit_boots"
+					type: "item"
+				}
+				{
+					id: "41850DAE4B68F083"
+					item: "mekanism:meka_tool"
+					type: "item"
+				}
+			]
+			title: "&bMekaSuit"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"&9OBJETIVO FINAL MEKANISM&r"
+				"16 pellets de antimatéria, MekaSuit, Meka-Tool, reator de fusão, 8 células de indução e um drive QIO Supermassive."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "6DAC193B8126E503"
+			rewards: [
+				{
+					id: "535A54A55B5C3644"
+					type: "xp_levels"
+					xp_levels: 100
+				}
+				{
+					count: 4
+					id: "715510AF66A5162D"
+					item: "mekanism:pellet_antimatter"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					count: 16L
+					id: "0F7ADDDB37C232DF"
+					item: "mekanism:pellet_antimatter"
+					type: "item"
+				}
+				{
+					id: "14572DBDCE567F18"
+					item: "mekanism:mekasuit_bodyarmor"
+					type: "item"
+				}
+				{
+					id: "354E5D8BCF3FC9D6"
+					item: "mekanism:meka_tool"
+					type: "item"
+				}
+				{
+					id: "7A2973B3666F3887"
+					item: "mekanismgenerators:fusion_reactor_controller"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "18E717ED1CC5CAA5"
+					item: "mekanism:ultimate_induction_cell"
+					type: "item"
+				}
+				{
+					id: "4776F009D7C5CD4E"
+					item: "mekanism:qio_drive_supermassive"
+					type: "item"
+				}
+			]
+			title: "&9&lCientista Louco"
+			x: 19.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Processamento de minério, reatores e a MekaSuit."]
+	title: "&9Mekanism"
+}

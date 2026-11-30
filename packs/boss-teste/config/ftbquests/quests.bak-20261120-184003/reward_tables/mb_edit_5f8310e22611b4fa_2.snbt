@@ -1,0 +1,12 @@
+{
+	id: "184736E8DF18946B"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{ count: 8, item: "minecraft:beacon" }
+		{ count: 32, item: "minecraft:enchanted_golden_apple" }
+		{ count: 8, item: "minecraft:totem_of_undying" }
+		{ count: 16, item: "minecraft:netherite_block" }
+	]
+	title: "Choose one"
+}

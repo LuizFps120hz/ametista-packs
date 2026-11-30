@@ -1,0 +1,813 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "astral"
+	group: ""
+	id: "324739AE344CE7C5"
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3B2BBABAD1D73F99"
+			rewards: [{
+				id: "67FDD09C06873A5D"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "579CD486BB487EFF"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1E984446C88AD2D8"
+			rewards: [{
+				id: "704007C323B90D51"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "7C94926A81C0112A"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1F1BE072B2CFD256"
+			rewards: [{
+				id: "2D263C9515825E4E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "420973F94BF2F961"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4337D7A581C049A7"
+			rewards: [{
+				id: "438FEF973E65D194"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "6791A851A8A80116"
+					type: "item"
+				}
+				{
+					id: "73E92EAF98C8EB01"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "105BD6FABC250E04"
+			rewards: [{
+				id: "65AF739F4B576F0F"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "36B5B8A06415DD04"
+					type: "item"
+				}
+				{
+					id: "0F737D5C64D507E2"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "05A60C82294DE458"
+			rewards: [{
+				id: "5CC6035B27AB08A0"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "5DF1614A646658C2"
+					type: "item"
+				}
+				{
+					id: "0023A61F9AEDD765"
+					type: "item"
+				}
+				{
+					id: "3CB523E2C0B9AB40"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "742E79B1BD5790FA"
+			rewards: [{
+				id: "7AE020BCF6394B8E"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "33DEB482F956850F"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "723581D77109F211"
+			rewards: [{
+				id: "24D4009E1E89C43E"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "245EF33FBBD3429C"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "54BFD529186753E1"
+			rewards: [{
+				id: "2248BB5E2CC50518"
+				item: "minecraft:apple"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "5DB1B165AE80B3F1"
+					type: "item"
+				}
+				{
+					id: "1C2D68A1160471D6"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "609C1EECDE918847"
+			rewards: [{
+				id: "656AE3AD9F4AE38C"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "62E941571AF9FF51"
+					type: "item"
+				}
+				{
+					id: "6630E2EA05760B01"
+					type: "item"
+				}
+				{
+					id: "3BBBC71ABBDB39BC"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4123116F122078C7"
+			rewards: [{
+				id: "6F5C4B621D432D6D"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "16DC382BF2A15D16"
+					type: "item"
+				}
+				{
+					id: "144526C9FCE2D6C7"
+					type: "item"
+				}
+				{
+					id: "3ADD1A79F3C1A33A"
+					type: "item"
+				}
+				{
+					id: "2324D52109AB8BFF"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6772AEF934934289"
+			rewards: [{
+				id: "0107619FC0373487"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "1CBCCC79D802BBB2"
+					type: "item"
+				}
+				{
+					id: "78CFCBEECBA2D7AD"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4BBE19D4085B33AC"
+			rewards: [{
+				id: "1F3D6E4ACE7F2592"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "1D5FE8B904B50A56"
+					type: "item"
+				}
+				{
+					id: "3BE873C8EC64147A"
+					type: "item"
+				}
+				{
+					id: "56640D9C8E3E8D7C"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "169F4EA05F05EE1A"
+			rewards: [{
+				id: "5016B039E30EE887"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [
+				{
+					id: "788E16686B522AF9"
+					type: "item"
+				}
+				{
+					id: "5A9C0F52DAEB53B7"
+					type: "item"
+				}
+				{
+					id: "566802B4715EED22"
+					type: "item"
+				}
+				{
+					id: "1885A986D2EA13A2"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "28347F628D5EE8D9"
+			rewards: [{
+				id: "544B1B531DDC682C"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "761C370FBFD2D03C"
+					type: "item"
+				}
+				{
+					id: "71C9D3AC18204882"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4A1ECE3565B945EA"
+			rewards: [{
+				id: "1C1CB5771578AC0E"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "69E0EDA12ED4D385"
+					type: "item"
+				}
+				{
+					id: "095186D530BEBFA4"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "428E1F786CBC00A5"
+			rewards: [{
+				id: "0302C332BD9CF1F0"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "2741434E6F467879"
+					type: "item"
+				}
+				{
+					id: "0EB5CBDE268F20D4"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "045E808AB416D50C"
+			rewards: [{
+				id: "6A68D28E17EAFBC6"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "18095656E8D3E227"
+					type: "item"
+				}
+				{
+					id: "2FF062D8639D094F"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "79F2F311BBA896DC"
+			rewards: [{
+				id: "32F9B4A8ABA0BAC5"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "434D07B63C597DB7"
+					type: "item"
+				}
+				{
+					id: "4BD376A7206CA32F"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "76F50AFB7C964EF2"
+			rewards: [{
+				id: "71ADC04570B048AD"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "51CE6BA56C7295E3"
+					type: "item"
+				}
+				{
+					id: "51E77C9A15BF18E6"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "59CA74A0DD396DFA"
+			rewards: [{
+				id: "6D950FB68966CC12"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "44791EDE51F9F18E"
+					type: "item"
+				}
+				{
+					id: "3D6BC6043CDB9D07"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "21C6D8B88CB651E2"
+			rewards: [{
+				id: "7B68ADD5890D3470"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "36A1EA8E408FE612"
+					type: "item"
+				}
+				{
+					id: "4188E9EF87967C64"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "0A5BEE5004DF764D"
+			rewards: [{
+				id: "315AE3439AE048C1"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "3B3AE44FAFD345EC"
+					type: "item"
+				}
+				{
+					id: "520474774DFD91A8"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5D176BFA2B97DFC9"
+			rewards: [{
+				id: "1965159B0C43F1AB"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "5EB124FAEB7C2169"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2BDD4DE7DCE52F4D"
+			rewards: [{
+				id: "104866F0F8785F18"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "41D01566951B3B1B"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2670574EAC439C0E"
+			rewards: [{
+				id: "15395CEC08396908"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "4AE871C19E14AD45"
+					type: "item"
+				}
+				{
+					id: "01B1093A09A48FAD"
+					type: "item"
+				}
+				{
+					id: "6A31FF2C5EBFFA05"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "62418EAE82A42E19"
+			rewards: [{
+				id: "180090B77480F800"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "7C872267F2D0F96D"
+					type: "item"
+				}
+				{
+					id: "794A0D44B379004E"
+					type: "item"
+				}
+				{
+					id: "4C0DD382B89BC185"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "0E5DBCE2F0FA9C1C"
+			rewards: [{
+				id: "6C6B4281DE098AB9"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [
+				{
+					id: "6852997FE0AF663E"
+					type: "item"
+				}
+				{
+					id: "689238CAAA6DC9BA"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "57924B6EF4D7FD19"
+			rewards: [{
+				id: "5A8DBA9372ED5BCC"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "4582A50952ACFD1E"
+				type: "kill"
+				value: 100L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "15F535939DF33BF6"
+			rewards: [{
+				id: "537012C3D0F8FDE8"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "333A162070F39D7A"
+				type: "kill"
+				value: 100L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "37A4929838E40E88"
+			rewards: [{
+				id: "2F68DD53AE949E73"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "31B95B41F2DE9745"
+				type: "kill"
+				value: 100L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "019DCBE753FA0CBF"
+			rewards: [{
+				id: "4BF36239077508CC"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "18548B0C24B745B5"
+				type: "kill"
+				value: 100L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "571944D4D29C77C4"
+			rewards: [{
+				id: "51B86CBC90E818D0"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "502A87C015A2226B"
+				type: "kill"
+				value: 100L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4BDAB800DE8E707E"
+			rewards: [{
+				id: "65C3C7F3A37D72D4"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "3F7091B716EB1EF9"
+				type: "kill"
+				value: 100L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["O chefe mais poderoso da dimensão."]
+			icon: "astral_dimension:void_trophy"
+			id: "6336E75B94BEB82C"
+			rewards: [{
+				id: "034F21229B562CBF"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "3FDFA6DDB0237824"
+				type: "kill"
+				value: 100L
+			}]
+			title: "&5Titã do Vazio"
+			x: 21.5d
+			y: 4.050000000000001d
+		}
+		{
+			id: "19F7FB7437D73A2F"
+			rewards: [{
+				id: "5330DE262A058C8C"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "50CE25E6DBFB46FA"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "77AEB741576D5E97"
+			rewards: [{
+				id: "7DA514F310C42406"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "7E0BD0C7FD1022B8"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "03C78BB2EBF19E04"
+			rewards: [{
+				id: "64DD692293C847E7"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "43851085BF6207E2"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "70AC9DC2A4F43975"
+			rewards: [{
+				id: "0DEE80E353782FEB"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "17E61EC4B27AE6AE"
+					type: "item"
+				}
+				{
+					id: "27691EAEA0A87B75"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "320551703647F973"
+			rewards: [{
+				id: "43931EE9E182B74A"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "3F6E656E4CC186E7"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "567B8E02ABFFA25E"
+			rewards: [{
+				id: "40DF1C51F8999EB7"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "752666C6CE21C855"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "41B228F238CBB0CE"
+			rewards: [{
+				id: "47F3BF01400204C0"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [
+				{
+					id: "5E8B2182FE0E3C1F"
+					type: "item"
+				}
+				{
+					id: "008FCF19EA8FB8E6"
+					type: "item"
+				}
+				{
+					id: "3B3EF3FE72F66636"
+					type: "item"
+				}
+				{
+					id: "5DC396C094A325A5"
+					type: "item"
+				}
+				{
+					id: "703509F508C3EF5F"
+					type: "item"
+				}
+				{
+					id: "07EC6164D4169715"
+					type: "item"
+				}
+				{
+					id: "3FBB263FEAB3A21A"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

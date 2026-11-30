@@ -1,0 +1,1621 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "alexscaves"
+	group: "EF1E073C46BCCFFD"
+	icon: {
+		Count: 1b
+		id: "alexscaves:tremorzilla_egg"
+	}
+	id: "42A66BC2C90B2549"
+	images: [
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 19.5d
+			hover: [ ]
+			image: "abuhquests:textures/quests/alexscaves.png"
+			order: -100
+			rotation: 0.0d
+			width: 24.0d
+			x: 6.5d
+			y: -1.0d
+		}
+	]
+	order_index: 14
+	quest_links: [
+		{
+			id: "D77138B769A1054C"
+			linked_quest: "C6F56064D6D7C762"
+			shape: "rsquare"
+			size: 1.0d
+			x: -3.0d
+			y: 0.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: [
+				"C6F56064D6D7C762"
+			]
+			description: [
+				"Troque com o &aCartógrafo Subterrâneo&r para conseguir mapas das cavernas especiais."
+				"Há 6 biomas: &cMagnético&r, &6Primordial&r, &aTóxico&r, &9Abissal&r, &8Esquecido&r e &dCandy Cavity&r."
+			]
+			id: "745EE7975820F141"
+			rewards: [
+				{
+					id: "6E1F8928EBEAB2E0"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "A1B6DC3D78FF66E3"
+					item: {
+						Count: 1b
+						id: "alexscaves:cave_map"
+					}
+					type: "item"
+				}
+			]
+			title: "Mapa das Cavernas"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"745EE7975820F141"
+			]
+			description: [
+				"Minérios magnéticos."
+			]
+			id: "AEFEEDE23D3F98CD"
+			rewards: [
+				{
+					id: "6CB90991870E1E98"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "9A3F54095CE34B29"
+					item: {
+						Count: 1b
+						id: "alexscaves:galena"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "BD29F1A87F1DB72B"
+					item: {
+						Count: 1b
+						id: "alexscaves:raw_scarlet_neodymium"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "C4E2B69BCD606590"
+					item: {
+						Count: 1b
+						id: "alexscaves:raw_azure_neodymium"
+					}
+					type: "item"
+				}
+			]
+			title: "Galena"
+			x: 2.5d
+			y: -6.75d
+		}
+		{
+			dependencies: [
+				"AEFEEDE23D3F98CD"
+			]
+			description: [
+				"Lingotes vermelho e azul."
+			]
+			id: "6DFD7829A6583DEF"
+			rewards: [
+				{
+					id: "BB6A817531230DC3"
+					type: "xp"
+					xp: 125
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "E85FB646E973ADA0"
+					item: {
+						Count: 1b
+						id: "alexscaves:scarlet_neodymium_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7CA87666A8627510"
+					item: {
+						Count: 1b
+						id: "alexscaves:azure_neodymium_ingot"
+					}
+					type: "item"
+				}
+			]
+			title: "Neodímio"
+			x: 4.0d
+			y: -6.75d
+		}
+		{
+			dependencies: [
+				"6DFD7829A6583DEF"
+			]
+			description: [
+				"Atraem e repelem blocos metálicos."
+			]
+			id: "02A7F1F90C747636"
+			rewards: [
+				{
+					id: "591B8F2D1D2CAEF1"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "4B8FE69E8F56B560"
+					item: {
+						Count: 1b
+						id: "alexscaves:scarlet_magnet"
+					}
+					type: "item"
+				}
+				{
+					id: "CC353A8BE3038A1F"
+					item: {
+						Count: 1b
+						id: "alexscaves:azure_magnet"
+					}
+					type: "item"
+				}
+			]
+			title: "Ímãs"
+			x: 5.5d
+			y: -6.75d
+		}
+		{
+			dependencies: [
+				"02A7F1F90C747636"
+			]
+			description: [
+				"Arremesse metal com magnetismo."
+			]
+			id: "2DF42A71B3E2842F"
+			rewards: [
+				{
+					id: "08F88DCF8BE4FCB0"
+					type: "xp"
+					xp: 175
+				}
+			]
+			tasks: [
+				{
+					id: "F56405E694FAEF64"
+					item: {
+						Count: 1b
+						id: "alexscaves:galena_gauntlet"
+					}
+					type: "item"
+				}
+			]
+			title: "Manopla de Galena"
+			x: 7.0d
+			y: -6.75d
+		}
+		{
+			dependencies: [
+				"2DF42A71B3E2842F"
+			]
+			description: [
+				"Trens flutuantes."
+			]
+			id: "27E81393E6607FE0"
+			rewards: [
+				{
+					id: "B8F221B0D483602A"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "B9A1D078B66BFA9D"
+					item: {
+						Count: 1b
+						id: "alexscaves:magnetic_levitation_rail"
+					}
+					type: "item"
+				}
+			]
+			title: "Trilho de Levitação"
+			x: 8.5d
+			y: -6.75d
+		}
+		{
+			dependencies: [
+				"27E81393E6607FE0"
+			]
+			description: [
+				"Um escudo magnético."
+			]
+			id: "0F5CC60F942062B2"
+			rewards: [
+				{
+					id: "4B1280A8044C5586"
+					type: "xp"
+					xp: 225
+				}
+			]
+			tasks: [
+				{
+					id: "EB4A5DAF71495BFA"
+					item: {
+						Count: 1b
+						id: "alexscaves:resistor_shield"
+					}
+					type: "item"
+				}
+			]
+			title: "Escudo Resistor"
+			x: 10.0d
+			y: -6.75d
+		}
+		{
+			dependencies: [
+				"0F5CC60F942062B2"
+			]
+			description: [
+				"Robôs magnéticos."
+			]
+			id: "EDC9D1A7AEA6A5E7"
+			rewards: [
+				{
+					id: "B824AB8C3CB309EA"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					entity: "alexscaves:magnetron"
+					id: "5A6CA588B1EE6141"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "2059C205655FF8AE"
+					item: {
+						Count: 1b
+						id: "alexscaves:telecore"
+					}
+					type: "item"
+				}
+			]
+			title: "Teletor e Magnetron"
+			x: 11.5d
+			y: -6.75d
+		}
+		{
+			dependencies: [
+				"745EE7975820F141"
+			]
+			description: [
+				"Âmbar com coisas presas dentro."
+			]
+			id: "39AA2B8FDFFD95A3"
+			rewards: [
+				{
+					id: "7A19F04D304CE4F6"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "90894887B8246CAC"
+					item: {
+						Count: 1b
+						id: "alexscaves:amber"
+					}
+					type: "item"
+				}
+				{
+					id: "22D9AEDF6F51C6F8"
+					item: {
+						Count: 1b
+						id: "alexscaves:amber_curiosity"
+					}
+					type: "item"
+				}
+			]
+			title: "Âmbar"
+			x: 2.5d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: [
+				"39AA2B8FDFFD95A3"
+			]
+			description: [
+				"Sim, dinossauros."
+			]
+			id: "948B1215B94C4A9C"
+			rewards: [
+				{
+					id: "8464B3F48E277593"
+					type: "xp"
+					xp: 125
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "305DDA40A3C9E84B"
+					item: {
+						Count: 1b
+						id: "alexscaves:dinosaur_chop"
+					}
+					type: "item"
+				}
+				{
+					id: "B7F9936BB3BC633E"
+					item: {
+						Count: 1b
+						id: "alexscaves:cooked_dinosaur_chop"
+					}
+					type: "item"
+				}
+			]
+			title: "Carne de Dinossauro"
+			x: 4.0d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: [
+				"948B1215B94C4A9C"
+			]
+			description: [
+				"Choque e domestique."
+			]
+			id: "87B3A57881B900CC"
+			rewards: [
+				{
+					id: "B32BFD30D7803994"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "650F2959E4DAC232"
+					item: {
+						Count: 1b
+						id: "alexscaves:subterranodon_egg"
+					}
+					type: "item"
+				}
+				{
+					id: "B5BED922D37A8983"
+					item: {
+						Count: 1b
+						id: "alexscaves:tremorsaurus_egg"
+					}
+					type: "item"
+				}
+			]
+			title: "Ovos de Dinossauro"
+			x: 5.5d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: [
+				"87B3A57881B900CC"
+			]
+			description: [
+				"Moda da idade da pedra."
+			]
+			id: "CC875ED43292A8F2"
+			rewards: [
+				{
+					id: "16D00FC35F49D590"
+					type: "xp"
+					xp: 175
+				}
+			]
+			tasks: [
+				{
+					id: "1D1F43FA42FEFAE3"
+					item: {
+						Count: 1b
+						id: "alexscaves:primordial_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "726370904688B9FD"
+					item: {
+						Count: 1b
+						id: "alexscaves:primordial_tunic"
+					}
+					type: "item"
+				}
+				{
+					id: "4A25F8AB4A675BB8"
+					item: {
+						Count: 1b
+						id: "alexscaves:primordial_pants"
+					}
+					type: "item"
+				}
+			]
+			title: "Roupas Primitivas"
+			x: 7.0d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: [
+				"CC875ED43292A8F2"
+			]
+			description: [
+				"Armas de pedra."
+			]
+			id: "AB55377836FE7FC3"
+			rewards: [
+				{
+					id: "8901219851C19C0A"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "80C517F329E76AB1"
+					item: {
+						Count: 1b
+						id: "alexscaves:primitive_club"
+					}
+					type: "item"
+				}
+				{
+					id: "9A3294838A00D37A"
+					item: {
+						Count: 1b
+						id: "alexscaves:limestone_spear"
+					}
+					type: "item"
+				}
+			]
+			title: "Clava Primitiva"
+			x: 8.5d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: [
+				"AB55377836FE7FC3"
+			]
+			description: [
+				"Drop do Luxtructosaurus."
+			]
+			id: "9A3F5A734E957BB4"
+			rewards: [
+				{
+					id: "D155B1DBD1F15D00"
+					type: "xp"
+					xp: 225
+				}
+			]
+			tasks: [
+				{
+					id: "3113952604A7F42E"
+					item: {
+						Count: 1b
+						id: "alexscaves:tectonic_shard"
+					}
+					type: "item"
+				}
+			]
+			title: "Fragmento Tectônico"
+			x: 10.0d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: [
+				"9A3F5A734E957BB4"
+			]
+			description: [
+				"O dinossauro de lava."
+			]
+			icon: {
+				Count: 1b
+				id: "alexscaves:tectonic_shard"
+			}
+			id: "556E4FF9420B13FA"
+			rewards: [
+				{
+					id: "4CE5F46F673B0379"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "gear"
+			size: 1.3d
+			tasks: [
+				{
+					entity: "alexscaves:luxtructosaurus"
+					icon: {
+						Count: 1b
+						id: "alexscaves:tectonic_shard"
+					}
+					id: "403099E002A656B0"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Luxtructosaurus"
+			x: 11.5d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: [
+				"556E4FF9420B13FA"
+			]
+			description: [
+				"Uma arma lendária."
+			]
+			id: "5A47F275CD4644DE"
+			rewards: [
+				{
+					id: "9EDF25FA7BDA299E"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			tasks: [
+				{
+					id: "81FC051EDDC6D50E"
+					item: {
+						Count: 1b
+						id: "alexscaves:extinction_spear"
+					}
+					type: "item"
+				}
+			]
+			title: "Lança da Extinção"
+			x: 13.0d
+			y: -4.050000000000001d
+		}
+		{
+			dependencies: [
+				"745EE7975820F141"
+			]
+			description: [
+				"Radioativo! Use o traje hazmat."
+			]
+			id: "32DBE7968524E053"
+			rewards: [
+				{
+					id: "752187086186F46F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "0451879EF13EF35F"
+					item: {
+						Count: 1b
+						id: "alexscaves:uranium"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "516709C870A9B85C"
+					item: {
+						Count: 1b
+						id: "alexscaves:uranium_shard"
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "229AF5678124552C"
+					item: {
+						Count: 1b
+						id: "alexscaves:sulfur"
+					}
+					type: "item"
+				}
+			]
+			title: "Urânio"
+			x: 2.5d
+			y: -1.35d
+		}
+		{
+			dependencies: [
+				"32DBE7968524E053"
+			]
+			description: [
+				"Proteção contra radiação."
+			]
+			id: "C0576954F42EAB73"
+			rewards: [
+				{
+					id: "3AE7655F40F80E53"
+					type: "xp"
+					xp: 125
+				}
+			]
+			tasks: [
+				{
+					id: "016EB2E3C6A2D041"
+					item: {
+						Count: 1b
+						id: "alexscaves:hazmat_mask"
+					}
+					type: "item"
+				}
+				{
+					id: "CE3AEA2537D7F734"
+					item: {
+						Count: 1b
+						id: "alexscaves:hazmat_chestplate"
+					}
+					type: "item"
+				}
+				{
+					id: "B84690F0211DF381"
+					item: {
+						Count: 1b
+						id: "alexscaves:hazmat_leggings"
+					}
+					type: "item"
+				}
+				{
+					id: "9DB6451C12B602D3"
+					item: {
+						Count: 1b
+						id: "alexscaves:hazmat_boots"
+					}
+					type: "item"
+				}
+			]
+			title: "Traje Hazmat"
+			x: 4.0d
+			y: -1.35d
+		}
+		{
+			dependencies: [
+				"C0576954F42EAB73"
+			]
+			description: [
+				"Resíduo radioativo."
+			]
+			id: "5B463D3B645B4FE0"
+			rewards: [
+				{
+					id: "0DFBAC8446551DF0"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "8805BAEA9E11FB62"
+					item: {
+						Count: 1b
+						id: "alexscaves:waste_drum"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7B722CB4D6A57169"
+					item: {
+						Count: 1b
+						id: "alexscaves:toxic_paste"
+					}
+					type: "item"
+				}
+			]
+			title: "Lixo Tóxico"
+			x: 5.5d
+			y: -1.35d
+		}
+		{
+			dependencies: [
+				"5B463D3B645B4FE0"
+			]
+			description: [
+				"Uma arma de raios radioativos."
+			]
+			id: "9E1DEFD57C10D74A"
+			rewards: [
+				{
+					id: "1C0566BB4A4FED5F"
+					type: "xp"
+					xp: 175
+				}
+			]
+			tasks: [
+				{
+					id: "7396FC9DECAB9948"
+					item: {
+						Count: 1b
+						id: "alexscaves:raygun"
+					}
+					type: "item"
+				}
+			]
+			title: "Raygun"
+			x: 7.0d
+			y: -1.35d
+		}
+		{
+			dependencies: [
+				"9E1DEFD57C10D74A"
+			]
+			description: [
+				"Coração da tecnologia nuclear."
+			]
+			id: "1995D81825C7FCAE"
+			rewards: [
+				{
+					id: "293BDA2894645920"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "B2A4A362884D9C42"
+					item: {
+						Count: 1b
+						id: "alexscaves:fissile_core"
+					}
+					type: "item"
+				}
+			]
+			title: "Núcleo Físsil"
+			x: 8.5d
+			y: -1.35d
+		}
+		{
+			dependencies: [
+				"1995D81825C7FCAE"
+			]
+			description: [
+				"&cNão detone perto da base.&r Sério."
+			]
+			id: "BE7AB55CCE9DB57C"
+			rewards: [
+				{
+					id: "6F0AFA4967E389C9"
+					type: "xp"
+					xp: 225
+				}
+			]
+			tasks: [
+				{
+					id: "E742098271A36E83"
+					item: {
+						Count: 1b
+						id: "alexscaves:nuclear_bomb"
+					}
+					type: "item"
+				}
+				{
+					id: "11FEDFB6A97D410F"
+					item: {
+						Count: 1b
+						id: "alexscaves:remote_detonator"
+					}
+					type: "item"
+				}
+			]
+			title: "&cBomba Nuclear"
+			x: 10.0d
+			y: -1.35d
+		}
+		{
+			dependencies: [
+				"BE7AB55CCE9DB57C"
+			]
+			description: [
+				"Choque um ovo e domestique o kaiju atômico."
+			]
+			id: "176BA0170ACAB5CC"
+			rewards: [
+				{
+					id: "BBF69AE2698ADF17"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			size: 1.3d
+			tasks: [
+				{
+					id: "1E3D4D3CAB234265"
+					item: {
+						Count: 1b
+						id: "alexscaves:tremorzilla_egg"
+					}
+					type: "item"
+				}
+			]
+			title: "&2Tremorzilla"
+			x: 11.5d
+			y: -1.35d
+		}
+		{
+			dependencies: [
+				"AEFEEDE23D3F98CD"
+			]
+			description: [
+				"Para as profundezas."
+			]
+			id: "43BDB1BD2B85826D"
+			rewards: [
+				{
+					id: "B2CF6A5E155C700C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "CC528F50250D13DB"
+					item: {
+						Count: 1b
+						id: "alexscaves:diving_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "66B037047D305D25"
+					item: {
+						Count: 1b
+						id: "alexscaves:diving_chestplate"
+					}
+					type: "item"
+				}
+				{
+					id: "5FA76E6B0CFF16FD"
+					item: {
+						Count: 1b
+						id: "alexscaves:diving_leggings"
+					}
+					type: "item"
+				}
+				{
+					id: "A006969169ED1C9F"
+					item: {
+						Count: 1b
+						id: "alexscaves:diving_boots"
+					}
+					type: "item"
+				}
+			]
+			title: "Traje de Mergulho"
+			x: 4.5d
+			y: 1.35d
+		}
+		{
+			dependencies: [
+				"43BDB1BD2B85826D"
+			]
+			description: [
+				"Explore o abismo com estilo."
+			]
+			id: "AE1F0BE35754DEA7"
+			rewards: [
+				{
+					id: "12BC66E35C77A05D"
+					type: "xp"
+					xp: 125
+				}
+			]
+			tasks: [
+				{
+					id: "C5EBCC44526649EF"
+					item: {
+						Count: 1b
+						id: "alexscaves:submarine"
+					}
+					type: "item"
+				}
+			]
+			title: "Submarino"
+			x: 6.0d
+			y: 1.35d
+		}
+		{
+			dependencies: [
+				"AE1F0BE35754DEA7"
+			]
+			description: [
+				"Controle as águas."
+			]
+			id: "0F4275E8265BADE5"
+			rewards: [
+				{
+					id: "A025FB31817809ED"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "B97AE9E2A0CFEDE4"
+					item: {
+						Count: 1b
+						id: "alexscaves:sea_staff"
+					}
+					type: "item"
+				}
+			]
+			title: "Cajado do Mar"
+			x: 7.5d
+			y: 1.35d
+		}
+		{
+			dependencies: [
+				"0F4275E8265BADE5"
+			]
+			description: [
+				"Uma lança abissal."
+			]
+			id: "B10D812E75290019"
+			rewards: [
+				{
+					id: "F218A322574CB216"
+					type: "xp"
+					xp: 175
+				}
+			]
+			tasks: [
+				{
+					id: "8F410D206E90918D"
+					item: {
+						Count: 1b
+						id: "alexscaves:ortholance"
+					}
+					type: "item"
+				}
+			]
+			title: "Ortholance"
+			x: 9.0d
+			y: 1.35d
+		}
+		{
+			dependencies: [
+				"B10D812E75290019"
+			]
+			description: [
+				"Os habitantes do abismo."
+			]
+			id: "BBBBE65FF7579204"
+			rewards: [
+				{
+					id: "8F9D7BEDB0D22B95"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					entity: "alexscaves:deep_one"
+					id: "291743EE8D2372A1"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Deep Ones"
+			x: 10.5d
+			y: 1.35d
+		}
+		{
+			dependencies: [
+				"BBBBE65FF7579204"
+			]
+			description: [
+				"O leviatã do abismo."
+			]
+			icon: {
+				Count: 1b
+				id: "alexscaves:ortholance"
+			}
+			id: "5AB67F5005C87C40"
+			rewards: [
+				{
+					id: "D83F258A35B031ED"
+					type: "xp"
+					xp: 225
+				}
+			]
+			shape: "gear"
+			size: 1.3d
+			tasks: [
+				{
+					entity: "alexscaves:hullbreaker"
+					icon: {
+						Count: 1b
+						id: "alexscaves:ortholance"
+					}
+					id: "1338740719D22FE0"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Hullbreaker"
+			x: 12.0d
+			y: 1.35d
+		}
+		{
+			dependencies: [
+				"39AA2B8FDFFD95A3"
+			]
+			description: [
+				"Drop dos seres das sombras."
+			]
+			id: "8AB8CB413F31E4BD"
+			rewards: [
+				{
+					id: "F86663AFC2D2594C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "179ACC1FF80E0E23"
+					item: {
+						Count: 1b
+						id: "alexscaves:pure_darkness"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "9F4F1BD2AED5C29D"
+					item: {
+						Count: 1b
+						id: "alexscaves:dark_tatters"
+					}
+					type: "item"
+				}
+			]
+			title: "Escuridão Pura"
+			x: 4.5d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: [
+				"8AB8CB413F31E4BD"
+			]
+			description: [
+				"Fique invisível nas sombras."
+			]
+			id: "B148FC9A5BFC426D"
+			rewards: [
+				{
+					id: "12092110630C0FEF"
+					type: "xp"
+					xp: 125
+				}
+			]
+			tasks: [
+				{
+					id: "A591DAEE04BA9DAF"
+					item: {
+						Count: 1b
+						id: "alexscaves:hood_of_darkness"
+					}
+					type: "item"
+				}
+				{
+					id: "8DC0AA35C487C544"
+					item: {
+						Count: 1b
+						id: "alexscaves:cloak_of_darkness"
+					}
+					type: "item"
+				}
+			]
+			title: "Manto das Trevas"
+			x: 6.0d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: [
+				"B148FC9A5BFC426D"
+			]
+			description: [
+				"Restos de criaturas gigantes."
+			]
+			id: "5BD4C829951EC096"
+			rewards: [
+				{
+					id: "C9C882E55DED337C"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "71CE19EC181B5EF2"
+					item: {
+						Count: 1b
+						id: "alexscaves:heavy_bone"
+					}
+					type: "item"
+				}
+				{
+					id: "5C3490D2C4BDAB2E"
+					item: {
+						Count: 1b
+						id: "alexscaves:thin_bone"
+					}
+					type: "item"
+				}
+			]
+			title: "Ossos Antigos"
+			x: 7.5d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: [
+				"5BD4C829951EC096"
+			]
+			description: [
+				"Um arco sombrio."
+			]
+			id: "890D31424E62164C"
+			rewards: [
+				{
+					id: "145075414AE16BDE"
+					type: "xp"
+					xp: 175
+				}
+			]
+			tasks: [
+				{
+					id: "3F36981002AD93A2"
+					item: {
+						Count: 1b
+						id: "alexscaves:dreadbow"
+					}
+					type: "item"
+				}
+			]
+			title: "Dreadbow"
+			x: 9.0d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: [
+				"890D31424E62164C"
+			]
+			description: [
+				"O horror das cavernas esquecidas."
+			]
+			icon: {
+				Count: 1b
+				id: "alexscaves:pure_darkness"
+			}
+			id: "00E88D837693ACC7"
+			rewards: [
+				{
+					id: "0A6064DFD56CF4D1"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "gear"
+			size: 1.3d
+			tasks: [
+				{
+					entity: "alexscaves:forsaken"
+					icon: {
+						Count: 1b
+						id: "alexscaves:pure_darkness"
+					}
+					id: "549E5231EEE04BC4"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Forsaken"
+			x: 10.5d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: [
+				"00E88D837693ACC7"
+			]
+			description: [
+				"Possua mobs!"
+			]
+			id: "2A63BE814899859F"
+			rewards: [
+				{
+					id: "FFB2B4D5C4336B8D"
+					type: "xp"
+					xp: 225
+				}
+			]
+			tasks: [
+				{
+					id: "18ACA95367420886"
+					item: {
+						Count: 1b
+						id: "alexscaves:totem_of_possession"
+					}
+					type: "item"
+				}
+			]
+			title: "Totem de Possessão"
+			x: 12.0d
+			y: 4.050000000000001d
+		}
+		{
+			dependencies: [
+				"32DBE7968524E053"
+			]
+			description: [
+				"Uma caverna de doces."
+			]
+			id: "9B26C3E1E63F581D"
+			rewards: [
+				{
+					id: "9F38653AA6331DE2"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "797F7086DC8ACE50"
+					item: {
+						Count: 1b
+						id: "alexscaves:candy_cane"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "173518C0D566F5A0"
+					item: {
+						Count: 1b
+						id: "alexscaves:jelly_bean"
+					}
+					type: "item"
+				}
+				{
+					id: "48C4C4DAB577CEEE"
+					item: {
+						Count: 1b
+						id: "alexscaves:caramel"
+					}
+					type: "item"
+				}
+			]
+			title: "Doces"
+			x: 4.5d
+			y: 6.75d
+		}
+		{
+			dependencies: [
+				"9B26C3E1E63F581D"
+			]
+			description: [
+				"Armadura comestível?"
+			]
+			id: "AC98717EF5DF18CB"
+			rewards: [
+				{
+					id: "1F6A029E7C7F3BDF"
+					type: "xp"
+					xp: 125
+				}
+			]
+			tasks: [
+				{
+					id: "10B06F165C77FF94"
+					item: {
+						Count: 1b
+						id: "alexscaves:gingerbread_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "619DCE15CBA4EA72"
+					item: {
+						Count: 1b
+						id: "alexscaves:gingerbread_chestplate"
+					}
+					type: "item"
+				}
+				{
+					id: "F7B0799263B757B1"
+					item: {
+						Count: 1b
+						id: "alexscaves:gingerbread_leggings"
+					}
+					type: "item"
+				}
+				{
+					id: "575F4E003BF2D467"
+					item: {
+						Count: 1b
+						id: "alexscaves:gingerbread_boots"
+					}
+					type: "item"
+				}
+			]
+			title: "Armadura de Gengibre"
+			x: 6.0d
+			y: 6.75d
+		}
+		{
+			dependencies: [
+				"AC98717EF5DF18CB"
+			]
+			description: [
+				"Asse doces especiais."
+			]
+			id: "FA6CD5171589C301"
+			rewards: [
+				{
+					id: "711CCF065D291569"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "E8EDB570BA601C27"
+					item: {
+						Count: 1b
+						id: "alexscaves:confection_oven"
+					}
+					type: "item"
+				}
+			]
+			title: "Forno de Confeitaria"
+			x: 7.5d
+			y: 6.75d
+		}
+		{
+			dependencies: [
+				"FA6CD5171589C301"
+			]
+			description: [
+				"Uma pausa merecida."
+			]
+			id: "796F8B206E9E85EA"
+			rewards: [
+				{
+					id: "F8F6017D9C93A260"
+					type: "xp"
+					xp: 175
+				}
+			]
+			tasks: [
+				{
+					id: "F777D2B2168F0307"
+					item: {
+						Count: 1b
+						id: "alexscaves:vanilla_ice_cream"
+					}
+					type: "item"
+				}
+				{
+					id: "6D4930B92D61B67A"
+					item: {
+						Count: 1b
+						id: "alexscaves:chocolate_ice_cream"
+					}
+					type: "item"
+				}
+				{
+					id: "615E576E209C9AF4"
+					item: {
+						Count: 1b
+						id: "alexscaves:sundae"
+					}
+					type: "item"
+				}
+			]
+			title: "Sorvetes"
+			x: 9.0d
+			y: 6.75d
+		}
+		{
+			dependencies: [
+				"796F8B206E9E85EA"
+			]
+			description: [
+				"Magia doce."
+			]
+			id: "F2FFCBF16353CAD3"
+			rewards: [
+				{
+					id: "F5F999EA15490B32"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "D51DA0007C849F12"
+					item: {
+						Count: 1b
+						id: "alexscaves:sugar_staff"
+					}
+					type: "item"
+				}
+			]
+			title: "Cajado de Açúcar"
+			x: 10.5d
+			y: 6.75d
+		}
+		{
+			dependencies: [
+				"F2FFCBF16353CAD3"
+			]
+			description: [
+				"O doce mais duro do mundo."
+			]
+			id: "FBDE51EEA315A9F5"
+			rewards: [
+				{
+					id: "D81DE07D41A3BF27"
+					type: "xp"
+					xp: 225
+				}
+			]
+			tasks: [
+				{
+					id: "966BBFE36D07AA47"
+					item: {
+						Count: 1b
+						id: "alexscaves:gobthumper"
+					}
+					type: "item"
+				}
+			]
+			title: "Gobthumper"
+			x: 12.0d
+			y: 6.75d
+		}
+		{
+			dependencies: [
+				"EDC9D1A7AEA6A5E7"
+				"5A47F275CD4644DE"
+				"176BA0170ACAB5CC"
+				"5AB67F5005C87C40"
+				"2A63BE814899859F"
+				"FBDE51EEA315A9F5"
+			]
+			description: [
+				"&aOBJETIVO FINAL ALEX'S CAVES&r"
+				"Um item lendário de cada caverna: ovo de Tremorzilla, 4 bombas, embrião imortal, totem de possessão, dreadbow, raygun, lança da extinção e cajado de açúcar."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "DAE18134EF4CF982"
+			rewards: [
+				{
+					id: "1365E708C9DD418C"
+					type: "xp_levels"
+					xp_levels: 80
+				}
+			]
+			shape: "octagon"
+			size: 2.5d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					id: "FA0806B1822513BB"
+					item: {
+						Count: 1b
+						id: "alexscaves:tremorzilla_egg"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "92D88F6F27E21C4B"
+					item: {
+						Count: 1b
+						id: "alexscaves:nuclear_bomb"
+					}
+					type: "item"
+				}
+				{
+					id: "198D35A70A97CE02"
+					item: {
+						Count: 1b
+						id: "alexscaves:immortal_embryo"
+					}
+					type: "item"
+				}
+				{
+					id: "49C98C59227CC61B"
+					item: {
+						Count: 1b
+						id: "alexscaves:totem_of_possession"
+					}
+					type: "item"
+				}
+				{
+					id: "2CFFE80F903E470B"
+					item: {
+						Count: 1b
+						id: "alexscaves:dreadbow"
+					}
+					type: "item"
+				}
+				{
+					id: "C71EF70781B8B9ED"
+					item: {
+						Count: 1b
+						id: "alexscaves:raygun"
+					}
+					type: "item"
+				}
+				{
+					id: "E2A975D09CEBF8AB"
+					item: {
+						Count: 1b
+						id: "alexscaves:extinction_spear"
+					}
+					type: "item"
+				}
+				{
+					id: "17C8C2195CD702E4"
+					item: {
+						Count: 1b
+						id: "alexscaves:sugar_staff"
+					}
+					type: "item"
+				}
+			]
+			title: "&a&lExplorador das Profundezas"
+			x: 16.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [
+		"Seis biomas subterrâneos e seus segredos."
+	]
+	title: "&aAlex's Caves"
+}

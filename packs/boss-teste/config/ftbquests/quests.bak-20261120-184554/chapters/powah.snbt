@@ -1,0 +1,1294 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "powah"
+	group: "7CB65E0817012991"
+	icon: "powah:reactor_nitro"
+	id: "091F443D16F9D169"
+	order_index: 2
+	quest_links: [{
+		id: "3D411E078CEE4D7C"
+		linked_quest: "471EFB23B852DB61"
+		shape: "rsquare"
+		x: -3.0d
+		y: 0.0d
+	}]
+	quests: [
+		{
+			dependencies: ["471EFB23B852DB61"]
+			description: [
+				"O &eEnergizing Orb&r carrega materiais com a energia das hastes ao redor, e é o primeiro passo de tudo no Powah."
+				"Quase tudo tem sete tiers, do Starter ao Nitro, então guarde espaço para cada um desde já."
+			]
+			id: "79B04ECB6AED9423"
+			rewards: [
+				{
+					count: 16
+					id: "2865BB2D0D777097"
+					item: "powah:dielectric_paste"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "08828F7FA021957C"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "12ED55E61B3EF1A4"
+					item: "minecraft:clay_ball"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "74DAFAA7C79CB5F0"
+					item: "powah:energizing_orb"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4D08AB5EC7C46314"
+					item: "powah:energizing_rod_starter"
+					type: "item"
+				}
+			]
+			title: "Orbe Energizante"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["79B04ECB6AED9423"]
+			description: [
+				"A pasta dielétrica é a base de quase todo componente do Powah, e você vai precisar dela em volume."
+				"Faça em lote com carvão, argila e lava, porque 32 unidades somem rápido."
+			]
+			id: "247B80AD2247BBEF"
+			rewards: [
+				{
+					id: "27EAE5D1A80C6644"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "238D17F7EDA767DB"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			subtitle: "&7Materiais"
+			tasks: [{
+				count: 32L
+				id: "0AC04BFEF873827C"
+				item: "powah:dielectric_paste"
+				type: "item"
+			}]
+			title: "Pasta Dielétrica"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["247B80AD2247BBEF"]
+			description: [
+				"A carcaça dielétrica é o corpo das máquinas e não tem como montar uma sem ela."
+				"Monte oito de uma vez e guarde o excesso para os tiers seguintes."
+			]
+			id: "17593C608A35FF1B"
+			rewards: [
+				{
+					id: "104C28A3F74D94F0"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 16
+					id: "42F433538632EE4C"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "70D649DBF9703CE1"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "20ABD7211D93DBC4"
+				item: "powah:dielectric_casing"
+				type: "item"
+			}]
+			title: "Carcaça Dielétrica"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["17593C608A35FF1B"]
+			description: [
+				"O aço energizado é o metal que sustenta os capacitores e as máquinas mais fortes do Powah."
+				"Use ferro e ouro no orbe e deixe ele rodar até o fim para não perder material."
+			]
+			id: "7680DBFF4AB047F4"
+			rewards: [
+				{
+					count: 8
+					id: "6EDFE33FF153684F"
+					item: "powah:steel_energized"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "001108A4DF3B7842"
+					item: "powah:steel_energized"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "71F9F7247D8B96D1"
+				item: "powah:steel_energized"
+				type: "item"
+			}]
+			title: "Aço Energizado"
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7680DBFF4AB047F4"]
+			description: [
+				"Capacitores básicos aparecem em todas as máquinas, então ter estoque deles é a forma mais barata de avançar."
+				"Faça os pequenos e os normais em sequência para não parar no meio."
+			]
+			id: "37A2A760F19BB169"
+			rewards: [
+				{
+					id: "627148605E0CA484"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 4
+					id: "5AFEBE9CF10C6911"
+					item: "powah:capacitor_basic"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "64562A1ECC292035"
+					item: "powah:capacitor_basic_tiny"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2E38C2183FAAD122"
+					item: "powah:capacitor_basic"
+					type: "item"
+				}
+			]
+			title: "Capacitores Básicos"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["37A2A760F19BB169"]
+			description: [
+				"O capacitor endurecido é o tier 3 e aguenta mais energia do que o básico."
+				"Troque os básicos pelos endurecidos nas máquinas que mais gastam e observe o ganho."
+			]
+			id: "1DF5F4DC20A955BD"
+			rewards: [
+				{
+					id: "0C26B11AD310E416"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 16
+					id: "14693DFD7DB2B5E2"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "69EC39A6B5E5F859"
+				item: "powah:capacitor_hardened"
+				type: "item"
+			}]
+			title: "Capacitor Endurecido"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1DF5F4DC20A955BD"]
+			description: [
+				"O capacitor ardente é o tier 4, e muda o ritmo de tudo que depende de energia."
+				"Monte um por máquina antes de partir para o próximo tier, para testar o resultado."
+			]
+			id: "2B74311486D967EC"
+			rewards: [
+				{
+					id: "70CB2E07326DC531"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 8
+					id: "10F68998C9456302"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "2511C11B11BC2194"
+				item: "powah:capacitor_blazing"
+				type: "item"
+			}]
+			title: "Capacitor Ardente"
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B74311486D967EC"]
+			description: [
+				"O capacitor niótico é o tier 5 e fica bem mais forte que o ardente."
+				"Separe o diamante antes de começar, porque a receita para no meio se faltar."
+			]
+			id: "2381D49931B9792D"
+			rewards: [
+				{
+					id: "656CF22A12D565D4"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 8
+					id: "60E47819D06D829B"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "1D7B58DC0256CBDC"
+				item: "powah:capacitor_niotic"
+				type: "item"
+			}]
+			title: "Capacitor Niótico"
+			x: 14.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2381D49931B9792D"]
+			description: [
+				"O capacitor espiritual é o tier 6 e leva a energia para um patamar alto."
+				"Coloque esmeralda suficiente antes de começar, porque a fila para no meio se faltar."
+			]
+			id: "31500D126F7E1E80"
+			rewards: [
+				{
+					id: "7726C32C8CCCF6A5"
+					type: "xp"
+					xp: 275
+				}
+				{
+					count: 8
+					id: "6D9229E61C86D440"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "7C5C6132AE37514E"
+				item: "powah:capacitor_spirited"
+				type: "item"
+			}]
+			title: "Capacitor Espiritual"
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7680DBFF4AB047F4"
+				"5396D146F7576136"
+			]
+			description: [
+				"O cristal ardente é a base dos tiers quentes e entra em quase toda máquina de calor."
+				"Coloque o bastão de blaze no orbe e deixe ele rodar antes de seguir."
+			]
+			id: "181A1C80D41146D6"
+			rewards: [
+				{
+					id: "43BAEEBEE236E23F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "2CD25D1ECFE39102"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			subtitle: "&7Cristais"
+			tasks: [{
+				count: 16L
+				id: "0CE68335F65D8F42"
+				item: "powah:crystal_blazing"
+				type: "item"
+			}]
+			title: "Cristal Ardente"
+			x: 8.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["181A1C80D41146D6"]
+			description: [
+				"O cristal niótico segura os tiers do meio, e o diamante é o que alimenta o orbe."
+				"Use diamante em lote no orbe, porque cada cristal consome uma quantidade boa."
+			]
+			id: "2EDA49758A060F05"
+			rewards: [
+				{
+					id: "52A129C73BBEFC9C"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 16
+					id: "6E165678DB1E2C66"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "463A7C58A4C5B50D"
+				item: "powah:crystal_niotic"
+				type: "item"
+			}]
+			title: "Cristal Niótico"
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2EDA49758A060F05"]
+			description: [
+				"O cristal espiritual é o tier 6 de cristal e aparece nas hastes e nos geradores altos."
+				"Use esmeralda no orbe e deixe ele rodar até o cristal sair pronto."
+			]
+			id: "6259524E587B52F1"
+			rewards: [
+				{
+					id: "23FFBD3CDB17690D"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4B1E3B41B2B25E0F"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "545F35DFF5F7B93D"
+				item: "powah:crystal_spirited"
+				type: "item"
+			}]
+			title: "Cristal Espiritual"
+			x: 12.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"6259524E587B52F1"
+				"18E5B2E5DE463A3D"
+			]
+			description: [
+				"O cristal nitro é o último cristal da linha e a chave para o objetivo final do Powah."
+				"Antes de começar, pegue a estrela do Nether, porque sem ela o orbe nem começa."
+			]
+			id: "79CCDC404D921F4F"
+			rewards: [
+				{
+					id: "01DDE3FD1E0D2595"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					count: 8
+					id: "12202CE5EEDD1D75"
+					item: "powah:crystal_blazing"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "755E816EB098900D"
+				item: "powah:crystal_nitro"
+				type: "item"
+			}]
+			title: "Cristal Nitro"
+			x: 14.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["79CCDC404D921F4F"]
+			description: [
+				"Blocos de cristal guardam os cristais e são material de algumas máquinas dos tiers altos."
+				"Monte um de cada cor e guarde num baú, porque você vai precisar deles de novo no final."
+			]
+			id: "3019DA44E6EBF785"
+			rewards: [
+				{
+					id: "3C8CD4B7A85CABE1"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 4
+					id: "2D6188D8EFBFF667"
+					item: "powah:energizing_rod_hardened"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "354B7018C68480D0"
+					item: "powah:blazing_crystal_block"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "0457AEB26114FE35"
+					item: "powah:niotic_crystal_block"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "29BBBBA253686EED"
+					item: "powah:spirited_crystal_block"
+					type: "item"
+				}
+			]
+			title: "Blocos de Cristal"
+			x: 16.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3019DA44E6EBF785"]
+			description: [
+				"As hastes energizantes aceleram o orbe, e hastes melhores significam orbe mais rápido."
+				"Faça as niotic primeiro e depois as spirited, seguindo a ordem dos tiers."
+			]
+			id: "6C149DFBD6FEE7FE"
+			rewards: [
+				{
+					id: "24A9CF4EE99A7255"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 32
+					id: "24EFA64757D1620B"
+					item: "minecraft:coal"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "4D10DE4E9E0C529C"
+					item: "powah:energizing_rod_niotic"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "49C7EC630763D0D6"
+					item: "powah:energizing_rod_spirited"
+					type: "item"
+				}
+			]
+			title: "Hastes Energizantes"
+			x: 18.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["79B04ECB6AED9423"]
+			description: [
+				"O furnator queima combustível sólido e é a primeira fonte de energia que você realmente vai usar."
+				"Alimente com carvão no começo e confira se a energia chega até a máquina."
+			]
+			id: "1055A62F75434466"
+			rewards: [
+				{
+					id: "6B8BB7A56750E687"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "7E5AEDB63D8FDB59"
+					item: "minecraft:lava_bucket"
+					type: "item"
+				}
+			]
+			subtitle: "&7Geradores"
+			tasks: [
+				{
+					id: "23A1FCD9EA1A9F5C"
+					item: "powah:furnator_starter"
+					type: "item"
+				}
+				{
+					id: "2A10E0F548806AC6"
+					item: "powah:furnator_basic"
+					type: "item"
+				}
+			]
+			title: "Furnator"
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1055A62F75434466"]
+			description: [
+				"O magmator gera energia com lava, e é a alternativa quando você não quer depender de combustível sólido."
+				"Mantenha um balde de lava por perto, porque ele vai gastando enquanto roda."
+			]
+			id: "4A0A4602E1D67FA6"
+			rewards: [
+				{
+					id: "7317BD1938D8C4E0"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 16
+					id: "27D9BD45CA69D006"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "461465B0E7C18786"
+					item: "minecraft:ice"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "533FBE2D035B2E49"
+				item: "powah:magmator_basic"
+				type: "item"
+			}]
+			title: "Magmator"
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4A0A4602E1D67FA6"]
+			description: [
+				"O gerador termoelétrico usa calor embaixo e gelo ou água em volta, e é um gerador passivo muito bom."
+				"Coloque o calor de um lado e o gelo do outro, e teste a diferença antes de montar o conjunto."
+			]
+			id: "7A2EBBDD73378335"
+			rewards: [
+				{
+					id: "279821A81FD34DFB"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 16
+					id: "4B5F67B23BE6D47B"
+					item: "minecraft:glass"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "57A0E583E804E282"
+					item: "powah:thermo_generator_basic"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3A8BAF6976282070"
+					item: "powah:thermoelectric_plate"
+					type: "item"
+				}
+			]
+			title: "Gerador Termoelétrico"
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7A2EBBDD73378335"]
+			description: [
+				"Painéis solares dão energia limpa e não gastam combustível, o que simplifica a base."
+				"Coloque em área aberta e sem sombra, porque a energia cai quando o céu fecha."
+			]
+			id: "130208CD8808AA18"
+			rewards: [
+				{
+					id: "68A6BC0BDEF2B25A"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 8
+					id: "4416F4A748474B04"
+					item: "powah:energy_cable_basic"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "44DAADC9A46A7203"
+				item: "powah:solar_panel_basic"
+				type: "item"
+			}]
+			title: "Painéis Solares"
+			x: 8.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["130208CD8808AA18"]
+			description: [
+				"Solares endurecidos produzem mais FE por tick e aguentam melhor o uso diário."
+				"Troque os básicos pelos endurecidos aos poucos, sem desligar a rede inteira."
+			]
+			id: "66057F7F2241AA4F"
+			rewards: [
+				{
+					id: "6EBCF790FF09E837"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 4
+					id: "0CBDB31F2A95325F"
+					item: "powah:capacitor_hardened"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "2E3037A803532F79"
+				item: "powah:solar_panel_hardened"
+				type: "item"
+			}]
+			title: "Solares Endurecidos"
+			x: 10.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["66057F7F2241AA4F"]
+			description: [
+				"Solares ardentes são o tier 4 e dão um salto grande de energia."
+				"Monte um conjunto de teste antes de trocar tudo, para ver o ganho real."
+			]
+			id: "2D804D0325088779"
+			rewards: [
+				{
+					id: "51D6E5BA9587B99B"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 8
+					id: "303D55CDDA15F8AD"
+					item: "powah:crystal_niotic"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "26805C7616DC26B2"
+				item: "powah:solar_panel_blazing"
+				type: "item"
+			}]
+			title: "Solares Ardentes"
+			x: 12.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2D804D0325088779"]
+			description: [
+				"Geradores nióticos são o tier 5 e substituem os anteriores com um ganho bem maior."
+				"Monte o furnator e o magmator nióticos juntos para aproveitar a mesma fonte de energia."
+			]
+			id: "44BD2BA321848C94"
+			rewards: [
+				{
+					id: "064BB1459B9907D5"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 8
+					id: "4A1F93B2D0C74B4E"
+					item: "powah:crystal_spirited"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "673E25D5DC7F2667"
+					item: "powah:furnator_niotic"
+					type: "item"
+				}
+				{
+					id: "7685D37D0E5BD447"
+					item: "powah:magmator_niotic"
+					type: "item"
+				}
+			]
+			title: "Geradores Nióticos"
+			x: 14.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["44BD2BA321848C94"]
+			description: [
+				"Solares espirituais são o tier 6 e dão energia de sobra para a base inteira."
+				"Confira o rendimento de um painel antes de montar muitos, para não gastar à toa."
+			]
+			id: "367F4A78E6FBB3AA"
+			rewards: [
+				{
+					id: "728063D15DDCC9D6"
+					type: "xp"
+					xp: 275
+				}
+				{
+					count: 16
+					id: "404F889E3DA57131"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "61531E7409938255"
+				item: "powah:solar_panel_spirited"
+				type: "item"
+			}]
+			title: "Solares Espirituais"
+			x: 16.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7680DBFF4AB047F4"]
+			description: [
+				"Uraninite é o minério radioativo que alimenta o reator, então sem ela o reator não roda."
+				"Minere com picareta de ferro ou melhor e guarde o minério antes de processar."
+			]
+			id: "7F8DCC6141992D6C"
+			rewards: [
+				{
+					id: "71491ED270DA8CE8"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "664A46946796BE06"
+					item: "powah:energized_steel_block"
+					type: "item"
+				}
+			]
+			subtitle: "&7Reator"
+			tasks: [
+				{
+					count: 16L
+					id: "7976935C802A6B07"
+					item: "powah:uraninite_raw"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "65B2CD18EC3CEF37"
+					item: "powah:uraninite"
+					type: "item"
+				}
+			]
+			title: "Uraninite"
+			x: 8.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7F8DCC6141992D6C"]
+			description: [
+				"O reator básico é um multibloco de 3x4x3 que queima uraninite e entrega energia em grande volume."
+				"Monte a estrutura inteira antes de colocar combustível, porque um bloco errado trava o multibloco."
+			]
+			id: "18941FA0140EEE71"
+			rewards: [
+				{
+					count: 16
+					id: "35D2685CA847DED9"
+					item: "powah:uraninite"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "45A4C9B015312117"
+					item: "powah:energized_steel_block"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 36L
+				id: "665206267DDE7BE1"
+				item: "powah:reactor_basic"
+				type: "item"
+			}]
+			title: "Reator Básico"
+			x: 10.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["18941FA0140EEE71"]
+			description: [
+				"O reator endurecido dá mais energia, mas também mais calor, então a refrigeração entra na conta."
+				"Confira o calor antes de aumentar o combustível para não perder o controle da temperatura."
+			]
+			id: "4E1F272583A6D860"
+			rewards: [
+				{
+					id: "6F8D4BF33BCAF378"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 8
+					id: "6665F9FEECC6F6CC"
+					item: "powah:capacitor_hardened"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 36L
+				id: "4325EF3939D9C6A7"
+				item: "powah:reactor_hardened"
+				type: "item"
+			}]
+			title: "Reator Endurecido"
+			x: 12.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4E1F272583A6D860"]
+			description: [
+				"O reator ardente é o tier 4 e precisa de resfriamento com gelo ou neve."
+				"Deixe uma fonte de gelo perto do reator e confira se ela não acaba no meio."
+			]
+			id: "6FBBCA6438235611"
+			rewards: [
+				{
+					id: "7733712337351B32"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 16
+					id: "14C1181A45253003"
+					item: "powah:crystal_blazing"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 36L
+				id: "02F2CFAE68975FC3"
+				item: "powah:reactor_blazing"
+				type: "item"
+			}]
+			title: "Reator Ardente"
+			x: 14.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6FBBCA6438235611"]
+			description: [
+				"O reator niótico é o tier 5 e entrega bem mais energia que o ardente."
+				"Confira o resfriamento antes de ligar, porque o calor sobe rápido com potência alta."
+			]
+			id: "30AE7DACAB52CEF2"
+			rewards: [
+				{
+					id: "6D3155279A6C71C4"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 16
+					id: "3E4493668C25CE27"
+					item: "powah:crystal_niotic"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 36L
+				id: "1A6A144D26705A3C"
+				item: "powah:reactor_niotic"
+				type: "item"
+			}]
+			title: "Reator Niótico"
+			x: 16.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["30AE7DACAB52CEF2"]
+			description: [
+				"O reator espiritual é o tier 6 e fecha a linha de reatores antes do nitro."
+				"Teste com pouco combustível antes de ligar no máximo."
+			]
+			id: "4A4F734276776041"
+			rewards: [
+				{
+					id: "1B5B9B5B4EF9C1BB"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 32
+					id: "3438E75672509FC5"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 36L
+				id: "63D4AEC1D1245706"
+				item: "powah:reactor_spirited"
+				type: "item"
+			}]
+			title: "Reator Espiritual"
+			x: 18.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["17593C608A35FF1B"]
+			description: [
+				"A célula de energia é a bateria simples do Powah e guarda energia para a base respirar."
+				"Coloque uma no começo da rede, porque ela segura o pico das máquinas."
+			]
+			id: "3061622B257E52E7"
+			rewards: [
+				{
+					id: "59A65FBFE098F105"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "7658877B546D3BDC"
+					item: "powah:energy_cable_basic"
+					type: "item"
+				}
+			]
+			subtitle: "&7Armazenamento e Transmissão"
+			tasks: [
+				{
+					id: "0F33AC816FD1D2D5"
+					item: "powah:energy_cell_starter"
+					type: "item"
+				}
+				{
+					id: "2491280E19624D15"
+					item: "powah:energy_cell_basic"
+					type: "item"
+				}
+			]
+			title: "Célula de Energia"
+			x: 6.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3061622B257E52E7"]
+			description: [
+				"Células endurecidas e ardentes guardam mais energia e seguram melhor o pico das máquinas."
+				"Troque as básicas pelas endurecidas quando a rede começar a faltar energia."
+			]
+			id: "7AA93988842F56BD"
+			rewards: [
+				{
+					id: "5D2531DE77800846"
+					type: "xp"
+					xp: 125
+				}
+				{
+					count: 8
+					id: "249AFCB04013B415"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "19E6C7924DBE1C3C"
+					item: "powah:energy_cell_hardened"
+					type: "item"
+				}
+				{
+					id: "381D9D6F7ED60B80"
+					item: "powah:energy_cell_blazing"
+					type: "item"
+				}
+			]
+			title: "Células Melhores"
+			x: 8.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7AA93988842F56BD"]
+			description: [
+				"Células do Ender dividem energia entre canais em qualquer lugar, o que une bases distantes."
+				"Ligue o canal certo em cada ponta, porque a energia só passa entre canais iguais."
+			]
+			id: "207F23951E196AE6"
+			rewards: [
+				{
+					id: "6723F31E017B1480"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 2
+					id: "7B3D2E532B8B11B2"
+					item: "powah:energy_cell_hardened"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2F56A6ABD3072133"
+					item: "powah:ender_cell_basic"
+					type: "item"
+				}
+				{
+					id: "52D5C82A2B5DC469"
+					item: "powah:ender_cell_hardened"
+					type: "item"
+				}
+			]
+			title: "Células do Ender"
+			x: 10.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["207F23951E196AE6"]
+			description: [
+				"O transmissor de jogador carrega os itens do seu inventário sem fio, e isso poupa muito vai e vem."
+				"Vincule ao seu jogador com a pérola aérea antes de usar, senão ele não sabe de quem puxar."
+			]
+			id: "53A757C80D9B89D5"
+			rewards: [
+				{
+					id: "6A7B41C0CBC11F14"
+					type: "xp"
+					xp: 175
+				}
+				{
+					count: 8
+					id: "6957C77C31152804"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "33A5AB937D470F6C"
+				item: "powah:player_transmitter_basic"
+				type: "item"
+			}]
+			title: "Transmissor de Jogador"
+			x: 12.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["53A757C80D9B89D5"]
+			description: [
+				"Células nióticas e espirituais são o tier 5 e 6 de armazenamento e suportam a rede grande."
+				"Monte uma de cada vez e confira a energia guardada antes de ligar tudo."
+			]
+			id: "3535E7161F208C10"
+			rewards: [
+				{
+					id: "265D08BD63913DB8"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 4
+					id: "5C326B9F194A5884"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0D23CFA9FD9A8DF3"
+					item: "powah:energy_cell_niotic"
+					type: "item"
+				}
+				{
+					id: "0582D40F57693523"
+					item: "powah:energy_cell_spirited"
+					type: "item"
+				}
+			]
+			title: "Células Espirituais"
+			x: 14.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3535E7161F208C10"]
+			description: [
+				"A pérola aérea vincula o transmissor a você, e sem ela o transmissor não sabe para onde mandar os itens."
+				"Use uma pérola por transmissor e guarde as extras, porque elas não são fáceis de repor."
+			]
+			id: "41F80A80CE74F120"
+			rewards: [
+				{
+					id: "25EAF9604B59D747"
+					type: "xp"
+					xp: 225
+				}
+				{
+					count: 16
+					id: "5CE429069EDB5AC1"
+					item: "minecraft:snowball"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00DCB712896E2D0A"
+				item: "powah:player_aerial_pearl"
+				type: "item"
+			}]
+			title: "Pérola Aérea"
+			x: 16.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["41F80A80CE74F120"]
+			description: [
+				"A bola de neve carregada arremessa raios, e é a arma mais divertida do caminho."
+				"Faça oito de uma vez, porque elas somem rápido quando você começa a brincar."
+			]
+			id: "74CD1E358BF34D6A"
+			rewards: [
+				{
+					id: "5CE9AD39387408F0"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 8
+					id: "5EF27DD3BC7E9101"
+					item: "powah:crystal_nitro"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "358914B9100FE2ED"
+				item: "powah:charged_snowball"
+				type: "item"
+			}]
+			title: "Bola de Neve Carregada"
+			x: 18.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"31500D126F7E1E80"
+				"6C149DFBD6FEE7FE"
+				"367F4A78E6FBB3AA"
+				"4A4F734276776041"
+				"74CD1E358BF34D6A"
+			]
+			description: [
+				"Agora você tem o caminho inteiro do Powah, do orbe até o reator, e chegou ao objetivo final."
+				"Monte o reator nitro primeiro e depois as células e os solares, porque eles puxam o estoque de cristal nitro."
+				""
+				"&7Os itens NÃO são consumidos."
+			]
+			id: "21818E5E5F799E4A"
+			rewards: [
+				{
+					id: "63FE7367475F10F0"
+					type: "xp_levels"
+					xp_levels: 80
+				}
+				{
+					id: "75CD87F359CE2204"
+					table_id: 5433817850341857155L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 2.5d
+			subtitle: "Objetivo final"
+			tasks: [
+				{
+					count: 36L
+					id: "1DF14E2AB82365A9"
+					item: "powah:reactor_nitro"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1C3F6E8032CAEC56"
+					item: "powah:energy_cell_nitro"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1430C8EA66F831C9"
+					item: "powah:solar_panel_nitro"
+					type: "item"
+				}
+				{
+					id: "5C4ABC355F77BA87"
+					item: "powah:player_transmitter_nitro"
+					type: "item"
+				}
+				{
+					id: "7863988B06508313"
+					item: "powah:ender_cell_nitro"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2BC3C5A0D225F089"
+					item: "powah:energizing_rod_nitro"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "2604B2C7E5881AF6"
+					item: "powah:nitro_crystal_block"
+					type: "item"
+				}
+			]
+			title: "&e&lPotência Nitro"
+			x: 21.5d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Energia em escala absurda, tier por tier."]
+	title: "&ePowah"
+}

@@ -1,0 +1,1146 @@
+{
+  "pyroDmg": {
+    "Ab2": 25.0,
+    "Ab1": 40.0,
+    "Ab4": 30.0,
+    "Ab3": 25.0,
+    "Ab6": 30.0,
+    "Ab5": 25.0,
+    "Ab7": 5.5,
+    "Ab6_shift": 20.0
+  },
+  "pyroCooldwn": {
+    "Ab2": 810,
+    "Ab1": 720,
+    "Ab4": 720,
+    "Ab3": 630,
+    "Ab6": 720,
+    "Ab5": 756,
+    "Ab7": 2700,
+    "Ab6_shift": 900
+  },
+  "mistDmg": {
+    "Ab2": 20.0,
+    "Ab1": 5.0,
+    "Ab5_eco": 7.5,
+    "Ab3": 40.0,
+    "Ab6_tajo_final": 90.0,
+    "Ab4_rafaga": 5.0,
+    "(sin usar 6)": 8.0,
+    "Ab5_estallido": 20.0
+  },
+  "mistCooldwn": {
+    "Ab2": 540,
+    "Ab1": 720,
+    "Ab4": 810,
+    "Ab3": 720,
+    "Ab6": 2700,
+    "Ab5": 900,
+    "Ab3_shift": 360
+  },
+  "electroDmg": {
+    "Ab2": 27.5,
+    "Ab1": 40.0,
+    "Ab4": 2.5,
+    "Ab3": 15.0,
+    "Ab6": 40.0,
+    "Ab5": 5.0,
+    "Ab2_shift": 37.5
+  },
+  "electroCooldwn": {
+    "Ab2": 810,
+    "Ab1": 720,
+    "Ab4": 756,
+    "Ab3": 720,
+    "Ab6": 2700,
+    "Ab5": 990,
+    "Ab2_shift": 684
+  },
+  "iceDmg": {
+    "Ab2": 35.0,
+    "Ab1": 36.5,
+    "Ab4": 40.0,
+    "Ab3": 20.0,
+    "Ab7": 30.0,
+    "Ab2_shift": 25.0,
+    "Ab5_y_Ab6": 22.5
+  },
+  "iceCooldwn": {
+    "Ab2": 684,
+    "Ab1": 720,
+    "Ab4": 720,
+    "Ab3": 756,
+    "Ab6": 900,
+    "Ab5": 810,
+    "Ab7": 2160,
+    "Ab2_shift": 540
+  },
+  "nitaDmg": {
+    "Ab2": 35.0,
+    "Ab1": 40.0,
+    "Ab4": 25.0,
+    "Ab6": 25.0,
+    "Ab5": 25.0,
+    "Ab3_shift": 35.0,
+    "Ab7": 15.0
+  },
+  "nitaCooldwn": {
+    "Ab2": 630,
+    "Ab1": 756,
+    "Ab4": 594,
+    "Ab6": 810,
+    "Ab5": 720,
+    "Ab3_shift": 630,
+    "Ab7": 2700,
+    "Ab5_shift": 990
+  },
+  "atsuDmg": {
+    "Ab2": 45.0,
+    "Ab1": 30.0,
+    "Ab3": 15.0,
+    "Ab6": 12.5,
+    "Ab5": 60.0,
+    "Ab3_entrada": 25.0
+  },
+  "atsuCooldwn": {
+    "Ab2": 720,
+    "Ab1": 630,
+    "Ab4": 810,
+    "Ab3": 900,
+    "Ab6": 3060,
+    "Ab5": 900,
+    "Ab3_shift": 360
+  },
+  "shockDmg": {
+    "Ab2": 4.0,
+    "Ab1": 15.0,
+    "Ab4": 25.0,
+    "Ab3": 40.0,
+    "Ab6": 5.0,
+    "Ab5": 30.0
+  },
+  "shockCooldwn": {
+    "Ab2": 900,
+    "Ab1": 810,
+    "Ab4": 810,
+    "Ab3": 810,
+    "Ab6": 3240,
+    "Ab5": 990
+  },
+  "vitaDmg": {
+    "Ab2": 10.0,
+    "Ab4": 40.0,
+    "Ab3": 20.0,
+    "Ab6": 25.0,
+    "Ab5": 7.5,
+    "Ab3_shift": 25.0,
+    "Ab2_shift": 25.0,
+    "Ab4_shift": 30.0
+  },
+  "vitaCooldwn": {
+    "Ab2": 720,
+    "Ab1": 630,
+    "Ab4": 900,
+    "Ab3": 810,
+    "Ab6": 2700,
+    "Ab5": 810
+  },
+  "goddyDmg": {
+    "arremetida": 7.5,
+    "garras": 2.5,
+    "mano_dios": 90.0,
+    "demonio_umbral": 50.0,
+    "garras_mazazo": 3.5,
+    "demonio_gasto": 40.0,
+    "Ab2": 35.0,
+    "Ab1": 40.0,
+    "demonio_carga": 20.0,
+    "Ab4": 35.0,
+    "Ab3": 20.0,
+    "Ab6": 25.0,
+    "Ab5": 25.0,
+    "Ab8": 10.0,
+    "Ab7": 7.5,
+    "Ab9": 30.0,
+    "garras_hemorragia": 2.5,
+    "Ab10": 25.0
+  },
+  "goddyCooldwn": {
+    "arremetida": 45,
+    "garras": 9,
+    "mano_dios": 2700,
+    "demonio": 72,
+    "Ab2": 900,
+    "Ab1": 630,
+    "Ab4": 720,
+    "Ab3": 810,
+    "Ab6": 1080,
+    "Ab5": 720,
+    "Ab8": 90,
+    "Ab7": 1440,
+    "Ab9": 54,
+    "Ab10": 126
+  },
+  "summonerDmg": {
+    "Ab2": 10.0,
+    "Ab1": 10.0,
+    "Ab4": 0.5,
+    "Ab6": 17.5,
+    "Ab5": 35.0,
+    "Ab7": 17.5
+  },
+  "summonerCooldwn": {
+    "Ab2": 630,
+    "Ab1": 846,
+    "Ab4": 810,
+    "Ab3": 720,
+    "Ab6": 990,
+    "Ab5": 810,
+    "Ab7": 3240
+  },
+  "sonnaDmg": {
+    "Ab2": 25.0,
+    "Ab1": 25.0,
+    "Ab4": 25.0,
+    "Ab3": 30.0,
+    "Ab5": 20.0,
+    "Ab7": 25.0,
+    "Ab6_shift": 20.0
+  },
+  "sonnaCooldwn": {
+    "Ab2": 810,
+    "Ab1": 810,
+    "Ab4": 774,
+    "Ab3": 720,
+    "Ab6": 846,
+    "Ab5": 738,
+    "Ab7": 2700,
+    "Ab6_shift": 846
+  },
+  "opeDmg": {
+    "Ab2": 30.0,
+    "Ab4": 25.0,
+    "Ab6": 30.0,
+    "Ab5": 35.0,
+    "Ab7": 35.0,
+    "Ab2_launch": 40.0
+  },
+  "opeCooldwn": {
+    "Ab2": 630,
+    "Ab1": 540,
+    "Ab4": 666,
+    "Ab3": 144,
+    "Ab6": 720,
+    "Ab5": 540,
+    "Ab7": 2880
+  },
+  "armasDmg": {
+    "mazo_peso": 6.0,
+    "guadana_siega": 7.0,
+    "colmillo_tornado": 2.0,
+    "aro_estallido": 5.0,
+    "aro_linea": 2.0,
+    "cuchillas_bomba": 5.0,
+    "lanza_cura": 3.0,
+    "glacial_escarcha": 3.0,
+    "baston_paso": 7.0,
+    "glacial_area": 6.0,
+    "katana": 6.0,
+    "katana_paso": 9.0,
+    "baculo_raices": 4.0,
+    "nodachi_final": 6.0,
+    "pulseras_onda": 6.0,
+    "lanza": 6.0,
+    "glacial": 6.0,
+    "aro": 6.0,
+    "nodachi": 6.0,
+    "mazo_ingravidez": 3.0,
+    "cuchillas_corte": 2.0,
+    "aro_orbita": 5.0,
+    "guadana_alma": 2.0,
+    "pulseras": 5.0,
+    "nodachi_piezas": 5.0,
+    "glacial_pinchos": 9.0,
+    "guadana": 6.0,
+    "cuchillas_compas": 6.0,
+    "baculo": 6.0,
+    "lanza_impacto": 8.0,
+    "colmillo": 6.0,
+    "colmillo_brasas": 6.0,
+    "baston": 6.0,
+    "baculo_cura": 1.0,
+    "lanza_gracia": 4.0,
+    "mazo": 7.0,
+    "baculo_goblin": 25.0,
+    "nodachi_corte": 1.5,
+    "lanza_pilar": 3.0,
+    "cuchillas": 5.0
+  },
+  "armasCooldwn": {
+    "cuchillas_remolino": 240,
+    "guadana_siega": 280,
+    "baston_paso": 160,
+    "mazo_ingravidez": 200,
+    "colmillo_tornado": 240,
+    "lanza_lanzamiento": 240,
+    "aro_orbita": 200,
+    "katana_paso": 180,
+    "baculo_raices": 240,
+    "pulseras_onda": 200,
+    "glacial_lanzamiento": 200,
+    "nodachi_impulso": 200
+  },
+  "bosses": {
+    "ciervo_glacial.charge.damage": 16.0,
+    "asura_choque.domain.damage": 10.0,
+    "ofanim.beam.damage": 4.0,
+    "wyvern_tormenta.healthPerPlayer": 190.0,
+    "leviatan.maxHealth": 380.0,
+    "ent_ancestral.sweep.damage": 11.0,
+    "rey_liche.healthPerPlayer": 200.0,
+    "rey_liche.prison.damage": 10.0,
+    "bufon_pirotecnico.flip.damage": 12.0,
+    "salamandra_reina.claw.damage": 12.0,
+    "serafin_caido.healthPerPlayer": 200.0,
+    "rey_liche.summonDamageMult": 1.0,
+    "tejedora_estrellas.constellation.damage": 12.0,
+    "ronin_bruma.field.damage": 8.0,
+    "kitsune_niebla.maxHealth": 320.0,
+    "oni_taiko.minDamageShare": 10.0,
+    "ciervo_glacial.kick.damage": 12.0,
+    "asura_choque.barrage.damage": 3.0,
+    "ofanim.wings.damage": 11.0,
+    "oni_taiko.crown.damage": 6.0,
+    "pangolin_sismico.healthPerPlayer": 230.0,
+    "dama_ventisca.fan.damage": 12.0,
+    "coloso_magma.meteor_rain.damage": 8.0,
+    "salamandra_reina.spit.damage": 10.0,
+    "asura_choque.dash.damage": 15.0,
+    "ciervo_glacial.healthPerPlayer": 190.0,
+    "mantis_orquidea.petals.damage": 5.0,
+    "kitsune_niebla.bite.damage": 10.0,
+    "ent_ancestral.grab.damage": 16.0,
+    "ronin_bruma.dance.damage": 9.0,
+    "custodio_inmovil.shards.damage": 7.0,
+    "cubo_vacio.slam.damage": 14.0,
+    "mantis_orquidea.snap.damage": 7.0,
+    "cubo_vacio.beam.damage": 3.0,
+    "salamandra_reina.maxHealth": 340.0,
+    "ciervo_glacial.minDamageShare": 10.0,
+    "mantis_orquidea.slash.damage": 12.0,
+    "oni_taiko.roar.damage": 3.0,
+    "pangolin_sismico.curl.damage": 14.0,
+    "rey_liche.beam.damage": 3.0,
+    "leviatan.minDamageShare": 10.0,
+    "ofanim.nova.damage": 20.0,
+    "oni_taiko.healthPerPlayer": 220.0,
+    "ent_ancestral.bloom.damage": 6.0,
+    "dama_ventisca.healthPerPlayer": 180.0,
+    "rey_liche.sweep.damage": 12.0,
+    "tejedora_estrellas.minDamageShare": 10.0,
+    "tejedora_estrellas.stab.damage": 12.0,
+    "kitsune_niebla.lash.damage": 14.0,
+    "dama_ventisca.blizzard.damage": 4.0,
+    "monje_vacio.healthPerPlayer": 200.0,
+    "kitsune_niebla.blink.damage": 13.0,
+    "ent_ancestral.spores.damage": 3.0,
+    "oni_taiko.fireworks.damage": 9.0,
+    "ofanim.gaze.damage": 3.0,
+    "kitsune_niebla.pearl.damage": 4.0,
+    "serafin_caido.feathers.damage": 2.5,
+    "ofanim.pulse.damage": 8.0,
+    "kitsune_niebla.sweep.damage": 11.0,
+    "ronin_bruma.sheathe.damage": 4.0,
+    "salamandra_reina.tailwhip.damage": 11.0,
+    "tejedora_estrellas.maxHealth": 340.0,
+    "oni_taiko.combo.damage": 6.0,
+    "ent_ancestral.roots.damage": 10.0,
+    "serafin_caido.gates.damage": 7.0,
+    "serafin_caido.descent.damage": 15.0,
+    "ciervo_glacial.maxHealth": 320.0,
+    "kitsune_niebla.mist.damage": 4.0,
+    "ronin_bruma.echoes.damage": 8.0,
+    "asura_choque.healthPerPlayer": 180.0,
+    "custodio_inmovil.hush.damage": 10.0,
+    "ent_ancestral.slam.damage": 15.0,
+    "leviatan.void.damage": 24.0,
+    "ent_ancestral.minDamageShare": 10.0,
+    "rey_liche.blink.damage": 6.0,
+    "salamandra_reina.minDamageShare": 10.0,
+    "monje_vacio.push.damage": 9.0,
+    "tejedora_estrellas.starfall.damage": 9.0,
+    "rey_liche.drain.damage": 3.0,
+    "cubo_vacio.absolute.damage": 24.0,
+    "oni_taiko.maxHealth": 360.0,
+    "ent_ancestral.charge.damage": 14.0,
+    "rey_liche.maxHealth": 340.0,
+    "coloso_magma.slam.damage": 16.0,
+    "ronin_bruma.iai.damage": 16.0,
+    "ent_ancestral.bite.damage": 18.0,
+    "custodio_inmovil.healthPerPlayer": 200.0,
+    "ciervo_glacial.spikes.damage": 12.0,
+    "rey_liche.eclipse.damage": 22.0,
+    "rey_liche.hands.damage": 9.0,
+    "asura_choque.airshot.damage": 10.0,
+    "ronin_bruma.healthPerPlayer": 170.0,
+    "ofanim.minDamageShare": 10.0,
+    "serafin_caido.judgment.damage": 14.0,
+    "dama_ventisca.breath.damage": 3.0,
+    "coloso_magma.healthPerPlayer": 210.0,
+    "mantis_orquidea.pounce.damage": 14.0,
+    "salamandra_reina.charge.damage": 15.0,
+    "coloso_magma.roar.damage": 2.0,
+    "monje_vacio.moon.damage": 24.0,
+    "dama_ventisca.tomb.damage": 12.0,
+    "oni_taiko.charge.damage": 12.0,
+    "kitsune_niebla.rain.damage": 8.0,
+    "wyvern_tormenta.thunder.damage": 10.0,
+    "salamandra_reina.quake.damage": 12.0,
+    "wyvern_tormenta.minDamageShare": 10.0,
+    "tejedora_estrellas.weave.damage": 6.0,
+    "dama_ventisca.minDamageShare": 10.0,
+    "bufon_pirotecnico.spin.damage": 7.0,
+    "monje_vacio.bullets.damage": 8.0,
+    "custodio_inmovil.palm.damage": 6.0,
+    "coloso_magma.sweep.damage": 12.0,
+    "asura_choque.minDamageShare": 10.0,
+    "leviatan.comets.damage": 9.0,
+    "coloso_magma.maxHealth": 350.0,
+    "dama_ventisca.mirrors.damage": 10.0,
+    "salamandra_reina.trail.damage": 2.0,
+    "pangolin_sismico.slam.damage": 16.0,
+    "bufon_pirotecnico.toss.damage": 10.0,
+    "cubo_vacio.maxHealth": 340.0,
+    "kitsune_niebla.minDamageShare": 10.0,
+    "bufon_pirotecnico.healthPerPlayer": 200.0,
+    "wyvern_tormenta.dive.damage": 20.0,
+    "mantis_orquidea.combo.damage": 8.0,
+    "serafin_caido.maxHealth": 340.0,
+    "monje_vacio.maxHealth": 340.0,
+    "oni_taiko.drumquake.damage": 12.0,
+    "dama_ventisca.dance.damage": 11.0,
+    "oni_taiko.smash.damage": 14.0,
+    "dama_ventisca.spikes.damage": 12.0,
+    "pangolin_sismico.tailwhip.damage": 12.0,
+    "ofanim.healthPerPlayer": 180.0,
+    "mantis_orquidea.healthPerPlayer": 190.0,
+    "monje_vacio.planets.damage": 15.0,
+    "cubo_vacio.tact.damage": 14.0,
+    "serafin_caido.fall.damage": 18.0,
+    "ofanim.eyes.damage": 12.0,
+    "bufon_pirotecnico.finale.damage": 12.0,
+    "ronin_bruma.minDamageShare": 10.0,
+    "tejedora_estrellas.healthPerPlayer": 200.0,
+    "tejedora_estrellas.leap.damage": 15.0,
+    "cubo_vacio.pulse.damage": 7.0,
+    "kitsune_niebla.howl.damage": 6.0,
+    "pangolin_sismico.swipe.damage": 13.0,
+    "leviatan.vortex.damage": 4.0,
+    "wyvern_tormenta.maxHealth": 320.0,
+    "custodio_inmovil.chop.damage": 16.0,
+    "ent_ancestral.maxHealth": 400.0,
+    "mantis_orquidea.ambush.damage": 18.0,
+    "ciervo_glacial.gore.damage": 14.0,
+    "oni_taiko.stomp.damage": 10.0,
+    "rey_liche.minDamageShare": 10.0,
+    "coloso_magma.charge.damage": 18.0,
+    "ronin_bruma.flurry.damage": 2.5,
+    "ronin_bruma.thrust.damage": 14.0,
+    "custodio_inmovil.knell.damage": 6.0,
+    "ent_ancestral.stomp.damage": 12.0,
+    "wyvern_tormenta.pounce.damage": 16.0,
+    "serafin_caido.minDamageShare": 10.0,
+    "cubo_vacio.shambles.damage": 12.0,
+    "pangolin_sismico.maxHealth": 380.0,
+    "kitsune_niebla.pounce.damage": 15.0,
+    "wyvern_tormenta.tailwhip.damage": 11.0,
+    "asura_choque.counter.damage": 12.0,
+    "salamandra_reina.healthPerPlayer": 200.0,
+    "ciervo_glacial.icicles.damage": 9.0,
+    "monje_vacio.arms.damage": 14.0,
+    "monje_vacio.palm.damage": 13.0,
+    "tejedora_estrellas.bite.damage": 13.0,
+    "ent_ancestral.thorns.damage": 6.0,
+    "leviatan.dive.damage": 16.0,
+    "ent_ancestral.healthPerPlayer": 240.0,
+    "serafin_caido.hellfire.damage": 9.0,
+    "wyvern_tormenta.roar.damage": 9.0,
+    "leviatan.fusion.damage": 22.0,
+    "mantis_orquidea.maxHealth": 300.0,
+    "mantis_orquidea.reap.damage": 13.0,
+    "rey_liche.skulls.damage": 8.0,
+    "asura_choque.maxHealth": 300.0,
+    "leviatan.breath.damage": 3.5,
+    "ofanim.disc.damage": 12.0,
+    "asura_choque.roar.damage": 2.0,
+    "ronin_bruma.whirl.damage": 8.0,
+    "coloso_magma.throw.damage": 12.0,
+    "bufon_pirotecnico.maxHealth": 330.0,
+    "ciervo_glacial.roar.damage": 2.0,
+    "oni_taiko.whirl.damage": 8.0,
+    "kitsune_niebla.foxfire.damage": 7.0,
+    "wyvern_tormenta.breath.damage": 3.5,
+    "leviatan.bite.damage": 14.0,
+    "cubo_vacio.cut.damage": 12.0,
+    "tejedora_estrellas.web.damage": 6.0,
+    "leviatan.healthPerPlayer": 230.0,
+    "ofanim.maxHealth": 300.0,
+    "ronin_bruma.maxHealth": 280.0,
+    "leviatan.tailwhip.damage": 12.0,
+    "ofanim.rain.damage": 6.0,
+    "monje_vacio.minDamageShare": 10.0,
+    "wyvern_tormenta.swipe.damage": 10.0,
+    "serafin_caido.roar.damage": 2.0,
+    "bufon_pirotecnico.volley.damage": 8.0,
+    "coloso_magma.minDamageShare": 10.0,
+    "custodio_inmovil.slash.damage": 12.0,
+    "cubo_vacio.compress.damage": 18.0,
+    "bufon_pirotecnico.rain.damage": 8.0,
+    "coloso_magma.eruption.damage": 10.0,
+    "asura_choque.riposte.damage": 16.0,
+    "monje_vacio.lift.damage": 12.0,
+    "asura_choque.quake.damage": 14.0,
+    "asura_choque.crescent.damage": 12.0,
+    "salamandra_reina.bite.damage": 14.0,
+    "bufon_pirotecnico.minDamageShare": 10.0,
+    "serafin_caido.summonDamageMult": 1.0,
+    "salamandra_reina.breath.damage": 4.0,
+    "mantis_orquidea.minDamageShare": 10.0,
+    "serafin_caido.sweep.damage": 12.0,
+    "tejedora_estrellas.spin.damage": 11.0,
+    "monje_vacio.well.damage": 4.0,
+    "cubo_vacio.healthPerPlayer": 200.0,
+    "leviatan.orbs.damage": 10.0,
+    "monje_vacio.meteor.damage": 10.0,
+    "kitsune_niebla.copies.damage": 9.0,
+    "dama_ventisca.maxHealth": 300.0,
+    "pangolin_sismico.minDamageShare": 10.0,
+    "kitsune_niebla.healthPerPlayer": 200.0,
+    "custodio_inmovil.minDamageShare": 10.0,
+    "custodio_inmovil.maxHealth": 300.0,
+    "bufon_pirotecnico.kick.damage": 12.0,
+    "wyvern_tormenta.bite.damage": 13.0,
+    "pangolin_sismico.wave.damage": 9.0,
+    "wyvern_tormenta.feathers.damage": 7.0,
+    "salamandra_reina.dive.damage": 14.0,
+    "ciervo_glacial.breath.damage": 3.0,
+    "custodio_inmovil.lunge.damage": 15.0,
+    "cubo_vacio.minDamageShare": 10.0,
+    "pangolin_sismico.roll.damage": 15.0
+  },
+  "bossRewards": {
+    "pangolin_sismico": [
+      {
+        "item": "spmovesets:orbe_zyra",
+        "count": 1,
+        "chance": 40.0
+      },
+      {
+        "item": "spmovesets:pulseras_choque",
+        "count": 1,
+        "chance": 3.0
+      }
+    ],
+    "custodio_inmovil": [
+      {
+        "item": "spmovesets:orbe_ope",
+        "count": 1,
+        "chance": 40.0
+      },
+      {
+        "item": "spmovesets:nodachi_cirujano",
+        "count": 1,
+        "chance": 3.0
+      }
+    ],
+    "ciervo_glacial": [
+      {
+        "item": "spmovesets:orbe_nowy",
+        "count": 1,
+        "chance": 40.0
+      },
+      {
+        "item": "spmovesets:lanza_glacial",
+        "count": 1,
+        "chance": 3.0
+      }
+    ],
+    "tejedora_estrellas": [
+      {
+        "item": "spmovesets:orbe_nita",
+        "count": 1,
+        "chance": 40.0
+      },
+      {
+        "item": "spmovesets:aro_zodiacal",
+        "count": 1,
+        "chance": 3.0
+      }
+    ],
+    "oni_taiko": [
+      {
+        "item": "spmovesets:orbe_sonna",
+        "count": 1,
+        "chance": 40.0
+      },
+      {
+        "item": "spmovesets:cuchillas_festival",
+        "count": 1,
+        "chance": 3.0
+      }
+    ],
+    "cubo_vacio": [
+      {
+        "item": "spmovesets:orbe_ope",
+        "count": 1,
+        "chance": 40.0
+      },
+      {
+        "item": "spmovesets:nodachi_cirujano",
+        "count": 1,
+        "chance": 3.0
+      }
+    ],
+    "serafin_caido": [
+      {
+        "item": "spmovesets:orbe_goddy",
+        "count": 1,
+        "chance": 40.0
+      },
+      {
+        "item": "spmovesets:lanza_serafin",
+        "count": 1,
+        "chance": 3.0
+      }
+    ],
+    "ronin_bruma": [
+      {
+        "item": "spmovesets:orbe_nebu",
+        "count": 1,
+        "chance": 40.0
+      },
+      {
+        "item": "spmovesets:katana_niebla",
+        "count": 1,
+        "chance": 3.0
+      }
+    ],
+    "leviatan": [
+      {
+        "item": "spmovesets:orbe_nita",
+        "count": 1,
+        "chance": 40.0
+      },
+      {
+        "item": "spmovesets:aro_zodiacal",
+        "count": 1,
+        "chance": 3.0
+      }
+    ],
+    "mantis_orquidea": [
+      {
+        "item": "spmovesets:orbe_vita",
+        "count": 1,
+        "chance": 40.0
+      },
+      {
+        "item": "spmovesets:baculo_arbol",
+        "count": 1,
+        "chance": 3.0
+      }
+    ],
+    "kitsune_niebla": [
+      {
+        "item": "spmovesets:orbe_nebu",
+        "count": 1,
+        "chance": 40.0
+      },
+      {
+        "item": "spmovesets:katana_niebla",
+        "count": 1,
+        "chance": 3.0
+      }
+    ],
+    "dama_ventisca": [
+      {
+        "item": "spmovesets:orbe_nowy",
+        "count": 1,
+        "chance": 40.0
+      },
+      {
+        "item": "spmovesets:lanza_glacial",
+        "count": 1,
+        "chance": 3.0
+      }
+    ],
+    "rey_liche": [
+      {
+        "item": "spmovesets:orbe_darky",
+        "count": 1,
+        "chance": 40.0
+      },
+      {
+        "item": "spmovesets:guadana_heraldo",
+        "count": 1,
+        "chance": 3.0
+      }
+    ],
+    "bufon_pirotecnico": [
+      {
+        "item": "spmovesets:orbe_sonna",
+        "count": 1,
+        "chance": 40.0
+      },
+      {
+        "item": "spmovesets:cuchillas_festival",
+        "count": 1,
+        "chance": 3.0
+      }
+    ],
+    "salamandra_reina": [
+      {
+        "item": "spmovesets:orbe_pyro",
+        "count": 1,
+        "chance": 40.0
+      },
+      {
+        "item": "spmovesets:colmillo_salamandra",
+        "count": 1,
+        "chance": 3.0
+      }
+    ],
+    "asura_choque": [
+      {
+        "item": "spmovesets:orbe_zyra",
+        "count": 1,
+        "chance": 40.0
+      },
+      {
+        "item": "spmovesets:pulseras_choque",
+        "count": 1,
+        "chance": 3.0
+      }
+    ],
+    "wyvern_tormenta": [
+      {
+        "item": "spmovesets:orbe_lectro",
+        "count": 1,
+        "chance": 40.0
+      },
+      {
+        "item": "spmovesets:baston_tesla",
+        "count": 1,
+        "chance": 3.0
+      }
+    ],
+    "coloso_magma": [
+      {
+        "item": "spmovesets:orbe_pyro",
+        "count": 1,
+        "chance": 40.0
+      },
+      {
+        "item": "spmovesets:colmillo_salamandra",
+        "count": 1,
+        "chance": 3.0
+      }
+    ],
+    "monje_vacio": [
+      {
+        "item": "spmovesets:orbe_atsu",
+        "count": 1,
+        "chance": 40.0
+      },
+      {
+        "item": "spmovesets:mazo_gravitatorio",
+        "count": 1,
+        "chance": 3.0
+      }
+    ],
+    "ent_ancestral": [
+      {
+        "item": "spmovesets:orbe_vita",
+        "count": 1,
+        "chance": 40.0
+      },
+      {
+        "item": "spmovesets:baculo_arbol",
+        "count": 1,
+        "chance": 3.0
+      }
+    ],
+    "ofanim": [
+      {
+        "item": "spmovesets:orbe_goddy",
+        "count": 1,
+        "chance": 40.0
+      },
+      {
+        "item": "spmovesets:lanza_serafin",
+        "count": 1,
+        "chance": 3.0
+      }
+    ]
+  },
+  "bossRewardsFactory": {
+    "coloso_magma": [
+      "spmovesets:orbe_pyro",
+      "spmovesets:colmillo_salamandra"
+    ],
+    "salamandra_reina": [
+      "spmovesets:orbe_pyro",
+      "spmovesets:colmillo_salamandra"
+    ],
+    "ciervo_glacial": [
+      "spmovesets:orbe_nowy",
+      "spmovesets:lanza_glacial"
+    ],
+    "dama_ventisca": [
+      "spmovesets:orbe_nowy",
+      "spmovesets:lanza_glacial"
+    ],
+    "asura_choque": [
+      "spmovesets:orbe_zyra",
+      "spmovesets:pulseras_choque"
+    ],
+    "ronin_bruma": [
+      "spmovesets:orbe_nebu",
+      "spmovesets:katana_niebla"
+    ],
+    "serafin_caido": [
+      "spmovesets:orbe_goddy",
+      "spmovesets:lanza_serafin"
+    ],
+    "ofanim": [
+      "spmovesets:orbe_goddy",
+      "spmovesets:lanza_serafin"
+    ],
+    "leviatan": [
+      "spmovesets:orbe_nita",
+      "spmovesets:aro_zodiacal"
+    ],
+    "tejedora_estrellas": [
+      "spmovesets:orbe_nita",
+      "spmovesets:aro_zodiacal"
+    ],
+    "rey_liche": [
+      "spmovesets:orbe_darky",
+      "spmovesets:guadana_heraldo"
+    ],
+    "wyvern_tormenta": [
+      "spmovesets:orbe_lectro",
+      "spmovesets:baston_tesla"
+    ],
+    "monje_vacio": [
+      "spmovesets:orbe_atsu",
+      "spmovesets:mazo_gravitatorio"
+    ],
+    "oni_taiko": [
+      "spmovesets:orbe_sonna",
+      "spmovesets:cuchillas_festival"
+    ],
+    "bufon_pirotecnico": [
+      "spmovesets:orbe_sonna",
+      "spmovesets:cuchillas_festival"
+    ],
+    "kitsune_niebla": [
+      "spmovesets:orbe_nebu",
+      "spmovesets:katana_niebla"
+    ],
+    "custodio_inmovil": [
+      "spmovesets:orbe_ope",
+      "spmovesets:nodachi_cirujano"
+    ],
+    "ent_ancestral": [
+      "spmovesets:orbe_vita",
+      "spmovesets:baculo_arbol"
+    ],
+    "mantis_orquidea": [
+      "spmovesets:orbe_vita",
+      "spmovesets:baculo_arbol"
+    ],
+    "pangolin_sismico": [
+      "spmovesets:orbe_zyra",
+      "spmovesets:pulseras_choque"
+    ],
+    "cubo_vacio": [
+      "spmovesets:orbe_ope",
+      "spmovesets:nodachi_cirujano"
+    ]
+  },
+  "factory": {
+    "pyro.d.Ab1": 8.0,
+    "pyro.d.Ab3": 5.0,
+    "pyro.d.Ab4": 6.0,
+    "pyro.d.Ab5": 5.0,
+    "pyro.d.Ab6": 6.0,
+    "pyro.d.Ab6_shift": 4.0,
+    "pyro.d.Ab7": 1.1,
+    "pyro.d.Ab2": 5.0,
+    "pyro.c.Ab1": 800.0,
+    "pyro.c.Ab2": 900.0,
+    "pyro.c.Ab3": 700.0,
+    "pyro.c.Ab4": 800.0,
+    "pyro.c.Ab5": 840.0,
+    "pyro.c.Ab6": 800.0,
+    "pyro.c.Ab6_shift": 1000.0,
+    "pyro.c.Ab7": 3000.0,
+    "nebu.d.Ab1": 1.0,
+    "nebu.d.Ab2": 4.0,
+    "nebu.d.Ab3": 8.0,
+    "nebu.d.Ab4_rafaga": 1.0,
+    "nebu.d.Ab5_eco": 1.5,
+    "nebu.d.Ab5_estallido": 4.0,
+    "nebu.d.(sin usar 6)": 8.0,
+    "nebu.d.Ab6_tajo_final": 18.0,
+    "nebu.c.Ab1": 800.0,
+    "nebu.c.Ab2": 600.0,
+    "nebu.c.Ab3": 800.0,
+    "nebu.c.Ab3_shift": 400.0,
+    "nebu.c.Ab4": 900.0,
+    "nebu.c.Ab5": 1000.0,
+    "nebu.c.Ab6": 3000.0,
+    "lectro.d.Ab1": 8.0,
+    "lectro.d.Ab2": 5.5,
+    "lectro.d.Ab2_shift": 7.5,
+    "lectro.d.Ab3": 3.0,
+    "lectro.d.Ab4": 0.5,
+    "lectro.d.Ab5": 1.0,
+    "lectro.d.Ab6": 8.0,
+    "lectro.c.Ab1": 800.0,
+    "lectro.c.Ab2": 900.0,
+    "lectro.c.Ab2_shift": 760.0,
+    "lectro.c.Ab3": 800.0,
+    "lectro.c.Ab4": 840.0,
+    "lectro.c.Ab5": 1100.0,
+    "lectro.c.Ab6": 3000.0,
+    "ice.d.Ab1": 7.3,
+    "ice.d.Ab2": 7.0,
+    "ice.d.Ab2_shift": 5.0,
+    "ice.d.Ab3": 4.0,
+    "ice.d.Ab4": 8.0,
+    "ice.d.Ab5_y_Ab6": 4.5,
+    "ice.d.Ab7": 6.0,
+    "ice.c.Ab1": 800.0,
+    "ice.c.Ab2": 760.0,
+    "ice.c.Ab2_shift": 600.0,
+    "ice.c.Ab3": 840.0,
+    "ice.c.Ab4": 800.0,
+    "ice.c.Ab5": 900.0,
+    "ice.c.Ab6": 1000.0,
+    "ice.c.Ab7": 2400.0,
+    "nita.d.Ab1": 8.0,
+    "nita.d.Ab2": 7.0,
+    "nita.d.Ab3_shift": 7.0,
+    "nita.d.Ab4": 5.0,
+    "nita.d.Ab6": 5.0,
+    "nita.d.Ab5": 5.0,
+    "nita.d.Ab7": 3.0,
+    "nita.c.Ab1": 840.0,
+    "nita.c.Ab2": 700.0,
+    "nita.c.Ab6": 900.0,
+    "nita.c.Ab4": 660.0,
+    "nita.c.Ab5": 800.0,
+    "nita.c.Ab5_shift": 1100.0,
+    "nita.c.Ab3_shift": 700.0,
+    "nita.c.Ab7": 3000.0,
+    "atsu.d.Ab1": 6.0,
+    "atsu.d.Ab2": 9.0,
+    "atsu.d.Ab3": 3.0,
+    "atsu.d.Ab5": 12.0,
+    "atsu.d.Ab3_entrada": 5.0,
+    "atsu.d.Ab6": 2.5,
+    "atsu.c.Ab1": 700.0,
+    "atsu.c.Ab2": 800.0,
+    "atsu.c.Ab3": 1000.0,
+    "atsu.c.Ab3_shift": 400.0,
+    "atsu.c.Ab4": 900.0,
+    "atsu.c.Ab5": 1000.0,
+    "atsu.c.Ab6": 3400.0,
+    "shock.d.Ab1": 3.0,
+    "shock.d.Ab2": 0.8,
+    "shock.d.Ab3": 8.0,
+    "shock.d.Ab4": 5.0,
+    "shock.d.Ab5": 6.0,
+    "shock.d.Ab6": 1.0,
+    "shock.c.Ab1": 900.0,
+    "shock.c.Ab2": 1000.0,
+    "shock.c.Ab3": 900.0,
+    "shock.c.Ab4": 900.0,
+    "shock.c.Ab5": 1100.0,
+    "shock.c.Ab6": 3600.0,
+    "vita.d.Ab2": 2.0,
+    "vita.d.Ab4": 8.0,
+    "vita.d.Ab5": 1.5,
+    "vita.d.Ab6": 5.0,
+    "vita.d.Ab2_shift": 5.0,
+    "vita.d.Ab3": 4.0,
+    "vita.d.Ab3_shift": 5.0,
+    "vita.d.Ab4_shift": 6.0,
+    "vita.c.Ab1": 700.0,
+    "vita.c.Ab2": 800.0,
+    "vita.c.Ab3": 900.0,
+    "vita.c.Ab4": 1000.0,
+    "vita.c.Ab5": 900.0,
+    "vita.c.Ab6": 3000.0,
+    "goddy.d.Ab1": 8.0,
+    "goddy.d.Ab2": 7.0,
+    "goddy.d.Ab3": 4.0,
+    "goddy.d.Ab4": 7.0,
+    "goddy.d.Ab5": 5.0,
+    "goddy.d.Ab6": 5.0,
+    "goddy.d.Ab7": 1.5,
+    "goddy.d.garras": 0.5,
+    "goddy.d.garras_mazazo": 0.7,
+    "goddy.d.garras_hemorragia": 0.5,
+    "goddy.d.arremetida": 1.5,
+    "goddy.d.demonio_carga": 20.0,
+    "goddy.d.demonio_umbral": 50.0,
+    "goddy.d.demonio_gasto": 40.0,
+    "goddy.d.mano_dios": 18.0,
+    "goddy.d.Ab8": 2.0,
+    "goddy.d.Ab9": 6.0,
+    "goddy.d.Ab10": 5.0,
+    "goddy.c.Ab1": 700.0,
+    "goddy.c.Ab2": 1000.0,
+    "goddy.c.Ab3": 900.0,
+    "goddy.c.Ab4": 800.0,
+    "goddy.c.Ab5": 800.0,
+    "goddy.c.Ab6": 1200.0,
+    "goddy.c.Ab7": 1600.0,
+    "goddy.c.garras": 10.0,
+    "goddy.c.arremetida": 50.0,
+    "goddy.c.demonio": 80.0,
+    "goddy.c.mano_dios": 3000.0,
+    "goddy.c.Ab8": 100.0,
+    "goddy.c.Ab9": 60.0,
+    "goddy.c.Ab10": 140.0,
+    "summoner.d.Ab2": 2.0,
+    "summoner.d.Ab4": 0.5,
+    "summoner.d.Ab5": 7.0,
+    "summoner.d.Ab1": 2.0,
+    "summoner.d.Ab6": 3.5,
+    "summoner.d.Ab7": 3.5,
+    "summoner.c.Ab1": 940.0,
+    "summoner.c.Ab2": 700.0,
+    "summoner.c.Ab3": 800.0,
+    "summoner.c.Ab4": 900.0,
+    "summoner.c.Ab5": 900.0,
+    "summoner.c.Ab6": 1100.0,
+    "summoner.c.Ab7": 3600.0,
+    "sonna.d.Ab1": 5.0,
+    "sonna.d.Ab2": 5.0,
+    "sonna.d.Ab3": 6.0,
+    "sonna.d.Ab4": 5.0,
+    "sonna.d.Ab5": 4.0,
+    "sonna.d.Ab6_shift": 4.0,
+    "sonna.d.Ab7": 5.0,
+    "sonna.c.Ab1": 900.0,
+    "sonna.c.Ab2": 900.0,
+    "sonna.c.Ab3": 800.0,
+    "sonna.c.Ab4": 860.0,
+    "sonna.c.Ab5": 820.0,
+    "sonna.c.Ab6": 940.0,
+    "sonna.c.Ab6_shift": 940.0,
+    "sonna.c.Ab7": 3000.0,
+    "ope.d.Ab2": 6.0,
+    "ope.d.Ab2_launch": 8.0,
+    "ope.d.Ab4": 5.0,
+    "ope.d.Ab5": 7.0,
+    "ope.d.Ab6": 6.0,
+    "ope.d.Ab7": 7.0,
+    "ope.c.Ab1": 600.0,
+    "ope.c.Ab2": 700.0,
+    "ope.c.Ab3": 160.0,
+    "ope.c.Ab4": 740.0,
+    "ope.c.Ab5": 600.0,
+    "ope.c.Ab6": 800.0,
+    "ope.c.Ab7": 3200.0,
+    "armas.d.colmillo": 6.0,
+    "armas.d.colmillo_brasas": 6.0,
+    "armas.d.colmillo_tornado": 2.0,
+    "armas.d.guadana": 6.0,
+    "armas.d.guadana_siega": 7.0,
+    "armas.d.guadana_alma": 2.0,
+    "armas.d.lanza": 6.0,
+    "armas.d.lanza_gracia": 4.0,
+    "armas.d.lanza_cura": 3.0,
+    "armas.d.lanza_impacto": 8.0,
+    "armas.d.lanza_pilar": 3.0,
+    "armas.d.glacial": 6.0,
+    "armas.d.glacial_escarcha": 3.0,
+    "armas.d.glacial_pinchos": 9.0,
+    "armas.d.glacial_area": 6.0,
+    "armas.d.pulseras": 5.0,
+    "armas.d.pulseras_onda": 6.0,
+    "armas.d.baston": 6.0,
+    "armas.d.baston_paso": 7.0,
+    "armas.d.katana": 6.0,
+    "armas.d.katana_paso": 9.0,
+    "armas.d.mazo": 7.0,
+    "armas.d.mazo_peso": 6.0,
+    "armas.d.mazo_ingravidez": 3.0,
+    "armas.d.nodachi": 6.0,
+    "armas.d.nodachi_piezas": 5.0,
+    "armas.d.nodachi_corte": 1.5,
+    "armas.d.nodachi_final": 6.0,
+    "armas.d.cuchillas": 5.0,
+    "armas.d.cuchillas_compas": 6.0,
+    "armas.d.cuchillas_corte": 2.0,
+    "armas.d.cuchillas_bomba": 5.0,
+    "armas.d.aro": 6.0,
+    "armas.d.aro_linea": 2.0,
+    "armas.d.aro_estallido": 5.0,
+    "armas.d.aro_orbita": 5.0,
+    "armas.d.baculo": 6.0,
+    "armas.d.baculo_cura": 1.0,
+    "armas.d.baculo_goblin": 25.0,
+    "armas.d.baculo_raices": 4.0,
+    "armas.c.colmillo_tornado": 240.0,
+    "armas.c.guadana_siega": 280.0,
+    "armas.c.lanza_lanzamiento": 240.0,
+    "armas.c.glacial_lanzamiento": 200.0,
+    "armas.c.pulseras_onda": 200.0,
+    "armas.c.baston_paso": 160.0,
+    "armas.c.katana_paso": 180.0,
+    "armas.c.mazo_ingravidez": 200.0,
+    "armas.c.nodachi_impulso": 200.0,
+    "armas.c.cuchillas_remolino": 240.0,
+    "armas.c.aro_orbita": 200.0,
+    "armas.c.baculo_raices": 240.0
+  },
+  "gacha": {
+    "NITA": 0.25,
+    "GODDY": 0.25,
+    "NOWY": 1.5,
+    "LECTRO": 3.0,
+    "NEBU": 3.0,
+    "PYRO": 1.5,
+    "DARKY": 1.5,
+    "ZYRA": 3.0,
+    "ATSU": 3.0,
+    "VITA": 3.0,
+    "SONNA": 1.5,
+    "OPE": 1.5
+  },
+  "gachaFragmentChance": 70.0,
+  "fruitsEnabled": {
+    "NITA": true,
+    "GODDY": true,
+    "NOWY": true,
+    "LECTRO": true,
+    "NEBU": true,
+    "PYRO": true,
+    "DARKY": true,
+    "ZYRA": true,
+    "ATSU": true,
+    "VITA": true,
+    "SONNA": true,
+    "OPE": true
+  },
+  "dodge": {
+    "charges": 2.0,
+    "rechargeSeconds": 4.0,
+    "perfectBonusPercent": 30.0
+  }
+}

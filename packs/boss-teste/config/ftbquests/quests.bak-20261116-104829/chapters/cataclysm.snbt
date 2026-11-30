@@ -1,0 +1,742 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cataclysm"
+	group: "486134B48CA6D75C"
+	id: "6CEF4E641C522675"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "56AB9013FAD13BDA"
+			rewards: [{
+				id: "57C74A798E5C2D06"
+				item: "minecraft:apple"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "4661BCB41F2BE391"
+					type: "item"
+				}
+				{
+					id: "0794292B29789240"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "64F2078E3021144F"
+			rewards: [{
+				id: "0B37B03338C30025"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "3FD40F6678A41B69"
+				type: "kill"
+				value: 100L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3C7920931B2AE3FA"
+			rewards: [{
+				id: "4D2EF9E9CCC3E64F"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "692B50044B32E0FB"
+				type: "kill"
+				value: 100L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "498F5924F872B829"
+			rewards: [{
+				id: "5808CFF2B0224918"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "568A34C599B1A465"
+				type: "kill"
+				value: 100L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "616044A6D74EFE2C"
+			rewards: [{
+				id: "0D7BE7FD0CA09D9F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "7709DD9B147B8153"
+				type: "kill"
+				value: 100L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "37FE9798CD0DC01F"
+			rewards: [{
+				id: "60D65AC875F1030B"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "7E6E9501DD2075BC"
+					type: "item"
+				}
+				{
+					id: "3794947BAFF2D73F"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "0371F379AB129173"
+			rewards: [{
+				id: "7F0D25E9D5A023A3"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "0D057F5BD701E1D0"
+					type: "item"
+				}
+				{
+					id: "768FCB209E823FEC"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "205CFCF1C57B8F51"
+			rewards: [{
+				id: "3D477D3BF11B1FA1"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "07EC592C8B8DCCE3"
+				type: "kill"
+				value: 100L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3BD2B5B1EF452E19"
+			rewards: [{
+				id: "73DCB858D3DFA8BA"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "7FBBBC54848C30BD"
+				type: "kill"
+				value: 100L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "166E5CFAD4B51CE0"
+			rewards: [{
+				id: "045F1EB6A8D0CF78"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "03B2502C11DB74A7"
+					type: "item"
+				}
+				{
+					id: "38D5978ECAEA4D87"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "750ACE7ACCFC82F6"
+			rewards: [{
+				id: "7A51D079A2E41CB2"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "0C94102869BDCD28"
+				type: "kill"
+				value: 100L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "464BBB91D548C34D"
+			rewards: [{
+				id: "4F6CF7BA8FBCFA0D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "7B0304ADB747CE97"
+				type: "kill"
+				value: 100L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "79033A51F4E7B595"
+			rewards: [{
+				id: "466078AA532FA872"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "64559D90692ED4B3"
+					type: "item"
+				}
+				{
+					id: "4250701504FC1887"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5089CC713550A93F"
+			rewards: [{
+				id: "2BE5C86D5F12B5DA"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "29159DA7A26CAD58"
+					type: "item"
+				}
+				{
+					id: "240E978D7B34DE84"
+					type: "item"
+				}
+				{
+					id: "128AE79E0847025A"
+					type: "item"
+				}
+				{
+					id: "5B30A5EAB1D9103B"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1DDEBFB2824B1CDD"
+			rewards: [{
+				id: "5E55E33ABB94B1B7"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "09192D596626D28F"
+					type: "item"
+				}
+				{
+					id: "1B7FF3C2D71ACB82"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3E2865AEAA3DFB30"
+			rewards: [{
+				id: "7FD1156D7231D663"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "0FFB4D7B0D6A4928"
+				type: "kill"
+				value: 100L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "465A4526C58705BF"
+			rewards: [{
+				id: "7E69B71237716D8F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "0FCC774565EE5C6B"
+				type: "kill"
+				value: 100L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4ECEF3B9C027FEFD"
+			rewards: [{
+				id: "09B19C6694E139DC"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "3A3F08AB26289073"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "148BB28FE5C34A68"
+			rewards: [{
+				id: "1D9D7CDA78EFC383"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "6D57E509C68DE16D"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "17D62ACF6C4FC15E"
+			rewards: [{
+				id: "4028BDFD5C6072D2"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "268CD5D5F85CFC99"
+					type: "item"
+				}
+				{
+					id: "0A4096AD1D752611"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4B81A81E22C9CEDE"
+			rewards: [{
+				id: "3C9AB6D677F1B38D"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "0D847D0123B58084"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "00CF2B38F824F2BA"
+			rewards: [{
+				id: "5B592DA9DD4CA06B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "1A6C85C05082CE7C"
+				type: "kill"
+				value: 100L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "57C4E3E513F52250"
+			rewards: [{
+				id: "6E55F84F722869D9"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "5C1244A48E570F23"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "748790745FB3C31B"
+			rewards: [{
+				id: "302BBAD8B0329C08"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "2131F8E1FE35EEB9"
+					type: "item"
+				}
+				{
+					id: "24F637F4C7D7A506"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6B3409E653035BE0"
+			rewards: [{
+				id: "56FBF7DCE605DAD4"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "492549D2DEC659D5"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6ACF941E33D8673E"
+			rewards: [{
+				id: "01AA6BD2D1E09B86"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "65695382A2DE5C21"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "271C036BE8D85843"
+			rewards: [{
+				id: "57837431200FA738"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "7154D9B8B9F0426D"
+				type: "kill"
+				value: 100L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7AB33679E8F992FD"
+			rewards: [{
+				id: "676482B327FE16DF"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "7B55F5E77F9830D8"
+				type: "kill"
+				value: 100L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "65395D14D670A02E"
+			rewards: [{
+				id: "2A145405F91185A5"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "4DCE83FDAED3C357"
+				type: "kill"
+				value: 100L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "15EB004D270E9343"
+			rewards: [{
+				id: "3C3B5A75DFE7F7D5"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "3B5AE9DF8D13FA6D"
+					type: "item"
+				}
+				{
+					id: "52D438FF424342B0"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7B6D50B860845010"
+			rewards: [{
+				id: "470D232F02814268"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "3C61EF53A5CC8234"
+					type: "item"
+				}
+				{
+					id: "4E3B0C4485BCB22B"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "10941521782113D5"
+			rewards: [{
+				id: "1A177FAEA83D0AB6"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "37668C7EAA283394"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "296971BAA23921D7"
+			rewards: [{
+				id: "2E84A475439B2EE3"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "66E5FC58F5BE27FF"
+				type: "kill"
+				value: 100L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3BB2353DEED19F10"
+			rewards: [{
+				id: "77FC90DD34DE7C06"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "2942DE154C77B355"
+				type: "kill"
+				value: 100L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "671B23ACC71D7F03"
+			rewards: [{
+				id: "39F482AA89F6BD5F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "6F8D71FD4E69282A"
+				type: "kill"
+				value: 100L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5219925353665B8D"
+			rewards: [{
+				id: "00EFB0682A2E0989"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "2C1091663050746C"
+					type: "item"
+				}
+				{
+					id: "6FB02E2BCC2528FB"
+					item: "cataclysm:cursium_chestplate"
+					type: "item"
+				}
+				{
+					id: "7DD36AFD24B231E4"
+					type: "item"
+				}
+				{
+					id: "60D96399E3003CD8"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "509BD8C205F2BACD"
+			rewards: [{
+				id: "78F5923DEF4C2015"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					entity: "minecraft:zombie"
+					id: "3DDA6D15A868CC77"
+					type: "kill"
+					value: 100L
+				}
+				{
+					entity: "minecraft:zombie"
+					id: "2F546C1925DEA257"
+					type: "kill"
+					value: 100L
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "07CD473FFFB40AB8"
+			rewards: [{
+				id: "36901D35C3A48A38"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "3FF6F82834C8BA6E"
+				type: "kill"
+				value: 100L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6E878EE2445CA8F0"
+			rewards: [{
+				id: "7F28A90ACC2EFD81"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "3AC6108883D55654"
+					type: "item"
+				}
+				{
+					id: "124F63764D0179FA"
+					type: "item"
+				}
+				{
+					id: "796DB5572A00A24D"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "256EF24564B41AFD"
+			rewards: [{
+				id: "7F5703905A37270F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [
+				{
+					id: "2463997E443843F7"
+					type: "item"
+				}
+				{
+					id: "1484B175B332BBEC"
+					type: "item"
+				}
+				{
+					id: "52AEA569A8D80669"
+					type: "item"
+				}
+				{
+					id: "3C87D32A7960220E"
+					type: "item"
+				}
+				{
+					id: "30CDC37C75C8B19F"
+					type: "item"
+				}
+				{
+					id: "7672182FDB34CFFA"
+					type: "item"
+				}
+				{
+					id: "7971DA5F19401EAE"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

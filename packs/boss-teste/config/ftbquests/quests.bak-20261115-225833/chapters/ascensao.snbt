@@ -1,0 +1,271 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ascensao"
+	group: ""
+	icon: "minecraft:nether_star"
+	id: "51FA49504AF90543"
+	order_index: 17
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"417F0458F822C05C"
+				"360D7345251E9AE8"
+				"65A8F7A161CF4ACB"
+				"3F7357687C6099B5"
+				"0CAF0D0C175AA61A"
+				"43C2D5943974293E"
+				"5F7D71A0CCD92CB0"
+				"4A61EFBA854E1699"
+				"335B28F7243E7136"
+				"11E41EC5172C4C25"
+			]
+			description: [
+				"Você completou o objetivo final de &6todos os 17 capítulos&r."
+				""
+				"Falta uma coisa."
+			]
+			icon: "minecraft:end_crystal"
+			id: "4FC78E3B82C5779C"
+			rewards: [{
+				id: "41E8FFAA53E9A007"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "6CDCD2D4E7F9F7AF"
+				type: "checkmark"
+			}]
+			title: "O Portão"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1059FBD04884CDCF"
+			rewards: [{
+				id: "31FCBD737845AD79"
+				type: "xp_levels"
+				xp_levels: 50
+			}]
+			tasks: [
+				{
+					count: 32L
+					id: "416DF1C8014C2EDD"
+					item: "mekanism:pellet_antimatter"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "3062B9C56C93E874"
+					item: "advanced_ae:quantum_core"
+					type: "item"
+				}
+				{
+					count: 72L
+					id: "1209C67110B58C13"
+					item: "powah:reactor_nitro"
+					type: "item"
+				}
+			]
+			title: "Ápice Tecnológico"
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			id: "52C04359F4144154"
+			rewards: [{
+				id: "4DCF96776D22DAB7"
+				type: "xp_levels"
+				xp_levels: 50
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "28FA259DD6B32C0B"
+					item: "ars_nouveau:wilden_tribute"
+					type: "item"
+				}
+				{
+					id: "550E6E52BA396A14"
+					item: "irons_spellbooks:dead_king_phylactery"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5AEA9EFCA507F4D0"
+					item: "forbidden_arcanus:eternal_stella"
+					type: "item"
+				}
+			]
+			title: "Ápice Arcano"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "519E08F245D6863D"
+			rewards: [{
+				id: "1518689803AE1EDC"
+				type: "xp_levels"
+				xp_levels: 50
+			}]
+			tasks: [
+				{
+					count: 2L
+					id: "625070A9A8422426"
+					item: "cataclysm:void_core"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "2995F033DB4A0F04"
+					item: "cataclysm:ignitium_ingot"
+					type: "item"
+				}
+				{
+					id: "483B3B2F3572725A"
+					item: "minecraft:dragon_egg"
+					type: "item"
+				}
+			]
+			title: "Ápice da Aventura"
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"1059FBD04884CDCF"
+				"519E08F245D6863D"
+			]
+			description: [
+				"&6&lO OBJETIVO FINAL DO MODPACK&r"
+				""
+				"Como a &6ATM Star&r: um sacrifício de tudo que você conquistou em cada mod."
+				""
+				"&cATENÇÃO: estes itens SÃO consumidos ao entregar!&r"
+			]
+			icon: "minecraft:nether_star"
+			id: "5F8310E22611B4FA"
+			rewards: [
+				{
+					id: "206E1F1238176D65"
+					type: "xp_levels"
+					xp_levels: 1000
+				}
+				{
+					count: 8
+					id: "1A168E35552F400B"
+					item: "minecraft:beacon"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "0B13981C804996C4"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "616CD1F54B0EA2C2"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 3.0d
+			subtitle: "O fim de tudo"
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "4341E11012A3A4DB"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "7CBEFFF892432937"
+					item: "minecraft:dragon_egg"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "4918E89FACB1D3A4"
+					item: "mekanism:pellet_antimatter"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "08694FAE1A65697A"
+					item: "advanced_ae:quantum_alloy_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "78A34317419BD2CC"
+					item: "powah:nitro_crystal_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "72252E8A7DB31395"
+					item: "mysticalagradditions:insanium_ingot_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "5638DD86BC70850C"
+					item: "ars_nouveau:wilden_tribute"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "080F1A8860ABB84A"
+					item: "forbidden_arcanus:eternal_stella"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "0705DD485BE4612F"
+					item: "cataclysm:ignitium_ingot"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "4B7EFF3CFB6F3681"
+					item: "cataclysm:cursium_ingot"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "779F17234A7EA137"
+					item: "create:precision_mechanism"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "0C250F8CC9D795B2"
+					item: "ad_astra:calorite_block"
+					type: "item"
+				}
+			]
+			title: "&6&l✦ Estrela da Ascensão ✦"
+			x: 7.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["O desafio final: domine todos os mods."]
+	title: "&6&lAscensão"
+}

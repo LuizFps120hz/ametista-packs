@@ -1,0 +1,13 @@
+{
+	id: "165D9A984F2FE917"
+	loot_size: 1
+	order_index: 19
+	rewards: [
+		{ item: "artifacts:crystal_heart" }
+		{ item: "artifacts:cloud_in_a_bottle" }
+		{ item: "artifacts:universal_attractor" }
+		{ item: "celestial_artifacts:angel_heart" }
+		{ count: 8, item: "relics:relic_experience_bottle" }
+	]
+	title: "Escolha uma recompensa"
+}
