@@ -964,3 +964,7 @@ metafile = true
 file = "mods/xaeroworldmap-forge-1.20.1-1.47.0.pw.toml"
 hash = "c62e6e7ba5df0f6c7500e199d266211c1278eaaae968d33e6d3556a14f252a16"
 metafile = true
+
+[[files]]
+file = "mods/Applied-Mekanistics-1.4.3.jar"
+hash = "e1aafd9c2ae1cab7bb6905ec61718aed41b9f07c05148c9a033e4bb886173d2c"
