@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/createaddition-common.toml"
-hash = "769f83a44bca6e49ceca9ef045d0a495cb842b6f9d94deb06615272ca0a367b2"
-
-[[files]]
 file = "config/fancymenu/assets/abuh/botao_discord.png"
 hash = "1d1060d268522b0c7f5e3e2e442ff30edd67f093e7483defbdf5d2dc432bcc52"
 
@@ -101,26 +97,6 @@ file = "config/fancymenu/user_variables.db"
 hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
 
 [[files]]
-file = "config/geore-client.toml"
-hash = "47b3d7ded98592de5dbff9093f98f5c4b45361e9f64399bfa7b2dae62dc01ca7"
-
-[[files]]
-file = "config/geore-common.toml"
-hash = "1c251eae336cda4b7627662fa20c077e15f5b3a4dd74a102c4bfc106c2905640"
-
-[[files]]
-file = "config/packetfixer.properties"
-hash = "534b22c25eceb4a0e32499dfa7cdc0c83046cfc0de2fd6b4e76717229832a1fd"
-
-[[files]]
-file = "config/twilightforest-client.toml"
-hash = "77e7aacadc5d425ebe3f19b78bb8af526a589134877c8406244a52108c4697a0"
-
-[[files]]
-file = "config/twilightforest-common.toml"
-hash = "ae4d9b6a2f63f37de7630a0bc4333e3ab682a6fa713347dae899ffe512a6b9f5"
-
-[[files]]
 file = "mods/AdvancedAE-1.3.6-1.20.1.pw.toml"
 hash = "54261a48dd848d3bb6d8802561eebcc61cbe2d90e118d261ad03d7eabe8eb596"
 metafile = true
@@ -189,6 +165,10 @@ hash = "066ec766d96f31c2f5de536397bdea4fde7720a30a3e64d793d07cd7037dd9f8"
 metafile = true
 
 [[files]]
+file = "mods/CyclopsCore-1.20.1-1.22.5.jar"
+hash = "9d2c1a8df02be2a4282bd64a39e58a788f3874d5098d53224620051694abe4b4"
+
+[[files]]
 file = "mods/Dungeon Crawl-1.20.1-2.3.15.pw.toml"
 hash = "5eeeaf57bddb99a4c16216c32f7fe605b9622175c190d3a7f13f82fd8ba1df06"
 metafile = true
@@ -202,6 +182,10 @@ metafile = true
 file = "mods/EnderStorage-1.20.1-2.11.0.188-universal.pw.toml"
 hash = "13384b614853482db19726cba9a5af4bbf80ead812f1b9ac783508160ab9afd4"
 metafile = true
+
+[[files]]
+file = "mods/EvilCraft-1.20.1-1.3.7.jar"
+hash = "1ab6d8d94c396a765dd4ac44870ba6d448580b37899a62c1187046d79bd14cbd"
 
 [[files]]
 file = "mods/ExplorersCompass-1.20.1-1.4.0-forge.pw.toml"
@@ -249,11 +233,6 @@ metafile = true
 [[files]]
 file = "mods/ImmediatelyFast-Forge-1.5.5+1.20.4.pw.toml"
 hash = "bab576c81fb6484304d5e7203b0538c3a84f29eb116f1a1ef39771c35c2627ec"
-metafile = true
-
-[[files]]
-file = "mods/ImmersiveUI-FORGE-0.3.0.pw.toml"
-hash = "dda6c12a0566fafd95c24a4c9cce2374694bc47bd93d9a4eaf336029759aaec6"
 metafile = true
 
 [[files]]
@@ -378,6 +357,10 @@ hash = "866a37cfa908bcec6b1452d2da49d6cef6f2748f2838f6f26c643231d55f6df5"
 metafile = true
 
 [[files]]
+file = "mods/abuhbosses-1.0.0.jar"
+hash = "5389031023dbb58ebcb416870d1a80f9274b0fa51e8df48d6383370b653f2470"
+
+[[files]]
 file = "mods/ad_astra-forge-1.20.1-1.15.21.pw.toml"
 hash = "fa64d73bc530734409540cb2dce51ac2a7d3d830ab0b9c7d35169c07c21bd729"
 metafile = true
@@ -399,10 +382,6 @@ metafile = true
 [[files]]
 file = "mods/alltheleaks-1.1.5-1.20.1-forge.jar"
 hash = "8c9a30ac9f4df04fb5067010ef88d7d92e3b510c183080390c4b3c6d8958c0c2"
-
-[[files]]
-file = "mods/apotheosis_amulet_bag-1.20.1-1.0.3.jar"
-hash = "6ff309a9bce1486640df06b4c5b34ca26c1c4d38e2866cad8d9d6e1bc56a668e"
 
 [[files]]
 file = "mods/applied_quantum_inscriber-2.3.3-1.20.1.pw.toml"
@@ -497,17 +476,8 @@ file = "mods/buildinggadgets2-1.0.8.jar"
 hash = "59efb399a4acdb69a01a970b1f1e3c5584495aabc726ff40857ab4aed9372c83"
 
 [[files]]
-file = "mods/caelus-forge-3.2.0+1.20.1.jar"
-hash = "37495445e79df8b30a3a038a0051f3c8aa8447f91a9d0aa0d20baef69dda9368"
-
-[[files]]
 file = "mods/canary-mc1.20.1-0.3.3.pw.toml"
 hash = "b5f50f505b536111381a3ff0074ae8ebc9dcd05f20a2f0c6f8ba15f8a1c61325"
-metafile = true
-
-[[files]]
-file = "mods/carryon-forge-1.20.1-2.1.2.7.pw.toml"
-hash = "0d5a7397228b1d63b7422d83c59425eae144b9f40797711a3807cd9fae23161c"
 metafile = true
 
 [[files]]
@@ -565,18 +535,8 @@ file = "mods/create_chipped-1.1.0-forge-1.20.1.jar"
 hash = "2a0cb8ae0af8c76fd24d97f63000ef66059679bc7c8fca45dce5bbf358b94358"
 
 [[files]]
-file = "mods/createaddition-1.20.1-1.3.3.pw.toml"
-hash = "24ee8a344357560161bb6afaba10803b1c51340044b6b59aff05b36628e9d33a"
-metafile = true
-
-[[files]]
 file = "mods/curios-forge-5.14.1+1.20.1.pw.toml"
 hash = "9abdab10bb9c5c18565da50bc1b2f7e79d320e598a06ae6c75d047b296485a3f"
-metafile = true
-
-[[files]]
-file = "mods/darkdoppelganger-10.1.0-1.20.1.pw.toml"
-hash = "d6dcafb5fbd8d490a29ce964753c2ddda93ee0af24750b295ad3fcd2389be7b6"
 metafile = true
 
 [[files]]
@@ -863,21 +823,6 @@ hash = "c31bccc88b81b8c425976573d9375ebfd305c021dc589aa25813bbb0e2035bb4"
 metafile = true
 
 [[files]]
-file = "mods/pufferfish_unofficial_additions-1.20.1-2.2.4-all.pw.toml"
-hash = "c5d1c47cc1339ec9addc34f0f6ce00319e0ca67ef9ab1a0aa406fab65ac64b13"
-metafile = true
-
-[[files]]
-file = "mods/puffish_attributes-0.8.4-1.20-forge.pw.toml"
-hash = "746435889a879dcfc48fe2cb81a714430212d79f8cf0e5c9c0bfd8b4043ad67a"
-metafile = true
-
-[[files]]
-file = "mods/puffish_skills-0.19.2-1.20-forge.pw.toml"
-hash = "ae84ec15374477b6313cbcce9fa4bdd68eba440728e7353f110248546f9bcf7c"
-metafile = true
-
-[[files]]
 file = "mods/rarcompat-1.20.1-0.5.pw.toml"
 hash = "57cc0dc4839232d83b6e3d3be0bd47c6052c2a16028b368c6077f9351c2d814e"
 metafile = true
@@ -915,10 +860,6 @@ metafile = true
 [[files]]
 file = "mods/rftoolsutility-1.20-6.0.8.jar"
 hash = "14f67019117d8439e110e21e95e781fb3241e192d16cbf64bffd3693ef3fec7c"
-
-[[files]]
-file = "mods/rubidium-mc1.20.1-0.7.1a.jar.disabled"
-hash = "b041860472ecbb7ac2a3584b1faccacf40d39fb2baf5683a30ca36a882dac270"
 
 [[files]]
 file = "mods/saturn-mc1.20.1-0.1.3.pw.toml"
@@ -1022,9 +963,4 @@ metafile = true
 [[files]]
 file = "mods/xaeroworldmap-forge-1.20.1-1.47.0.pw.toml"
 hash = "c62e6e7ba5df0f6c7500e199d266211c1278eaaae968d33e6d3556a14f252a16"
-metafile = true
-
-[[files]]
-file = "mods/xnet-1.20-6.1.7.pw.toml"
-hash = "5bf7e47a3a2124823dd25e7cbebd31b924a3be54fb843b36c9c87ab7c7b95d4f"
 metafile = true
