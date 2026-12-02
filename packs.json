@@ -5,13 +5,13 @@
       "id": "abuh",
       "name": "abuh",
       "description": "",
-      "version": "1.8.0",
+      "version": "1.8.1",
       "minecraft": "1.20.1",
       "loader": {
         "kind": "forge",
         "version": "47.4.28"
       },
-      "packUrl": "https://raw.githubusercontent.com/LuizFps120hz/ametista-packs/5a503b7578df80d91c2d07309cc54bebb446e635/packs/abuh/pack.toml"
+      "packUrl": "https://raw.githubusercontent.com/LuizFps120hz/ametista-packs/b94e6fd338a038fbcff98bbd3a346b20e52018b5/packs/abuh/pack.toml"
     },
     {
       "id": "wynnfps",
