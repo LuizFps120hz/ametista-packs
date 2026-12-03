@@ -675,8 +675,8 @@ hash = "1735308ba2c42ac3cbf90d3c844b8da89494514c44c0526e759a109531c688a7"
 metafile = true
 
 [[files]]
-file = "mods/industrial-foregoing-1.20.1-3.5.22.pw.toml"
-hash = "3d16721b0266a0ce95a3d9fcb9f6a30748267f52812fc2835faff3bc8dbf67c9"
+file = "mods/industrial-foregoing-1.20.1-3.5.28.pw.toml"
+hash = "ed73620dc6abc66f5a80071fedec02286dc94d548dd5f533f1c8be940cc82cbd"
 metafile = true
 
 [[files]]
